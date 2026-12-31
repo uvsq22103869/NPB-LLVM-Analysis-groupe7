@@ -3,7 +3,7 @@ Analyse de performance et impact des optimisations des compilateurs LLVM sur la 
 
 ## Groupe 7 - Membres
 - Ebeguy Yapo (uvsq22103869)
-- Mengxin Yuan (identifiant UVSQ)
+- Mengxin Yuan (uvsq22605566)
 - Yvan Solovyov (uvsq22205350)
 
 ## Encadrants
