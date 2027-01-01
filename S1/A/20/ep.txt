@@ -1,0 +1,640 @@
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.0014
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.00
+ Mop/s total     =                    33.55
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,001.08 msec task-clock                                                            
+    57,210,288,928      cycles                                                                
+    38,369,508,209      instructions                                                          
+       321,437,755      cache-references                                                      
+         2,761,177      cache-misses                                                          
+               391      page-faults                                                           
+
+      16.004011394 seconds time elapsed
+
+      16.000132000 seconds user
+       0.001999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            121.08 Joules power/energy-pkg/                                                     
+            110.05 Joules power/energy-cores/                                                   
+
+      16.028265593 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.2156
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.22
+ Mop/s total     =                    33.11
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,201.92 msec task-clock                                                            
+    57,260,281,097      cycles                                                                
+    38,374,610,667      instructions                                                          
+       310,928,831      cache-references                                                      
+        11,158,813      cache-misses                                                          
+               390      page-faults                                                           
+
+      16.218109959 seconds time elapsed
+
+      16.200982000 seconds user
+       0.001999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            127.45 Joules power/energy-pkg/                                                     
+            115.10 Joules power/energy-cores/                                                   
+
+      16.242910065 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.2024
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.20
+ Mop/s total     =                    33.14
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,196.50 msec task-clock                                                            
+    57,304,314,839      cycles                                                                
+    38,374,152,487      instructions                                                          
+       325,606,348      cache-references                                                      
+        11,867,513      cache-misses                                                          
+               389      page-faults                                                           
+
+      16.205204591 seconds time elapsed
+
+      16.196688000 seconds user
+       0.000999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            126.34 Joules power/energy-pkg/                                                     
+            114.13 Joules power/energy-cores/                                                   
+
+      16.231575321 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.0678
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.07
+ Mop/s total     =                    33.41
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,067.34 msec task-clock                                                            
+    57,293,148,634      cycles                                                                
+    38,370,965,664      instructions                                                          
+       325,905,968      cache-references                                                      
+         6,395,277      cache-misses                                                          
+               389      page-faults                                                           
+
+      16.070364007 seconds time elapsed
+
+      16.066279000 seconds user
+       0.001999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            125.12 Joules power/energy-pkg/                                                     
+            114.96 Joules power/energy-cores/                                                   
+
+      16.094805296 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.0243
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.02
+ Mop/s total     =                    33.50
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,023.75 msec task-clock                                                            
+    57,199,327,673      cycles                                                                
+    38,369,881,757      instructions                                                          
+       326,074,063      cache-references                                                      
+         3,132,258      cache-misses                                                          
+               391      page-faults                                                           
+
+      16.026797159 seconds time elapsed
+
+      16.021720000 seconds user
+       0.002999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            119.40 Joules power/energy-pkg/                                                     
+            109.47 Joules power/energy-cores/                                                   
+
+      16.052100342 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.0923
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.09
+ Mop/s total     =                    33.36
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,091.81 msec task-clock                                                            
+    57,444,470,934      cycles                                                                
+    38,370,184,886      instructions                                                          
+       325,134,118      cache-references                                                      
+         2,737,132      cache-misses                                                          
+               391      page-faults                                                           
+
+      16.094934728 seconds time elapsed
+
+      16.090759000 seconds user
+       0.001999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            120.53 Joules power/energy-pkg/                                                     
+            110.37 Joules power/energy-cores/                                                   
+
+      16.119905231 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.0219
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.02
+ Mop/s total     =                    33.51
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,021.45 msec task-clock                                                            
+    57,199,088,233      cycles                                                                
+    38,370,016,072      instructions                                                          
+       325,463,659      cache-references                                                      
+         3,734,210      cache-misses                                                          
+               389      page-faults                                                           
+
+      16.024546438 seconds time elapsed
+
+      16.019450000 seconds user
+       0.002999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            121.81 Joules power/energy-pkg/                                                     
+            111.78 Joules power/energy-cores/                                                   
+
+      16.050116907 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - EP Benchmark
+
+ Number of random numbers generated:       536870912
+
+ EP Benchmark Results:
+
+ CPU Time =   16.0279
+ N = 2^   28
+ No. Gaussian Pairs =       210832767
+ Sums =    -4.295875165629892e+03    -1.580732573678432e+04
+ Counts: 
+  0       98257395
+  1       93827014
+  2       17611549
+  3        1110028
+  4          26536
+  5            245
+  6              0
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+ class_npb       =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =                    16.03
+ Mop/s total     =                    33.50
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   20.1.8
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_20/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/ep.A':
+
+         16,027.59 msec task-clock                                                            
+    57,198,477,002      cycles                                                                
+    38,370,359,720      instructions                                                          
+       326,454,326      cache-references                                                      
+         4,806,945      cache-misses                                                          
+               390      page-faults                                                           
+
+      16.030555261 seconds time elapsed
+
+      16.026529000 seconds user
+       0.001999000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+            122.51 Joules power/energy-pkg/                                                     
+            112.11 Joules power/energy-cores/                                                   
+
+      16.056533863 seconds time elapsed
+

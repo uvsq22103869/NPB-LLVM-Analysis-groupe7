@@ -1,0 +1,5014 @@
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 98, Column: 11 }
+Function:        main
+Args:
+  - Callee:          fopen
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 102, Column: 3 }
+Function:        main
+Args:
+  - Callee:          fclose
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 113, Column: 2 }
+Function:        main
+Args:
+  - Callee:          sprintf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 117, Column: 2 }
+Function:        main
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 118, Column: 2 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 137, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z6vranlciPddS_
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 138, Column: 11 }
+Function:        main
+Args:
+  - Callee:          _Z6randlcPdd
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 142, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z11timer_cleari
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 143, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z11timer_cleari
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 144, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z11timer_cleari
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 145, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z11timer_starti
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 148, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z6vranlciPddS_
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+Function:        main
+Args:
+  - Callee:          _Z6randlcPdd
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+Function:        main
+Args:
+  - Callee:          _Z6randlcPdd
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 7 }
+Function:        main
+Args:
+  - Callee:          _Z6randlcPdd
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 190, Column: 22 }
+Function:        main
+Args:
+  - Callee:          _Z11timer_starti
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+Function:        main
+Args:
+  - Callee:          _Z6vranlciPddS_
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 192, Column: 22 }
+Function:        main
+Args:
+  - Callee:          _Z10timer_stopi
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+Function:        main
+Args:
+  - Callee:          _Z6vranlciPddS_
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+Function:        main
+Args:
+  - Callee:          _Z11timer_starti
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 207, Column: 22 }
+Function:        main
+Args:
+  - Callee:          log
+    DebugLoc:        { File: '/usr/include/x86_64-linux-gnu/bits/mathcalls.h', 
+                       Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 207, Column: 10 }
+Function:        main
+Args:
+  - Callee:          sqrt
+    DebugLoc:        { File: '/usr/include/x86_64-linux-gnu/bits/mathcalls.h', 
+                       Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+Function:        main
+Args:
+  - Callee:          _Z10timer_stopi
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 223, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z10timer_stopi
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 224, Column: 7 }
+Function:        main
+Args:
+  - Callee:          _Z10timer_readi
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 259, Column: 2 }
+Function:        main
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 260, Column: 2 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 261, Column: 2 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 262, Column: 2 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 263, Column: 2 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 264, Column: 2 }
+Function:        main
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 269, Column: 2 }
+Function:        main
+Args:
+  - Callee:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 292, Column: 8 }
+Function:        main
+Args:
+  - Callee:          _Z10timer_readi
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 293, Column: 3 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 294, Column: 8 }
+Function:        main
+Args:
+  - Callee:          _Z10timer_readi
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 295, Column: 3 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 296, Column: 8 }
+Function:        main
+Args:
+  - Callee:          _Z10timer_readi
+    DebugLoc:        { File: './../common/npb-CPP.hpp', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 297, Column: 3 }
+Function:        main
+Args:
+  - Callee:          printf
+    DebugLoc:        { File: '/usr/include/stdio.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: ep.cpp, Line: 139, Column: 37 }
+Function:        main
+Args:
+  - String:          'hoisting '
+  - Inst:            load
+    DebugLoc:        { File: ep.cpp, Line: 139, Column: 37 }
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 33 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 33 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Passed
+Pass:            licm
+Name:            Hoisted
+DebugLoc:        { File: ep.cpp, Line: 203, Column: 15 }
+Function:        main
+Args:
+  - String:          'hoisting '
+  - Inst:            load
+    DebugLoc:        { File: ep.cpp, Line: 203, Column: 15 }
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 154, Column: 2 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Passed
+Pass:            loop-unroll
+Name:            FullyUnrolled
+DebugLoc:        { File: ep.cpp, Line: 154, Column: 2 }
+Function:        main
+Args:
+  - String:          'completely unrolled loop with '
+  - UnrollCount:     '17'
+  - String:          ' iterations'
+...
+--- !Passed
+Pass:            loop-idiom
+Name:            ProcessLoopStridedStore
+DebugLoc:        { File: ep.cpp, Line: 165, Column: 8 }
+Function:        main
+Args:
+  - String:          'Transformed loop-strided store in '
+  - Function:        main
+    DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+  - String:          ' function into a call to '
+  - NewFunction:     llvm.memset.p0.i64
+  - String:          '() intrinsic'
+  - FromBlock:       ''
+  - ToBlock:         ''
+...
+--- !Passed
+Pass:            loop-delete
+Name:            Invariant
+DebugLoc:        { File: ep.cpp, Line: 164, Column: 2 }
+Function:        main
+Args:
+  - String:          Loop deleted because it is invariant
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 181, Column: 3 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 202, Column: 3 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 207, Column: 22 }
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 175, Column: 2 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Passed
+Pass:            loop-unroll
+Name:            FullyUnrolled
+DebugLoc:        { File: ep.cpp, Line: 219, Column: 2 }
+Function:        main
+Args:
+  - String:          'completely unrolled loop with '
+  - UnrollCount:     '10'
+  - String:          ' iterations'
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 265, Column: 2 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Passed
+Pass:            loop-unroll
+Name:            FullyUnrolled
+DebugLoc:        { File: ep.cpp, Line: 265, Column: 2 }
+Function:        main
+Args:
+  - String:          'completely unrolled loop with '
+  - UnrollCount:     '9'
+  - String:          ' iterations'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 115, Column: 5 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            i8
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 113, Column: 2 }
+...
+--- !Passed
+Pass:            gvn
+Name:            LoadElim
+DebugLoc:        { File: ep.cpp, Line: 137, Column: 21 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' eliminated'
+  - String:          ' in favor of '
+  - InfavorOfValue:  '1.000000e+00'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 138, Column: 27 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 137, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 138, Column: 11 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 145, Column: 2 }
+...
+--- !Passed
+Pass:            gvn
+Name:            LoadElim
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' eliminated'
+  - String:          ' in favor of '
+  - InfavorOfValue:  '0x41D2309CE5400000'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 152, Column: 5 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 158, Column: 7 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 33 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 178, Column: 6 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 185, Column: 7 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 178, Column: 6 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 185, Column: 7 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 178, Column: 6 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 190, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 185, Column: 7 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 264, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 115, Column: 5 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            i8
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 113, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 138, Column: 27 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 137, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 138, Column: 11 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 145, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 152, Column: 5 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 158, Column: 7 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 20 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 33 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 178, Column: 6 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 185, Column: 7 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 178, Column: 6 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 185, Column: 7 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     store
+    DebugLoc:        { File: ep.cpp, Line: 178, Column: 6 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 190, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 185, Column: 7 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 155, Column: 8 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            ptr
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 148, Column: 31 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 200, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     store
+    DebugLoc:        { File: ep.cpp, Line: 211, Column: 10 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 191, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 264, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: ep.cpp, Line: 266, Column: 28 }
+Function:        main
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: ep.cpp, Line: 220, Column: 13 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: ep.cpp, Line: 266, Column: 3 }
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 33 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: ep.cpp, Line: 78, Column: 29 }
+Function:        __cxx_global_var_init
+Args:
+  - Callee:          malloc
+    DebugLoc:        { File: '/usr/include/stdlib.h', Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          __cxx_global_var_init
+    DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - String:          ''''
+  - Callee:          __cxx_global_var_init
+  - String:          ''' inlined into '''
+  - Caller:          _GLOBAL__sub_I_ep.cpp
+    DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-14990'
+  - String:          ', threshold='
+  - Threshold:       '375'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          _GLOBAL__sub_I_ep.cpp
+  - String:          ':'
+  - Line:            '0'
+  - String:          ':'
+  - Column:          '0'
+  - String:          ';'
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - String:          ''''
+  - Callee:          __cxx_global_var_init.1
+  - String:          ''' inlined into '''
+  - Caller:          _GLOBAL__sub_I_ep.cpp
+    DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '-15030'
+  - String:          ', threshold='
+  - Threshold:       '375'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          _GLOBAL__sub_I_ep.cpp
+  - String:          ':'
+  - Line:            '0'
+  - String:          ':'
+  - Column:          '0'
+  - String:          ';'
+...
+--- !Passed
+Pass:            loop-vectorize
+Name:            Vectorized
+DebugLoc:        { File: ep.cpp, Line: 139, Column: 2 }
+Function:        main
+Args:
+  - String:          'vectorized '
+  - String:          ''
+  - String:          'loop (vectorization width: '
+  - VectorizationFactor: '2'
+  - String:          ', interleaved count: '
+  - InterleaveCount: '2'
+  - String:          ')'
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            NoCFGForSelect
+DebugLoc:        { File: ep.cpp, Line: 214, Column: 4 }
+Function:        main
+Args:
+  - String:          'loop not vectorized: '
+  - String:          Control flow cannot be substituted for a select
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            CantVectorizeLibcall
+DebugLoc:        { File: ep.cpp, Line: 207, Column: 22 }
+Function:        main
+Args:
+  - String:          'loop not vectorized: '
+  - String:          call instruction cannot be vectorized
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            CantVectorizeInstruction
+DebugLoc:        { File: ep.cpp, Line: 202, Column: 3 }
+Function:        main
+Args:
+  - String:          'loop not vectorized: '
+  - String:          instruction cannot be vectorized
+...
+--- !Missed
+Pass:            loop-vectorize
+Name:            MissedDetails
+DebugLoc:        { File: ep.cpp, Line: 202, Column: 3 }
+Function:        main
+Args:
+  - String:          loop not vectorized
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            NoCFGForSelect
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 37 }
+Function:        main
+Args:
+  - String:          'loop not vectorized: '
+  - String:          Control flow cannot be substituted for a select
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            NonReductionValueUsedOutsideLoop
+DebugLoc:        { File: ep.cpp, Line: 181, Column: 3 }
+Function:        main
+Args:
+  - String:          'loop not vectorized: '
+  - String:          value that could not be identified as reduction is used outside the loop
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            WritesInEarlyExitLoop
+DebugLoc:        { File: ep.cpp, Line: 181, Column: 3 }
+Function:        main
+Args:
+  - String:          'loop not vectorized: '
+  - String:          Cannot vectorize early exit loop with writes to memory
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            CantVectorizeInstruction
+DebugLoc:        { File: ep.cpp, Line: 181, Column: 3 }
+Function:        main
+Args:
+  - String:          'loop not vectorized: '
+  - String:          instruction cannot be vectorized
+...
+--- !Missed
+Pass:            loop-vectorize
+Name:            MissedDetails
+DebugLoc:        { File: ep.cpp, Line: 181, Column: 3 }
+Function:        main
+Args:
+  - String:          loop not vectorized
+...
+--- !Passed
+Pass:            slp-vectorizer
+Name:            VectorizedList
+DebugLoc:        { File: ep.cpp, Line: 255, Column: 34 }
+Function:        main
+Args:
+  - String:          'SLP vectorized with cost '
+  - Cost:            '-14'
+  - String:          ' and with tree size '
+  - TreeSize:        '18'
+...
+--- !Passed
+Pass:            slp-vectorizer
+Name:            VectorizedList
+DebugLoc:        { File: ep.cpp, Line: 210, Column: 12 }
+Function:        main
+Args:
+  - String:          'SLP vectorized with cost '
+  - Cost:            '-2'
+  - String:          ' and with tree size '
+  - TreeSize:        '2'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotBeneficial
+DebugLoc:        { File: ep.cpp, Line: 205, Column: 28 }
+Function:        main
+Args:
+  - String:          'List vectorization was possible but not beneficial with cost '
+  - Cost:            '0'
+  - String:          ' >= '
+  - Treshold:        '0'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotPossible
+Function:        main
+Args:
+  - String:          'Cannot SLP vectorize list: vectorization was impossible'
+  - String:          ' with available vectorization factors'
+...
+--- !Passed
+Pass:            loop-unroll
+Name:            PartialUnrolled
+DebugLoc:        { File: ep.cpp, Line: 139, Column: 2 }
+Function:        main
+Args:
+  - String:          'unrolled loop by a factor of '
+  - UnrollCount:     '4'
+...
+--- !Passed
+Pass:            loop-unroll
+Name:            FullyUnrolled
+DebugLoc:        { File: ep.cpp, Line: 139, Column: 2 }
+Function:        main
+Args:
+  - String:          'completely unrolled loop with '
+  - UnrollCount:     '1'
+  - String:          ' iterations'
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 181, Column: 3 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 202, Column: 3 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 207, Column: 22 }
+...
+--- !Passed
+Pass:            TTI
+Name:            DontUnroll
+DebugLoc:        { File: ep.cpp, Line: 175, Column: 2 }
+Function:        main
+Args:
+  - String:          'advising against unrolling the loop because it contains a '
+  - Call:            call
+    DebugLoc:        { File: ep.cpp, Line: 183, Column: 22 }
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 33 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 185, Column: 18 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Passed
+Pass:            licm
+Name:            PromoteLoopAccessesToScalar
+DebugLoc:        { File: ep.cpp, Line: 205, Column: 7 }
+Function:        main
+Args:
+  - String:          Moving accesses to memory location out of the loop
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Missed
+Pass:            licm
+Name:            LoadWithLoopInvariantAddressInvalidated
+Function:        main
+Args:
+  - String:          failed to move load with loop-invariant address because the loop may invalidate its value
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        main
+Args:
+  - Pass:            Loop Strength Reduction
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '263'
+  - String:          ' to '
+  - IRInstrsAfter:   '262'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionIRSizeChange
+Function:        main
+Args:
+  - Pass:            Loop Strength Reduction
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '260'
+  - String:          ' to '
+  - IRInstrsAfter:   '259'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        main
+Args:
+  - Pass:            Loop Strength Reduction
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '262'
+  - String:          ' to '
+  - IRInstrsAfter:   '275'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '13'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionIRSizeChange
+Function:        main
+Args:
+  - Pass:            Loop Strength Reduction
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '259'
+  - String:          ' to '
+  - IRInstrsAfter:   '272'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '13'
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        main
+Args:
+  - Pass:            Partially inline calls to library functions
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '275'
+  - String:          ' to '
+  - IRInstrsAfter:   '280'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '5'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionIRSizeChange
+Function:        main
+Args:
+  - Pass:            Partially inline calls to library functions
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '260'
+  - String:          ' to '
+  - IRInstrsAfter:   '277'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '17'
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        main
+Args:
+  - Pass:            CodeGen Prepare
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '280'
+  - String:          ' to '
+  - IRInstrsAfter:   '282'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionIRSizeChange
+Function:        main
+Args:
+  - Pass:            CodeGen Prepare
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '277'
+  - String:          ' to '
+  - IRInstrsAfter:   '279'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '693'
+  - String:          '; Delta: '
+  - Delta:           '693'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Merge disjoint stack slots
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '693'
+  - String:          ' to '
+  - MIInstrsAfter:   '685'
+  - String:          '; Delta: '
+  - Delta:           '-8'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Remove dead machine instructions
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '685'
+  - String:          ' to '
+  - MIInstrsAfter:   '645'
+  - String:          '; Delta: '
+  - Delta:           '-40'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Early Machine Loop Invariant Code Motion
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '645'
+  - String:          ' to '
+  - MIInstrsAfter:   '638'
+  - String:          '; Delta: '
+  - Delta:           '-7'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Machine Common Subexpression Elimination
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '638'
+  - String:          ' to '
+  - MIInstrsAfter:   '625'
+  - String:          '; Delta: '
+  - Delta:           '-13'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Peephole Optimizations
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '625'
+  - String:          ' to '
+  - MIInstrsAfter:   '604'
+  - String:          '; Delta: '
+  - Delta:           '-21'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            X86 Fixup SetCC
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '604'
+  - String:          ' to '
+  - MIInstrsAfter:   '606'
+  - String:          '; Delta: '
+  - Delta:           '2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            X86 Optimize Call Frame
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '606'
+  - String:          ' to '
+  - MIInstrsAfter:   '619'
+  - String:          '; Delta: '
+  - Delta:           '13'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Process Implicit Definitions
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '619'
+  - String:          ' to '
+  - MIInstrsAfter:   '618'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Eliminate PHI nodes for register allocation
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '618'
+  - String:          ' to '
+  - MIInstrsAfter:   '636'
+  - String:          '; Delta: '
+  - Delta:           '18'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '636'
+  - String:          ' to '
+  - MIInstrsAfter:   '693'
+  - String:          '; Delta: '
+  - Delta:           '57'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '693'
+  - String:          ' to '
+  - MIInstrsAfter:   '606'
+  - String:          '; Delta: '
+  - Delta:           '-87'
+...
+--- !Missed
+Pass:            regalloc
+Name:            LoopSpillReloadCopies
+DebugLoc:        { File: ep.cpp, Line: 181, Column: 3 }
+Function:        main
+Args:
+  - NumVRCopies:     '3'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.527873e+03'
+  - String:          ' total copies cost '
+  - String:          generated in loop
+...
+--- !Missed
+Pass:            regalloc
+Name:            LoopSpillReloadCopies
+DebugLoc:        { File: ep.cpp, Line: 202, Column: 3 }
+Function:        main
+Args:
+  - NumSpills:       '3'
+  - String:          ' spills '
+  - TotalSpillsCost: '1.536000e+03'
+  - String:          ' total spills cost '
+  - NumReloads:      '4'
+  - String:          ' reloads '
+  - TotalReloadsCost: '1.792000e+03'
+  - String:          ' total reloads cost '
+  - NumVRCopies:     '3'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '2.560000e+03'
+  - String:          ' total copies cost '
+  - String:          generated in loop
+...
+--- !Missed
+Pass:            regalloc
+Name:            LoopSpillReloadCopies
+DebugLoc:        { File: ep.cpp, Line: 175, Column: 2 }
+Function:        main
+Args:
+  - NumSpills:       '3'
+  - String:          ' spills '
+  - TotalSpillsCost: '1.536000e+03'
+  - String:          ' total spills cost '
+  - NumReloads:      '6'
+  - String:          ' reloads '
+  - TotalReloadsCost: '1.856000e+03'
+  - String:          ' total reloads cost '
+  - NumVRCopies:     '7'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '4.119873e+03'
+  - String:          ' total copies cost '
+  - String:          generated in loop
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 1 }
+Function:        main
+Args:
+  - NumSpills:       '10'
+  - String:          ' spills '
+  - TotalSpillsCost: '1.542625e+03'
+  - String:          ' total spills cost '
+  - NumReloads:      '12'
+  - String:          ' reloads '
+  - TotalReloadsCost: '1.861625e+03'
+  - String:          ' total reloads cost '
+  - NumFoldedReloads: '5'
+  - String:          ' folded reloads '
+  - TotalFoldedReloadsCost: '3.875000e+00'
+  - String:          ' total folded reloads cost '
+  - NumVRCopies:     '45'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '4.155998e+03'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Greedy Register Allocator
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '606'
+  - String:          ' to '
+  - MIInstrsAfter:   '633'
+  - String:          '; Delta: '
+  - Delta:           '27'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '633'
+  - String:          ' to '
+  - MIInstrsAfter:   '556'
+  - String:          '; Delta: '
+  - Delta:           '-77'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - NumStackBytes:   '184'
+  - String:          ' stack bytes in function '''
+  - Function:        main
+  - String:          ''''
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            'Prologue/Epilogue Insertion & Frame Finalization'
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '556'
+  - String:          ' to '
+  - MIInstrsAfter:   '466'
+  - String:          '; Delta: '
+  - Delta:           '-90'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Control Flow Optimizer
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '466'
+  - String:          ' to '
+  - MIInstrsAfter:   '454'
+  - String:          '; Delta: '
+  - Delta:           '-12'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - Pass:            Branch Probability Basic Block Placement
+  - String:          ': Function: '
+  - Function:        main
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '454'
+  - String:          ' to '
+  - MIInstrsAfter:   '457'
+  - String:          '; Delta: '
+  - Delta:           '3'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - String:          "\nFunction: main"
+  - String:          "\nOffset: [SP"
+  - Offset:          '-8'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-16'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-24'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-32'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-40'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-48'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-72'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '16'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-88'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '16'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-120'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '24'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-136'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '16'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-144'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-152'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-168'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '16'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-176'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-184'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 94, Column: 9 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '6'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '2'
+  - String:          "\n"
+  - String:          'movaps	'
+  - String:          ': '
+  - INST_movaps:     '2'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '2'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'subq	'
+  - String:          ': '
+  - INST_subq:       '1'
+  - String:          "\n"
+  - String:          'testq	'
+  - String:          ': '
+  - INST_testq:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 102, Column: 3 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      vector.ph
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '7'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '5'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '5'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '4'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '4'
+  - String:          "\n"
+  - String:          'movb	'
+  - String:          ': '
+  - INST_movb:       '2'
+  - String:          "\n"
+  - String:          'cmpb	'
+  - String:          ': '
+  - INST_cmpb:       '1'
+  - String:          "\n"
+  - String:          'movaps	'
+  - String:          ': '
+  - INST_movaps:     '1'
+  - String:          "\n"
+  - String:          set
+  - String:          ': '
+  - INST_set:        '1'
+  - String:          "\n"
+  - String:          'xorq	'
+  - String:          ': '
+  - INST_xorq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 139, Column: 42 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      vector.body
+  - String:          "\n"
+  - String:          'movups	'
+  - String:          ': '
+  - INST_movups:     '8'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'cmpq	'
+  - String:          ': '
+  - INST_cmpq:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      scalar.ph
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '23'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '22'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '21'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '6'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '3'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '3'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '2'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '2'
+  - String:          "\n"
+  - String:          'xorpd	'
+  - String:          ': '
+  - INST_xorpd:      '2'
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 175, Column: 19 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'cmpl	'
+  - String:          ': '
+  - INST_cmpl:       '1'
+  - String:          "\n"
+  - String:          'incl	'
+  - String:          ': '
+  - INST_incl:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 176, Column: 17 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .preheader109
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '2'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '2'
+  - String:          "\n"
+  - String:          'leal	'
+  - String:          ': '
+  - INST_leal:       '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 182, Column: 12 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addl	'
+  - String:          ': '
+  - INST_addl:       '1'
+  - String:          "\n"
+  - String:          'andl	'
+  - String:          ': '
+  - INST_andl:       '1'
+  - String:          "\n"
+  - String:          'cmpl	'
+  - String:          ': '
+  - INST_cmpl:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'shrl	'
+  - String:          ': '
+  - INST_shrl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 183, Column: 33 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 184, Column: 9 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'cmpl	'
+  - String:          ': '
+  - INST_cmpl:       '1'
+  - String:          "\n"
+  - String:          'incl	'
+  - String:          ': '
+  - INST_incl:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'decl	'
+  - String:          ': '
+  - INST_decl:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          'sarl	'
+  - String:          ': '
+  - INST_sarl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'testq	'
+  - String:          ': '
+  - INST_testq:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 190, Column: 22 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '4'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '4'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '2'
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 191, Column: 42 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .thread
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '2'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .critedge107
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 207, Column: 8 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      call.sqrt
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 207, Column: 8 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .split
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '3'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '3'
+  - String:          "\n"
+  - String:          'addpd	'
+  - String:          ': '
+  - INST_addpd:      '1'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '1'
+  - String:          "\n"
+  - String:          'andpd	'
+  - String:          ': '
+  - INST_andpd:      '1'
+  - String:          "\n"
+  - String:          'cvttsd2si	'
+  - String:          ': '
+  - INST_cvttsd2si:  '1'
+  - String:          "\n"
+  - String:          'maxsd	'
+  - String:          ': '
+  - INST_maxsd:      '1'
+  - String:          "\n"
+  - String:          'movslq	'
+  - String:          ': '
+  - INST_movslq:     '1'
+  - String:          "\n"
+  - String:          'mulpd	'
+  - String:          ': '
+  - INST_mulpd:      '1'
+  - String:          "\n"
+  - String:          'pshufd	'
+  - String:          ': '
+  - INST_pshufd:     '1'
+  - String:          "\n"
+  - String:          'unpcklpd	'
+  - String:          ': '
+  - INST_unpcklpd:   '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 202, Column: 13 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'cmpq	'
+  - String:          ': '
+  - INST_cmpq:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 203, Column: 15 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addpd	'
+  - String:          ': '
+  - INST_addpd:      '2'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '2'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          'movupd	'
+  - String:          ': '
+  - INST_movupd:     '1'
+  - String:          "\n"
+  - String:          'mulpd	'
+  - String:          ': '
+  - INST_mulpd:      '1'
+  - String:          "\n"
+  - String:          'mulsd	'
+  - String:          ': '
+  - INST_mulsd:      '1'
+  - String:          "\n"
+  - String:          'ucomisd	'
+  - String:          ': '
+  - INST_ucomisd:    '1'
+  - String:          "\n"
+  - String:          'unpckhpd	'
+  - String:          ': '
+  - INST_unpckhpd:   '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '4'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'divsd	'
+  - String:          ': '
+  - INST_divsd:      '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'mulsd	'
+  - String:          ': '
+  - INST_mulsd:      '1'
+  - String:          "\n"
+  - String:          'ucomisd	'
+  - String:          ': '
+  - INST_ucomisd:    '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 207, Column: 0 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'sqrtsd	'
+  - String:          ': '
+  - INST_sqrtsd:     '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 205, Column: 7 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          'testq	'
+  - String:          ': '
+  - INST_testq:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 216, Column: 22 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .preheader
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '19'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '18'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '15'
+  - String:          "\n"
+  - String:          'movb	'
+  - String:          ': '
+  - INST_movb:       '12'
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '12'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '11'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '10'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '9'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '8'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '4'
+  - String:          "\n"
+  - String:          'movaps	'
+  - String:          ': '
+  - INST_movaps:     '3'
+  - String:          "\n"
+  - String:          'divsd	'
+  - String:          ': '
+  - INST_divsd:      '2'
+  - String:          "\n"
+  - String:          'addpd	'
+  - String:          ': '
+  - INST_addpd:      '1'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'andpd	'
+  - String:          ': '
+  - INST_andpd:      '1'
+  - String:          "\n"
+  - String:          'cmpl	'
+  - String:          ': '
+  - INST_cmpl:       '1'
+  - String:          "\n"
+  - String:          'cmppd	'
+  - String:          ': '
+  - INST_cmppd:      '1'
+  - String:          "\n"
+  - String:          'cmpq	'
+  - String:          ': '
+  - INST_cmpq:       '1'
+  - String:          "\n"
+  - String:          'divpd	'
+  - String:          ': '
+  - INST_divpd:      '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movmskpd	'
+  - String:          ': '
+  - INST_movmskpd:   '1'
+  - String:          "\n"
+  - String:          set
+  - String:          ': '
+  - INST_set:        '1'
+  - String:          "\n"
+  - String:          'unpckhpd	'
+  - String:          ': '
+  - INST_unpckhpd:   '1'
+  - String:          "\n"
+  - String:          'xorpd	'
+  - String:          ': '
+  - INST_xorpd:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '6'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '6'
+  - String:          "\n"
+  - String:          'divsd	'
+  - String:          ': '
+  - INST_divsd:      '3'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '3'
+  - String:          "\n"
+  - String:          'movb	'
+  - String:          ': '
+  - INST_movb:       '3'
+  - String:          "\n"
+  - String:          'mulsd	'
+  - String:          ': '
+  - INST_mulsd:      '3'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '2'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '2'
+  - String:          "\n"
+  - String:          'andnpd	'
+  - String:          ': '
+  - INST_andnpd:     '1'
+  - String:          "\n"
+  - String:          'andpd	'
+  - String:          ': '
+  - INST_andpd:      '1'
+  - String:          "\n"
+  - String:          'cmpsd	'
+  - String:          ': '
+  - INST_cmpsd:      '1'
+  - String:          "\n"
+  - String:          'orpd	'
+  - String:          ': '
+  - INST_orpd:       '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: ep.cpp, Line: 300, Column: 2 }
+Function:        main
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'popq	'
+  - String:          ': '
+  - INST_popq:       '6'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: ep.cpp, Line: 83, Column: 0 }
+Function:        main
+Args:
+  - NumInstructions: '424'
+  - String:          ' instructions in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _GLOBAL__sub_I_ep.cpp
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '8'
+  - String:          '; Delta: '
+  - Delta:           '8'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - Pass:            Peephole Optimizations
+  - String:          ': Function: '
+  - Function:        _GLOBAL__sub_I_ep.cpp
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '8'
+  - String:          ' to '
+  - MIInstrsAfter:   '7'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _GLOBAL__sub_I_ep.cpp
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '7'
+  - String:          ' to '
+  - MIInstrsAfter:   '6'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - NumStackBytes:   '8'
+  - String:          ' stack bytes in function '''
+  - Function:        _GLOBAL__sub_I_ep.cpp
+  - String:          ''''
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - Pass:            'Prologue/Epilogue Insertion & Frame Finalization'
+  - String:          ': Function: '
+  - Function:        _GLOBAL__sub_I_ep.cpp
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '6'
+  - String:          ' to '
+  - MIInstrsAfter:   '8'
+  - String:          '; Delta: '
+  - Delta:           '2'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - String:          "\nFunction: _GLOBAL__sub_I_ep.cpp"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'popq	'
+  - String:          ': '
+  - INST_popq:       '1'
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: ep.cpp, Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_ep.cpp
+Args:
+  - NumInstructions: '6'
+  - String:          ' instructions in function'
+...

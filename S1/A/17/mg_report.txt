@@ -1,0 +1,256 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 12K of event 'cycles:u'
+# Event count (approx.): 10267400064
+#
+# Children      Self  Command  Shared Object         Symbol                                                                   
+# ........  ........  .......  ....................  .........................................................................
+#
+    80.52%     0.00%  mg.A     mg.A                  [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--62.95%--zran3(void*, int, int, int, int, int, int)
+               |          |          
+               |          |--26.92%--vranlc(int, double*, double, double*)
+               |          |          
+               |           --0.70%--zero3 (inlined)
+               |                     __memset_avx2_unaligned_erms
+               |          
+               |--10.25%--resid(void*, void*, void*, int, int, int, double*, int)
+               |          
+               |--3.76%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+               |          |          
+               |           --3.58%--rprj3 (inlined)
+               |          
+               |--2.86%--norm2u3 (inlined)
+               |          
+                --0.70%--zero3 (inlined)
+                          __memset_avx2_unaligned_erms
+
+    80.52%     0.00%  mg.A     libc.so.6             [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--62.95%--zran3(void*, int, int, int, int, int, int)
+               |          |          
+               |          |--26.92%--vranlc(int, double*, double, double*)
+               |          |          
+               |           --0.70%--zero3 (inlined)
+               |                     __memset_avx2_unaligned_erms
+               |          
+               |--10.25%--resid(void*, void*, void*, int, int, int, double*, int)
+               |          
+               |--3.76%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+               |          |          
+               |           --3.58%--rprj3 (inlined)
+               |          
+               |--2.86%--norm2u3 (inlined)
+               |          
+                --0.70%--zero3 (inlined)
+                          __memset_avx2_unaligned_erms
+
+    80.52%     0.00%  mg.A     libc.so.6             [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+               |--62.95%--zran3(void*, int, int, int, int, int, int)
+               |          |          
+               |          |--26.92%--vranlc(int, double*, double, double*)
+               |          |          
+               |           --0.70%--zero3 (inlined)
+               |                     __memset_avx2_unaligned_erms
+               |          
+               |--10.25%--resid(void*, void*, void*, int, int, int, double*, int)
+               |          
+               |--3.76%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+               |          |          
+               |           --3.58%--rprj3 (inlined)
+               |          
+               |--2.86%--norm2u3 (inlined)
+               |          
+                --0.70%--zero3 (inlined)
+                          __memset_avx2_unaligned_erms
+
+    80.52%     2.86%  mg.A     mg.A                  [.] main
+            |          
+            |--77.65%--main
+            |          |          
+            |          |--62.95%--zran3(void*, int, int, int, int, int, int)
+            |          |          |          
+            |          |          |--26.92%--vranlc(int, double*, double, double*)
+            |          |          |          
+            |          |           --0.70%--zero3 (inlined)
+            |          |                     __memset_avx2_unaligned_erms
+            |          |          
+            |          |--10.25%--resid(void*, void*, void*, int, int, int, double*, int)
+            |          |          
+            |          |--3.76%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+            |          |          |          
+            |          |           --3.58%--rprj3 (inlined)
+            |          |          
+            |           --0.70%--zero3 (inlined)
+            |                     __memset_avx2_unaligned_erms
+            |          
+             --2.86%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       norm2u3 (inlined)
+
+    62.95%    34.78%  mg.A     mg.A                  [.] zran3(void*, int, int, int, int, int, int)
+            |          
+            |--34.78%--_start
+            |          __libc_start_main@@GLIBC_2.34
+            |          __libc_start_call_main
+            |          main
+            |          zran3(void*, int, int, int, int, int, int)
+            |          
+             --28.17%--zran3(void*, int, int, int, int, int, int)
+                       |          
+                       |--26.92%--vranlc(int, double*, double, double*)
+                       |          
+                        --0.70%--zero3 (inlined)
+                                  __memset_avx2_unaligned_erms
+
+    26.92%    26.89%  mg.A     mg.A                  [.] vranlc(int, double*, double, double*)
+            |          
+             --26.89%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       zran3(void*, int, int, int, int, int, int)
+                       vranlc(int, double*, double, double*)
+
+    23.23%     3.51%  mg.A     mg.A                  [.] mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+            |          
+            |--19.72%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+            |          |          
+            |          |--8.33%--resid(void*, void*, void*, int, int, int, double*, int)
+            |          |          
+            |          |--8.04%--psinv(void*, void*, int, int, int, double*, int)
+            |          |          
+            |           --3.10%--interp(void*, int, int, int, void*, int, int, int, int)
+            |          
+             --3.51%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+                       rprj3 (inlined)
+
+    18.58%    17.78%  mg.A     mg.A                  [.] resid(void*, void*, void*, int, int, int, double*, int)
+            |          
+            |--9.76%--_start
+            |          __libc_start_main@@GLIBC_2.34
+            |          __libc_start_call_main
+            |          main
+            |          resid(void*, void*, void*, int, int, int, double*, int)
+            |          
+            |--8.03%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+            |          resid(void*, void*, void*, int, int, int, double*, int)
+            |          
+             --0.80%--resid(void*, void*, void*, int, int, int, double*, int)
+                       |          
+                        --0.67%--comm3(void*, int, int, int, int)
+
+     8.04%     7.69%  mg.A     mg.A                  [.] psinv(void*, void*, int, int, int, double*, int)
+            |          
+             --7.69%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+                       psinv(void*, void*, int, int, int, double*, int)
+
+     3.58%     0.00%  mg.A     mg.A                  [.] rprj3 (inlined)
+            |
+            ---rprj3 (inlined)
+
+     3.10%     3.10%  mg.A     mg.A                  [.] interp(void*, int, int, int, void*, int, int, int, int)
+            |
+            ---mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+               interp(void*, int, int, int, void*, int, int, int, int)
+
+     2.86%     0.00%  mg.A     mg.A                  [.] norm2u3 (inlined)
+            |
+            ---norm2u3 (inlined)
+
+     2.02%     1.22%  mg.A     libc.so.6             [.] __memset_avx2_unaligned_erms
+            |          
+            |--1.22%--_start
+            |          __libc_start_main@@GLIBC_2.34
+            |          __libc_start_call_main
+            |          main
+            |          |          
+            |           --0.77%--zran3(void*, int, int, int, int, int, int)
+            |          
+             --0.81%--__memset_avx2_unaligned_erms
+                       0xffffffffbc400b90
+
+     1.17%     1.17%  mg.A     mg.A                  [.] comm3(void*, int, int, int, int)
+            |          
+            |--0.66%--mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+            |          
+             --0.52%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+
+     0.94%     0.94%  mg.A     [unknown]             [k] 0xffffffffbc400b90
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+
+     0.70%     0.00%  mg.A     mg.A                  [.] zero3 (inlined)
+            |
+            ---zero3 (inlined)
+               __memset_avx2_unaligned_erms
+
+     0.70%     0.00%  mg.A     mg.A                  [.] zero3 (inlined)
+            |
+            ---zero3 (inlined)
+               __memset_avx2_unaligned_erms
+
+     0.18%     0.00%  mg.A     mg.A                  [.] zero3 (inlined)
+     0.03%     0.03%  mg.A     [unknown]             [k] 0xffffffffbc400ef0
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _start
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_start
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_start_final (inlined)
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_sysdep_start
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] dl_main
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] elf_dynamic_do_Rela (inlined)
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] elf_machine_rela (inlined)
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] resolve_map (inlined)
+     0.01%     0.01%  mg.A     mg.A                  [.] randlc(double*, double)
+     0.01%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%     0.00%  mg.A     libstdc++.so.6.0.33   [.] std::locale::locale()
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_start_user
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_init
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] call_init (inlined)
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] call_init.part.0
+     0.00%     0.00%  mg.A     libstdc++.so.6.0.33   [.] 0x000072fdffcb750b
+     0.00%     0.00%  mg.A     libstdc++.so.6.0.33   [.] std::ios_base_library_init()
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_new_hash (inlined)
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] mmap64
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_map_object_deps
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_catch_exception
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] openaux
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_map_object
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_map_object_from_fd
+     0.00%     0.00%  mg.A     ld-linux-x86-64.so.2  [.] _dl_map_segments (inlined)
+     0.00%     0.00%  mg.A     libc.so.6             [.] memset
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

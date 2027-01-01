@@ -1,0 +1,136 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 4K of event 'cycles:u'
+# Event count (approx.): 4205006735
+#
+# Children      Self  Command  Shared Object         Symbol                                                                                                       
+# ........  ........  .......  ....................  .............................................................................................................
+#
+    99.96%     0.00%  is.A     is.A                  [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--71.31%--create_seq (inlined)
+               |          |          
+               |           --65.40%--randlc(double*, double)
+               |          
+               |--26.97%--rank(int)
+               |          
+                --1.37%--full_verify (inlined)
+
+    99.96%     0.00%  is.A     libc.so.6             [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--71.31%--create_seq (inlined)
+               |          |          
+               |           --65.40%--randlc(double*, double)
+               |          
+               |--26.97%--rank(int)
+               |          
+                --1.37%--full_verify (inlined)
+
+    99.96%     7.11%  is.A     is.A                  [.] main
+            |          
+            |--92.85%--main
+            |          |          
+            |          |--65.57%--create_seq (inlined)
+            |          |          |          
+            |          |           --65.40%--randlc(double*, double)
+            |          |          
+            |           --26.97%--rank(int)
+            |          
+             --7.11%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       |          
+                       |--5.74%--create_seq (inlined)
+                       |          
+                        --1.37%--full_verify (inlined)
+
+    99.96%     0.00%  is.A     libc.so.6             [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+               |--71.31%--create_seq (inlined)
+               |          |          
+               |           --65.40%--randlc(double*, double)
+               |          
+               |--26.97%--rank(int)
+               |          
+                --1.37%--full_verify (inlined)
+
+    71.31%     0.00%  is.A     is.A                  [.] create_seq (inlined)
+            |
+            ---create_seq (inlined)
+               |          
+                --65.40%--randlc(double*, double)
+
+    65.40%    65.40%  is.A     is.A                  [.] randlc(double*, double)
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               create_seq (inlined)
+               randlc(double*, double)
+
+    26.97%    26.83%  is.A     is.A                  [.] rank(int)
+            |          
+             --26.83%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       rank(int)
+
+     1.37%     0.00%  is.A     is.A                  [.] full_verify (inlined)
+            |
+            ---full_verify (inlined)
+
+     0.45%     0.18%  is.A     libc.so.6             [.] __memset_avx2_unaligned_erms
+     0.42%     0.42%  is.A     [unknown]             [k] 0xffffffffbc400b90
+     0.31%     0.00%  is.A     is.A                  [.] alloc_key_buff (inlined)
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _start
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_start
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_start_final (inlined)
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_sysdep_start
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] dl_main
+     0.03%     0.02%  is.A     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] elf_dynamic_do_Rela (inlined)
+     0.02%     0.00%  is.A     ld-linux-x86-64.so.2  [.] elf_machine_rela (inlined)
+     0.02%     0.00%  is.A     ld-linux-x86-64.so.2  [.] resolve_map (inlined)
+     0.02%     0.02%  is.A     [unknown]             [k] 0xffffffffbc400ef0
+     0.01%     0.01%  is.A     ld-linux-x86-64.so.2  [.] _dl_fixup
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_start_user
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_init
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] call_init (inlined)
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] call_init.part.0
+     0.01%     0.00%  is.A     libstdc++.so.6.0.33   [.] 0x00007e02210b750b
+     0.01%     0.00%  is.A     libstdc++.so.6.0.33   [.] std::ios_base_library_init()
+     0.01%     0.00%  is.A     libstdc++.so.6.0.33   [.] std::basic_ios<char, std::char_traits<char> >::init(std::basic_streambuf<char, std::char_traits<char> >*)
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_runtime_resolve_xsavec
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_new_hash (inlined)
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] check_match
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_map_object_from_fd
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_map_object_deps
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_catch_exception
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] openaux
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_map_object
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] elf_get_dynamic_info (inlined)
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

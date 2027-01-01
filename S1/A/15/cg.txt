@@ -1,0 +1,688 @@
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.346 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.95
+ Mop/s total     =                  1572.03
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,299.04 msec task-clock                                                            
+     4,636,409,266      cycles                                                                
+     6,476,347,699      instructions                                                          
+       821,154,461      cache-references                                                      
+       175,656,959      cache-misses                                                          
+             6,707      page-faults                                                           
+
+       1.301749983 seconds time elapsed
+
+       1.290496000 seconds user
+       0.010995000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             14.58 Joules power/energy-pkg/                                                     
+             13.07 Joules power/energy-cores/                                                   
+
+       1.334499750 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.346 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.94
+ Mop/s total     =                  1590.60
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,287.59 msec task-clock                                                            
+     4,598,118,854      cycles                                                                
+     6,476,044,298      instructions                                                          
+       422,970,203      cache-references                                                      
+       190,741,486      cache-misses                                                          
+             6,707      page-faults                                                           
+
+       1.290768424 seconds time elapsed
+
+       1.279139000 seconds user
+       0.011001000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             13.79 Joules power/energy-pkg/                                                     
+             12.26 Joules power/energy-cores/                                                   
+
+       1.315102172 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.349 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.94
+ Mop/s total     =                  1600.09
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,284.30 msec task-clock                                                            
+     4,585,063,659      cycles                                                                
+     6,475,979,174      instructions                                                          
+       579,536,779      cache-references                                                      
+       182,173,815      cache-misses                                                          
+             6,707      page-faults                                                           
+
+       1.288473370 seconds time elapsed
+
+       1.273277000 seconds user
+       0.013992000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             14.12 Joules power/energy-pkg/                                                     
+             12.64 Joules power/energy-cores/                                                   
+
+       1.313102657 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.347 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.95
+ Mop/s total     =                  1575.58
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,296.87 msec task-clock                                                            
+     4,635,947,648      cycles                                                                
+     6,476,384,193      instructions                                                          
+       658,512,296      cache-references                                                      
+       184,536,680      cache-misses                                                          
+             6,708      page-faults                                                           
+
+       1.300850335 seconds time elapsed
+
+       1.288241000 seconds user
+       0.010993000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             14.20 Joules power/energy-pkg/                                                     
+             12.74 Joules power/energy-cores/                                                   
+
+       1.324273529 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.345 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.93
+ Mop/s total     =                  1605.07
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,278.10 msec task-clock                                                            
+     4,572,605,628      cycles                                                                
+     6,475,223,376      instructions                                                          
+       395,922,852      cache-references                                                      
+       189,647,402      cache-misses                                                          
+             6,708      page-faults                                                           
+
+       1.281073808 seconds time elapsed
+
+       1.267804000 seconds user
+       0.012997000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             13.74 Joules power/energy-pkg/                                                     
+             12.17 Joules power/energy-cores/                                                   
+
+       1.306775334 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.344 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.94
+ Mop/s total     =                  1587.93
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,285.98 msec task-clock                                                            
+     4,594,670,834      cycles                                                                
+     6,475,223,642      instructions                                                          
+       476,813,079      cache-references                                                      
+       190,922,411      cache-misses                                                          
+             6,707      page-faults                                                           
+
+       1.290903132 seconds time elapsed
+
+       1.274885000 seconds user
+       0.013998000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             14.14 Joules power/energy-pkg/                                                     
+             12.59 Joules power/energy-cores/                                                   
+
+       1.316742533 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.348 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.97
+ Mop/s total     =                  1535.97
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,323.64 msec task-clock                                                            
+     4,727,182,422      cycles                                                                
+     6,476,952,620      instructions                                                          
+       743,452,783      cache-references                                                      
+       179,147,513      cache-misses                                                          
+             6,708      page-faults                                                           
+
+       1.326197513 seconds time elapsed
+
+       1.316025000 seconds user
+       0.010000000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             14.94 Joules power/energy-pkg/                                                     
+             13.37 Joules power/energy-cores/                                                   
+
+       1.351425032 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           0.351 seconds
+
+   iteration           ||r||                 zeta
+        1       2.60650812147631e-13 1.9999758127704e+01
+        2       2.57531877367169e-15 1.7114049574551e+01
+        3       2.59348789075185e-15 1.7129666894614e+01
+        4       2.56262926848262e-15 1.7130211358119e+01
+        5       2.51106135247005e-15 1.7130233885635e+01
+        6       2.55819375820883e-15 1.7130234987948e+01
+        7       2.54564770410681e-15 1.7130235049892e+01
+        8       2.44940683285382e-15 1.7130235053751e+01
+        9       2.48852359037289e-15 1.7130235054010e+01
+       10       2.47715076108563e-15 1.7130235054028e+01
+       11       2.49284410170029e-15 1.7130235054030e+01
+       12       2.44437060612294e-15 1.7130235054030e+01
+       13       2.47093619226119e-15 1.7130235054030e+01
+       14       2.43816304501123e-15 1.7130235054030e+01
+       15       2.42966732234484e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.1226400332279e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Iterations      =                       15
+ Time in seconds =                     0.93
+ Mop/s total     =                  1612.21
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/cg.A':
+
+          1,280.18 msec task-clock                                                            
+     4,580,907,697      cycles                                                                
+     6,475,955,462      instructions                                                          
+       403,269,061      cache-references                                                      
+       185,943,456      cache-misses                                                          
+             6,706      page-faults                                                           
+
+       1.283054229 seconds time elapsed
+
+       1.269834000 seconds user
+       0.012988000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             13.61 Joules power/energy-pkg/                                                     
+             12.22 Joules power/energy-cores/                                                   
+
+       1.307304963 seconds time elapsed
+

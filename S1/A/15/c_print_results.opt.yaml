@@ -1,0 +1,1746 @@
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 71, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 72, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 77, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 79, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 86, Column: 30 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          ldexp
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 86, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          sprintf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 93, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 95, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 98, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 101, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 102, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 103, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 104, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 106, Column: 3 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 108, Column: 3 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 110, Column: 3 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 112, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 113, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 114, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 115, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 116, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 117, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 118, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 119, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 120, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 121, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 122, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 137, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 139, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 140, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 141, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 142, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 143, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 144, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          putchar
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 145, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 146, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 147, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 148, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          putchar
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 71, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 72, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 77, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 79, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 86, Column: 30 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          ldexp
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 86, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          sprintf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 93, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 95, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 98, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 101, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 102, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 103, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 104, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 106, Column: 3 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 108, Column: 3 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 110, Column: 3 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 112, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 113, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 114, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 115, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 116, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 117, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 118, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 119, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 120, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 121, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 122, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          printf
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 137, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 139, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 140, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 141, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 142, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 143, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 144, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          putchar
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 145, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 146, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 147, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          puts
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_print_results.cpp, Line: 148, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Callee:          putchar
+  - String:          ' will not be inlined into '
+  - Caller:          _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+    DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_print_results.cpp, Line: 73, Column: 6 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'load of type '
+  - Type:            i8
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_print_results.cpp, Line: 72, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_print_results.cpp, Line: 85, Column: 24 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'load of type '
+  - Type:            i8
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_print_results.cpp, Line: 72, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_print_results.cpp, Line: 88, Column: 8 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'load of type '
+  - Type:            i8
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_print_results.cpp, Line: 86, Column: 5 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_print_results.cpp, Line: 73, Column: 22 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'load of type '
+  - Type:            i8
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_print_results.cpp, Line: 72, Column: 2 }
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotBeneficial
+DebugLoc:        { File: c_print_results.cpp, Line: 105, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'List vectorization was possible but not beneficial with cost '
+  - Cost:            '0'
+  - String:          ' >= '
+  - Treshold:        '0'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotPossible
+DebugLoc:        { File: c_print_results.cpp, Line: 76, Column: 7 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'Cannot SLP vectorize list: vectorization was impossible'
+  - String:          ' with available vectorization factors'
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            CodeGen Prepare
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '87'
+  - String:          ' to '
+  - IRInstrsAfter:   '88'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionIRSizeChange
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            CodeGen Prepare
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '87'
+  - String:          ' to '
+  - IRInstrsAfter:   '88'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '389'
+  - String:          '; Delta: '
+  - Delta:           '389'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            X86 PIC Global Base Reg Initialization
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '389'
+  - String:          ' to '
+  - MIInstrsAfter:   '390'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Merge disjoint stack slots
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '390'
+  - String:          ' to '
+  - MIInstrsAfter:   '387'
+  - String:          '; Delta: '
+  - Delta:           '-3'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Remove dead machine instructions
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '387'
+  - String:          ' to '
+  - MIInstrsAfter:   '352'
+  - String:          '; Delta: '
+  - Delta:           '-35'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Peephole Optimizations
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '352'
+  - String:          ' to '
+  - MIInstrsAfter:   '349'
+  - String:          '; Delta: '
+  - Delta:           '-3'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Eliminate PHI nodes for register allocation
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '349'
+  - String:          ' to '
+  - MIInstrsAfter:   '351'
+  - String:          '; Delta: '
+  - Delta:           '2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '351'
+  - String:          ' to '
+  - MIInstrsAfter:   '391'
+  - String:          '; Delta: '
+  - Delta:           '40'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Simple Register Coalescing
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '391'
+  - String:          ' to '
+  - MIInstrsAfter:   '333'
+  - String:          '; Delta: '
+  - Delta:           '-58'
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: c_print_results.cpp, Line: 51, Column: 1 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - NumSpills:       '3'
+  - String:          ' spills '
+  - TotalSpillsCost: '3.000000e+00'
+  - String:          ' total spills cost '
+  - NumReloads:      '3'
+  - String:          ' reloads '
+  - TotalReloadsCost: '3.000000e+00'
+  - String:          ' total reloads cost '
+  - NumVRCopies:     '5'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.744868e+00'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Greedy Register Allocator
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '333'
+  - String:          ' to '
+  - MIInstrsAfter:   '337'
+  - String:          '; Delta: '
+  - Delta:           '4'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '337'
+  - String:          ' to '
+  - MIInstrsAfter:   '287'
+  - String:          '; Delta: '
+  - Delta:           '-50'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - NumStackBytes:   '104'
+  - String:          ' stack bytes in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            'Prologue/Epilogue Insertion & Frame Finalization'
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '287'
+  - String:          ' to '
+  - MIInstrsAfter:   '249'
+  - String:          '; Delta: '
+  - Delta:           '-38'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - Pass:            Control Flow Optimizer
+  - String:          ': Function: '
+  - Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '249'
+  - String:          ' to '
+  - MIInstrsAfter:   '233'
+  - String:          '; Delta: '
+  - Delta:           '-16'
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '6'
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '6'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '2'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '2'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '2'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '2'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '2'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '2'
+  - String:          "\n"
+  - String:          'cmpb	'
+  - String:          ': '
+  - INST_cmpb:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '1'
+  - String:          "\n"
+  - String:          'movzbl	'
+  - String:          ': '
+  - INST_movzbl:     '1'
+  - String:          "\n"
+  - String:          'subq	'
+  - String:          ': '
+  - INST_subq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 73, Column: 29 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'cmpb	'
+  - String:          ': '
+  - INST_cmpb:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 74, Column: 8 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'testl	'
+  - String:          ': '
+  - INST_testl:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 79, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 84, Column: 14 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'orl	'
+  - String:          ': '
+  - INST_orl:        '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 85, Column: 15 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'cmpb	'
+  - String:          ': '
+  - INST_cmpb:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 85, Column: 31 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'cmpb	'
+  - String:          ': '
+  - INST_cmpb:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '2'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '2'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '2'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'cmpb	'
+  - String:          ': '
+  - INST_cmpb:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '1'
+  - String:          "\n"
+  - String:          'movb	'
+  - String:          ': '
+  - INST_movb:       '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 89, Column: 14 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'movb	'
+  - String:          ': '
+  - INST_movb:       '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 92, Column: 15 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movb	'
+  - String:          ': '
+  - INST_movb:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 84, Column: 14 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .thread
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'orl	'
+  - String:          ': '
+  - INST_orl:        '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 98, Column: 4 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 0, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '3'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 95, Column: 5 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .thread60
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'jmp	'
+  - String:          ': '
+  - INST_jmp:        '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 75, Column: 14 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'movslq	'
+  - String:          ': '
+  - INST_movslq:     '2'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          cmov
+  - String:          ': '
+  - INST_cmov:       '1'
+  - String:          "\n"
+  - String:          'imulq	'
+  - String:          ': '
+  - INST_imulq:      '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'testl	'
+  - String:          ': '
+  - INST_testl:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 0, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_print_results.cpp, Line: 101, Column: 2 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '27'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '27'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '26'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '13'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '12'
+  - String:          "\n"
+  - String:          'popq	'
+  - String:          ': '
+  - INST_popq:       '6'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '3'
+  - String:          "\n"
+  - String:          cmov
+  - String:          ': '
+  - INST_cmov:       '2'
+  - String:          "\n"
+  - String:          'movb	'
+  - String:          ': '
+  - INST_movb:       '2'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '2'
+  - String:          "\n"
+  - String:          'cmpl	'
+  - String:          ': '
+  - INST_cmpl:       '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_print_results.cpp, Line: 70, Column: 0 }
+Function:        _Z15c_print_resultsPcciiiiddS_iS_S_S_S_S_S_S_S_S_S_
+Args:
+  - NumInstructions: '213'
+  - String:          ' instructions in function'
+...

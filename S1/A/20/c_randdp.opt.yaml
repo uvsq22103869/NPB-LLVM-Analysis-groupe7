@@ -1,0 +1,636 @@
+--- !Passed
+Pass:            slp-vectorizer
+Name:            VectorizedList
+DebugLoc:        { File: c_randdp.cpp, Line: 90, Column: 9 }
+Function:        _Z6randlcPdd
+Args:
+  - String:          'SLP vectorized with cost '
+  - Cost:            '-9'
+  - String:          ' and with tree size '
+  - TreeSize:        '8'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotBeneficial
+DebugLoc:        { File: c_randdp.cpp, Line: 102, Column: 20 }
+Function:        _Z6randlcPdd
+Args:
+  - String:          'List vectorization was possible but not beneficial with cost '
+  - Cost:            '0'
+  - String:          ' >= '
+  - Treshold:        '0'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotPossible
+DebugLoc:        { File: c_randdp.cpp, Line: 88, Column: 101 }
+Function:        _Z6randlcPdd
+Args:
+  - String:          'Cannot SLP vectorize list: only 2 elements of buildvector, trying reduction first.'
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotPossible
+DebugLoc:        { File: c_randdp.cpp, Line: 88, Column: 101 }
+Function:        _Z6randlcPdd
+Args:
+  - String:          'Cannot SLP vectorize list: vectorization was impossible'
+  - String:          ' with available vectorization factors'
+...
+--- !Analysis
+Pass:            loop-vectorize
+Name:            NonReductionValueUsedOutsideLoop
+DebugLoc:        { File: c_randdp.cpp, Line: 155, Column: 2 }
+Function:        _Z6vranlciPddS_
+Args:
+  - String:          'loop not vectorized: '
+  - String:          value that could not be identified as reduction is used outside the loop
+...
+--- !Missed
+Pass:            loop-vectorize
+Name:            MissedDetails
+DebugLoc:        { File: c_randdp.cpp, Line: 155, Column: 2 }
+Function:        _Z6vranlciPddS_
+Args:
+  - String:          loop not vectorized
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z6randlcPdd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '40'
+  - String:          '; Delta: '
+  - Delta:           '40'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - Pass:            Machine Common Subexpression Elimination
+  - String:          ': Function: '
+  - Function:        _Z6randlcPdd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '40'
+  - String:          ' to '
+  - MIInstrsAfter:   '32'
+  - String:          '; Delta: '
+  - Delta:           '-8'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z6randlcPdd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '32'
+  - String:          ' to '
+  - MIInstrsAfter:   '54'
+  - String:          '; Delta: '
+  - Delta:           '22'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        _Z6randlcPdd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '54'
+  - String:          ' to '
+  - MIInstrsAfter:   '37'
+  - String:          '; Delta: '
+  - Delta:           '-17'
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 1 }
+Function:        _Z6randlcPdd
+Args:
+  - NumVRCopies:     '3'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '3.000000e+00'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z6randlcPdd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '37'
+  - String:          ' to '
+  - MIInstrsAfter:   '34'
+  - String:          '; Delta: '
+  - Delta:           '-3'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - NumStackBytes:   '0'
+  - String:          ' stack bytes in function '''
+  - Function:        _Z6randlcPdd
+  - String:          ''''
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - String:          "\nFunction: _Z6randlcPdd"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_randdp.cpp, Line: 88, Column: 101 }
+Function:        _Z6randlcPdd
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'mulsd	'
+  - String:          ': '
+  - INST_mulsd:      '9'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '5'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '4'
+  - String:          "\n"
+  - String:          'cvtdq2pd	'
+  - String:          ': '
+  - INST_cvtdq2pd:   '3'
+  - String:          "\n"
+  - String:          'cvttpd2dq	'
+  - String:          ': '
+  - INST_cvttpd2dq:  '3'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '3'
+  - String:          "\n"
+  - String:          'mulpd	'
+  - String:          ': '
+  - INST_mulpd:      '2'
+  - String:          "\n"
+  - String:          'unpckhpd	'
+  - String:          ': '
+  - INST_unpckhpd:   '2'
+  - String:          "\n"
+  - String:          'addpd	'
+  - String:          ': '
+  - INST_addpd:      '1'
+  - String:          "\n"
+  - String:          'movhpd	'
+  - String:          ': '
+  - INST_movhpd:     '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_randdp.cpp, Line: 80, Column: 0 }
+Function:        _Z6randlcPdd
+Args:
+  - NumInstructions: '34'
+  - String:          ' instructions in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Canonicalize natural loops
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '63'
+  - String:          ' to '
+  - IRInstrsAfter:   '64'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionIRSizeChange
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Canonicalize natural loops
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '36'
+  - String:          ' to '
+  - IRInstrsAfter:   '37'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Loop Strength Reduction
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '64'
+  - String:          ' to '
+  - IRInstrsAfter:   '65'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionIRSizeChange
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Loop Strength Reduction
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '37'
+  - String:          ' to '
+  - IRInstrsAfter:   '38'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            IRSizeChange
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            CodeGen Prepare
+  - String:          ': IR instruction count changed from '
+  - IRInstrsBefore:  '65'
+  - String:          ' to '
+  - IRInstrsAfter:   '64'
+  - String:          '; Delta: '
+  - DeltaInstrCount: '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '61'
+  - String:          '; Delta: '
+  - Delta:           '61'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Early Machine Loop Invariant Code Motion
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '61'
+  - String:          ' to '
+  - MIInstrsAfter:   '63'
+  - String:          '; Delta: '
+  - Delta:           '2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Machine Common Subexpression Elimination
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '63'
+  - String:          ' to '
+  - MIInstrsAfter:   '56'
+  - String:          '; Delta: '
+  - Delta:           '-7'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Eliminate PHI nodes for register allocation
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '56'
+  - String:          ' to '
+  - MIInstrsAfter:   '62'
+  - String:          '; Delta: '
+  - Delta:           '6'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '62'
+  - String:          ' to '
+  - MIInstrsAfter:   '83'
+  - String:          '; Delta: '
+  - Delta:           '21'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '83'
+  - String:          ' to '
+  - MIInstrsAfter:   '57'
+  - String:          '; Delta: '
+  - Delta:           '-26'
+...
+--- !Missed
+Pass:            regalloc
+Name:            LoopSpillReloadCopies
+DebugLoc:        { File: c_randdp.cpp, Line: 155, Column: 2 }
+Function:        _Z6vranlciPddS_
+Args:
+  - NumVRCopies:     '6'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.200000e+02'
+  - String:          ' total copies cost '
+  - String:          generated in loop
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 1 }
+Function:        _Z6vranlciPddS_
+Args:
+  - NumVRCopies:     '7'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.206250e+02'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '57'
+  - String:          ' to '
+  - MIInstrsAfter:   '53'
+  - String:          '; Delta: '
+  - Delta:           '-4'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Shrink Wrapping analysis
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '53'
+  - String:          ' to '
+  - MIInstrsAfter:   '54'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - NumStackBytes:   '0'
+  - String:          ' stack bytes in function '''
+  - Function:        _Z6vranlciPddS_
+  - String:          ''''
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - Pass:            Control Flow Optimizer
+  - String:          ': Function: '
+  - Function:        _Z6vranlciPddS_
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '54'
+  - String:          ' to '
+  - MIInstrsAfter:   '51'
+  - String:          '; Delta: '
+  - Delta:           '-3'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - String:          "\nFunction: _Z6vranlciPddS_"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_randdp.cpp, Line: 148, Column: 6 }
+Function:        _Z6vranlciPddS_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          'testl	'
+  - String:          ': '
+  - INST_testl:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z6vranlciPddS_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .lr.ph.preheader
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '6'
+  - String:          "\n"
+  - String:          'mulsd	'
+  - String:          ': '
+  - INST_mulsd:      '2'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '1'
+  - String:          "\n"
+  - String:          'cvtdq2pd	'
+  - String:          ': '
+  - INST_cvtdq2pd:   '1'
+  - String:          "\n"
+  - String:          'cvttpd2dq	'
+  - String:          ': '
+  - INST_cvttpd2dq:  '1'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_randdp.cpp, Line: 163, Column: 102 }
+Function:        _Z6vranlciPddS_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      .lr.ph
+  - String:          "\n"
+  - String:          'mulsd	'
+  - String:          ': '
+  - INST_mulsd:      '11'
+  - String:          "\n"
+  - String:          'movapd	'
+  - String:          ': '
+  - INST_movapd:     '6'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '5'
+  - String:          "\n"
+  - String:          'cvtdq2pd	'
+  - String:          ': '
+  - INST_cvtdq2pd:   '3'
+  - String:          "\n"
+  - String:          'cvttpd2dq	'
+  - String:          ': '
+  - INST_cvttpd2dq:  '3'
+  - String:          "\n"
+  - String:          'cmpq	'
+  - String:          ': '
+  - INST_cmpq:       '1'
+  - String:          "\n"
+  - String:          'incq	'
+  - String:          ': '
+  - INST_incq:       '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: c_randdp.cpp, Line: 174, Column: 10 }
+Function:        _Z6vranlciPddS_
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ._crit_edge
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_randdp.cpp, Line: 136, Column: 0 }
+Function:        _Z6vranlciPddS_
+Args:
+  - NumInstructions: '51'
+  - String:          ' instructions in function'
+...

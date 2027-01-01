@@ -1,0 +1,509 @@
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+Function:        _Z6wtime_Pd
+Args:
+  - Callee:          gettimeofday
+    DebugLoc:        { File: '/usr/include/x86_64-linux-gnu/sys/time.h', 
+                       Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          _Z6wtime_Pd
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+Function:        _Z6wtime_Pd
+Args:
+  - Callee:          gettimeofday
+    DebugLoc:        { File: '/usr/include/x86_64-linux-gnu/sys/time.h', 
+                       Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          _Z6wtime_Pd
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: '../common/wtime.cpp', Line: 51, Column: 6 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i32
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: '../common/wtime.cpp', Line: 51, Column: 24 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i64
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 11 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i64
+  - String:          ' not eliminated'
+  - String:          ' in favor of '
+  - OtherAccess:     load
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 51, Column: 24 }
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+...
+--- !Passed
+Pass:            gvn
+Name:            LoadPRE
+DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 11 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          load eliminated by PRE
+...
+--- !Passed
+Pass:            gvn
+Name:            LoadElim
+DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 20 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i32
+  - String:          ' eliminated'
+  - String:          ' in favor of '
+  - InfavorOfValue:  phi
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 20 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 37 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i64
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: '../common/wtime.cpp', Line: 51, Column: 6 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i32
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 11 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i64
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 37 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'load of type '
+  - Type:            i64
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: '../common/wtime.cpp', Line: 50, Column: 2 }
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '31'
+  - String:          '; Delta: '
+  - Delta:           '31'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            X86 PIC Global Base Reg Initialization
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '31'
+  - String:          ' to '
+  - MIInstrsAfter:   '32'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Merge disjoint stack slots
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '32'
+  - String:          ' to '
+  - MIInstrsAfter:   '30'
+  - String:          '; Delta: '
+  - Delta:           '-2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Remove dead machine instructions
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '30'
+  - String:          ' to '
+  - MIInstrsAfter:   '29'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Machine Common Subexpression Elimination
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '29'
+  - String:          ' to '
+  - MIInstrsAfter:   '28'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Eliminate PHI nodes for register allocation
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '28'
+  - String:          ' to '
+  - MIInstrsAfter:   '30'
+  - String:          '; Delta: '
+  - Delta:           '2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '30'
+  - String:          ' to '
+  - MIInstrsAfter:   '33'
+  - String:          '; Delta: '
+  - Delta:           '3'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '33'
+  - String:          ' to '
+  - MIInstrsAfter:   '25'
+  - String:          '; Delta: '
+  - Delta:           '-8'
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 1 }
+Function:        _Z6wtime_Pd
+Args:
+  - NumVRCopies:     '2'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.380952e+00'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '25'
+  - String:          ' to '
+  - MIInstrsAfter:   '24'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - NumStackBytes:   '40'
+  - String:          ' stack bytes in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            'Prologue/Epilogue Insertion & Frame Finalization'
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '24'
+  - String:          ' to '
+  - MIInstrsAfter:   '36'
+  - String:          '; Delta: '
+  - Delta:           '12'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - Pass:            Control Flow Optimizer
+  - String:          ': Function: '
+  - Function:        _Z6wtime_Pd
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '36'
+  - String:          ' to '
+  - MIInstrsAfter:   '35'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          "\nFunction: _Z6wtime_Pd"
+  - String:          "\nOffset: [SP"
+  - Offset:          '-8'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-16'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-32'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '16'
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '2'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '2'
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '2'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          j
+  - String:          ': '
+  - INST_j:          '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'subq	'
+  - String:          ': '
+  - INST_subq:       '1'
+  - String:          "\n"
+  - String:          'testl	'
+  - String:          ': '
+  - INST_testl:      '1'
+  - String:          "\n"
+  - String:          'xorl	'
+  - String:          ': '
+  - INST_xorl:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: '../common/wtime.cpp', Line: 51, Column: 19 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '2'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+DebugLoc:        { File: '../common/wtime.cpp', Line: 52, Column: 20 }
+Function:        _Z6wtime_Pd
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'popq	'
+  - String:          ': '
+  - INST_popq:       '2'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '1'
+  - String:          "\n"
+  - String:          'cvtsi2sd	'
+  - String:          ': '
+  - INST_cvtsi2sd:   '1'
+  - String:          "\n"
+  - String:          'cvtsi2sdq	'
+  - String:          ': '
+  - INST_cvtsi2sdq:  '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          'movslq	'
+  - String:          ': '
+  - INST_movslq:     '1'
+  - String:          "\n"
+  - String:          'mulsd	'
+  - String:          ': '
+  - INST_mulsd:      '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+  - String:          'subq	'
+  - String:          ': '
+  - INST_subq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: '../common/wtime.cpp', Line: 47, Column: 0 }
+Function:        _Z6wtime_Pd
+Args:
+  - NumInstructions: '27'
+  - String:          ' instructions in function'
+...

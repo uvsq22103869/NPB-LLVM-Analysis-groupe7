@@ -1,0 +1,1053 @@
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_timers.cpp, Line: 55, Column: 2 }
+Function:        _Z12elapsed_timev
+Args:
+  - Callee:          _Z6wtime_Pd
+    DebugLoc:        { File: c_timers.cpp, Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          _Z12elapsed_timev
+    DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            inline
+Name:            NoDefinition
+DebugLoc:        { File: c_timers.cpp, Line: 55, Column: 2 }
+Function:        _Z12elapsed_timev
+Args:
+  - Callee:          _Z6wtime_Pd
+    DebugLoc:        { File: c_timers.cpp, Line: 0, Column: 0 }
+  - String:          ' will not be inlined into '
+  - Caller:          _Z12elapsed_timev
+    DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+  - String:          ' because its definition is unavailable'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_timers.cpp, Line: 56, Column: 9 }
+Function:        _Z12elapsed_timev
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_timers.cpp, Line: 55, Column: 2 }
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: c_timers.cpp, Line: 72, Column: 13 }
+Function:        _Z11timer_starti
+Args:
+  - String:          ''''
+  - Callee:          _Z12elapsed_timev
+    DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          _Z11timer_starti
+    DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '15'
+  - String:          ', threshold='
+  - Threshold:       '375'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          timer_start
+  - String:          ':'
+  - Line:            '1'
+  - String:          ':'
+  - Column:          '13'
+  - String:          ';'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_timers.cpp, Line: 56, Column: 9 }
+Function:        _Z11timer_starti
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_timers.cpp, Line: 55, Column: 2 }
+...
+--- !Passed
+Pass:            inline
+Name:            Inlined
+DebugLoc:        { File: c_timers.cpp, Line: 80, Column: 8 }
+Function:        _Z10timer_stopi
+Args:
+  - String:          ''''
+  - Callee:          _Z12elapsed_timev
+    DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+  - String:          ''' inlined into '''
+  - Caller:          _Z10timer_stopi
+    DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+  - String:          ''''
+  - String:          ' with '
+  - String:          '(cost='
+  - Cost:            '15'
+  - String:          ', threshold='
+  - Threshold:       '375'
+  - String:          ')'
+  - String:          ' at callsite '
+  - String:          timer_stop
+  - String:          ':'
+  - Line:            '2'
+  - String:          ':'
+  - Column:          '8'
+  - String:          ';'
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_timers.cpp, Line: 56, Column: 9 }
+Function:        _Z10timer_stopi
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_timers.cpp, Line: 55, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_timers.cpp, Line: 81, Column: 12 }
+Function:        _Z10timer_stopi
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_timers.cpp, Line: 55, Column: 2 }
+...
+--- !Missed
+Pass:            gvn
+Name:            LoadClobbered
+DebugLoc:        { File: c_timers.cpp, Line: 82, Column: 13 }
+Function:        _Z10timer_stopi
+Args:
+  - String:          'load of type '
+  - Type:            double
+  - String:          ' not eliminated'
+  - String:          ' because it is clobbered by '
+  - ClobberedBy:     call
+    DebugLoc:        { File: c_timers.cpp, Line: 55, Column: 2 }
+...
+--- !Missed
+Pass:            slp-vectorizer
+Name:            NotPossible
+DebugLoc:        { File: c_timers.cpp, Line: 56, Column: 9 }
+Function:        _Z10timer_stopi
+Args:
+  - String:          'Cannot SLP vectorize list: vectorization was impossible'
+  - String:          ' with available vectorization factors'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+Function:        _Z12elapsed_timev
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z12elapsed_timev
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '10'
+  - String:          '; Delta: '
+  - Delta:           '10'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+Function:        _Z12elapsed_timev
+Args:
+  - Pass:            Merge disjoint stack slots
+  - String:          ': Function: '
+  - Function:        _Z12elapsed_timev
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '10'
+  - String:          ' to '
+  - MIInstrsAfter:   '8'
+  - String:          '; Delta: '
+  - Delta:           '-2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+Function:        _Z12elapsed_timev
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z12elapsed_timev
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '8'
+  - String:          ' to '
+  - MIInstrsAfter:   '6'
+  - String:          '; Delta: '
+  - Delta:           '-2'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+Function:        _Z12elapsed_timev
+Args:
+  - NumStackBytes:   '8'
+  - String:          ' stack bytes in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+Function:        _Z12elapsed_timev
+Args:
+  - Pass:            'Prologue/Epilogue Insertion & Frame Finalization'
+  - String:          ': Function: '
+  - Function:        _Z12elapsed_timev
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '6'
+  - String:          ' to '
+  - MIInstrsAfter:   '8'
+  - String:          '; Delta: '
+  - Delta:           '2'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+Function:        _Z12elapsed_timev
+Args:
+  - String:          "\nFunction: _Z12elapsed_timev"
+  - String:          "\nOffset: [SP"
+  - Offset:          '-8'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z12elapsed_timev
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          'popq	'
+  - String:          ': '
+  - INST_popq:       '1'
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_timers.cpp, Line: 53, Column: 0 }
+Function:        _Z12elapsed_timev
+Args:
+  - NumInstructions: '6'
+  - String:          ' instructions in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z11timer_cleari
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '6'
+  - String:          '; Delta: '
+  - Delta:           '6'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - Pass:            X86 PIC Global Base Reg Initialization
+  - String:          ': Function: '
+  - Function:        _Z11timer_cleari
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '6'
+  - String:          ' to '
+  - MIInstrsAfter:   '7'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z11timer_cleari
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '7'
+  - String:          ' to '
+  - MIInstrsAfter:   '8'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        _Z11timer_cleari
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '8'
+  - String:          ' to '
+  - MIInstrsAfter:   '7'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z11timer_cleari
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '7'
+  - String:          ' to '
+  - MIInstrsAfter:   '6'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - NumStackBytes:   '0'
+  - String:          ' stack bytes in function'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - String:          "\nFunction: _Z11timer_cleari"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z11timer_cleari
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'movslq	'
+  - String:          ': '
+  - INST_movslq:     '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_timers.cpp, Line: 64, Column: 0 }
+Function:        _Z11timer_cleari
+Args:
+  - NumInstructions: '6'
+  - String:          ' instructions in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z11timer_starti
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '14'
+  - String:          '; Delta: '
+  - Delta:           '14'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - Pass:            X86 PIC Global Base Reg Initialization
+  - String:          ': Function: '
+  - Function:        _Z11timer_starti
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '14'
+  - String:          ' to '
+  - MIInstrsAfter:   '15'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - Pass:            Merge disjoint stack slots
+  - String:          ': Function: '
+  - Function:        _Z11timer_starti
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '15'
+  - String:          ' to '
+  - MIInstrsAfter:   '13'
+  - String:          '; Delta: '
+  - Delta:           '-2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z11timer_starti
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '13'
+  - String:          ' to '
+  - MIInstrsAfter:   '14'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        _Z11timer_starti
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '14'
+  - String:          ' to '
+  - MIInstrsAfter:   '13'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 1 }
+Function:        _Z11timer_starti
+Args:
+  - NumVRCopies:     '1'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.000000e+00'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z11timer_starti
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '13'
+  - String:          ' to '
+  - MIInstrsAfter:   '12'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - NumStackBytes:   '24'
+  - String:          ' stack bytes in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - Pass:            'Prologue/Epilogue Insertion & Frame Finalization'
+  - String:          ': Function: '
+  - Function:        _Z11timer_starti
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '12'
+  - String:          ' to '
+  - MIInstrsAfter:   '24'
+  - String:          '; Delta: '
+  - Delta:           '12'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - String:          "\nFunction: _Z11timer_starti"
+  - String:          "\nOffset: [SP"
+  - Offset:          '-8'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-16'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-24'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z11timer_starti
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '3'
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '2'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '2'
+  - String:          "\n"
+  - String:          'popq	'
+  - String:          ': '
+  - INST_popq:       '2'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'movslq	'
+  - String:          ': '
+  - INST_movslq:     '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_timers.cpp, Line: 71, Column: 0 }
+Function:        _Z11timer_starti
+Args:
+  - NumInstructions: '16'
+  - String:          ' instructions in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z10timer_stopi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '18'
+  - String:          '; Delta: '
+  - Delta:           '18'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - Pass:            X86 PIC Global Base Reg Initialization
+  - String:          ': Function: '
+  - Function:        _Z10timer_stopi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '18'
+  - String:          ' to '
+  - MIInstrsAfter:   '19'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - Pass:            Merge disjoint stack slots
+  - String:          ': Function: '
+  - Function:        _Z10timer_stopi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '19'
+  - String:          ' to '
+  - MIInstrsAfter:   '17'
+  - String:          '; Delta: '
+  - Delta:           '-2'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z10timer_stopi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '17'
+  - String:          ' to '
+  - MIInstrsAfter:   '21'
+  - String:          '; Delta: '
+  - Delta:           '4'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        _Z10timer_stopi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '21'
+  - String:          ' to '
+  - MIInstrsAfter:   '17'
+  - String:          '; Delta: '
+  - Delta:           '-4'
+...
+--- !Missed
+Pass:            regalloc
+Name:            SpillReloadCopies
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 1 }
+Function:        _Z10timer_stopi
+Args:
+  - NumVRCopies:     '1'
+  - String:          ' virtual registers copies '
+  - TotalCopiesCost: '1.000000e+00'
+  - String:          ' total copies cost '
+  - String:          generated in function
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z10timer_stopi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '17'
+  - String:          ' to '
+  - MIInstrsAfter:   '16'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - NumStackBytes:   '24'
+  - String:          ' stack bytes in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - Pass:            'Prologue/Epilogue Insertion & Frame Finalization'
+  - String:          ': Function: '
+  - Function:        _Z10timer_stopi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '16'
+  - String:          ' to '
+  - MIInstrsAfter:   '28'
+  - String:          '; Delta: '
+  - Delta:           '12'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - String:          "\nFunction: _Z10timer_stopi"
+  - String:          "\nOffset: [SP"
+  - Offset:          '-8'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '16'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-16'
+  - String:          '], Type: '
+  - Type:            Spill
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+  - String:          "\nOffset: [SP"
+  - Offset:          '-24'
+  - String:          '], Type: '
+  - Type:            Variable
+  - String:          ', Align: '
+  - Align:           '8'
+  - String:          ', Size: '
+  - Size:            '8'
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z10timer_stopi
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '3'
+  - String:          "\n"
+  - String:          'pushq	'
+  - String:          ': '
+  - INST_pushq:      '3'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '2'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '2'
+  - String:          "\n"
+  - String:          'popq	'
+  - String:          ': '
+  - INST_popq:       '2'
+  - String:          "\n"
+  - String:          'addsd	'
+  - String:          ': '
+  - INST_addsd:      '1'
+  - String:          "\n"
+  - String:          'callq	'
+  - String:          ': '
+  - INST_callq:      '1'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '1'
+  - String:          "\n"
+  - String:          'movl	'
+  - String:          ': '
+  - INST_movl:       '1'
+  - String:          "\n"
+  - String:          'movq	'
+  - String:          ': '
+  - INST_movq:       '1'
+  - String:          "\n"
+  - String:          'movslq	'
+  - String:          ': '
+  - INST_movslq:     '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+  - String:          'subsd	'
+  - String:          ': '
+  - INST_subsd:      '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_timers.cpp, Line: 78, Column: 0 }
+Function:        _Z10timer_stopi
+Args:
+  - NumInstructions: '20'
+  - String:          ' instructions in function'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - Pass:            'X86 DAG->DAG Instruction Selection'
+  - String:          ': Function: '
+  - Function:        _Z10timer_readi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '0'
+  - String:          ' to '
+  - MIInstrsAfter:   '7'
+  - String:          '; Delta: '
+  - Delta:           '7'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - Pass:            X86 PIC Global Base Reg Initialization
+  - String:          ': Function: '
+  - Function:        _Z10timer_readi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '7'
+  - String:          ' to '
+  - MIInstrsAfter:   '8'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - Pass:            Two-Address instruction pass
+  - String:          ': Function: '
+  - Function:        _Z10timer_readi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '8'
+  - String:          ' to '
+  - MIInstrsAfter:   '9'
+  - String:          '; Delta: '
+  - Delta:           '1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - Pass:            Register Coalescer
+  - String:          ': Function: '
+  - Function:        _Z10timer_readi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '9'
+  - String:          ' to '
+  - MIInstrsAfter:   '8'
+  - String:          '; Delta: '
+  - Delta:           '-1'
+...
+--- !Analysis
+Pass:            size-info
+Name:            FunctionMISizeChange
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - Pass:            Virtual Register Rewriter
+  - String:          ': Function: '
+  - Function:        _Z10timer_readi
+  - String:          ': '
+  - String:          'MI Instruction count changed from '
+  - MIInstrsBefore:  '8'
+  - String:          ' to '
+  - MIInstrsAfter:   '6'
+  - String:          '; Delta: '
+  - Delta:           '-2'
+...
+--- !Analysis
+Pass:            prologepilog
+Name:            StackSize
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - NumStackBytes:   '0'
+  - String:          ' stack bytes in function'
+...
+--- !Analysis
+Pass:            stack-frame-layout
+Name:            StackLayout
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - String:          "\nFunction: _Z10timer_readi"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionMix
+Function:        _Z10timer_readi
+Args:
+  - String:          'BasicBlock: '
+  - BasicBlock:      ''
+  - String:          "\n"
+  - String:          'addq	'
+  - String:          ': '
+  - INST_addq:       '1'
+  - String:          "\n"
+  - String:          'leaq	'
+  - String:          ': '
+  - INST_leaq:       '1'
+  - String:          "\n"
+  - String:          'movabsq	'
+  - String:          ': '
+  - INST_movabsq:    '1'
+  - String:          "\n"
+  - String:          'movsd	'
+  - String:          ': '
+  - INST_movsd:      '1'
+  - String:          "\n"
+  - String:          'movslq	'
+  - String:          ': '
+  - INST_movslq:     '1'
+  - String:          "\n"
+  - String:          retq
+  - String:          ': '
+  - INST_retq:       '1'
+  - String:          "\n"
+...
+--- !Analysis
+Pass:            asm-printer
+Name:            InstructionCount
+DebugLoc:        { File: c_timers.cpp, Line: 89, Column: 0 }
+Function:        _Z10timer_readi
+Args:
+  - NumInstructions: '6'
+  - String:          ' instructions in function'
+...

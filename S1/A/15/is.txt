@@ -1,0 +1,616 @@
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.26
+ Mop/s total     =                   318.75
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,182.61 msec task-clock                                                            
+     4,219,800,208      cycles                                                                
+     3,774,790,432      instructions                                                          
+        61,145,779      cache-references                                                      
+        42,420,562      cache-misses                                                          
+            17,030      page-faults                                                           
+
+       1.188462675 seconds time elapsed
+
+       1.156233000 seconds user
+       0.032006000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.45 Joules power/energy-pkg/                                                     
+              9.46 Joules power/energy-cores/                                                   
+
+       1.219368491 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.26
+ Mop/s total     =                   318.58
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,182.84 msec task-clock                                                            
+     4,218,256,343      cycles                                                                
+     3,774,503,798      instructions                                                          
+        61,217,517      cache-references                                                      
+        42,416,167      cache-misses                                                          
+            17,029      page-faults                                                           
+
+       1.188496383 seconds time elapsed
+
+       1.158303000 seconds user
+       0.029981000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.46 Joules power/energy-pkg/                                                     
+              9.45 Joules power/energy-cores/                                                   
+
+       1.213268930 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.26
+ Mop/s total     =                   320.96
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,178.52 msec task-clock                                                            
+     4,206,559,683      cycles                                                                
+     3,769,295,947      instructions                                                          
+        61,143,838      cache-references                                                      
+        42,401,438      cache-misses                                                          
+            17,030      page-faults                                                           
+
+       1.185035345 seconds time elapsed
+
+       1.154787000 seconds user
+       0.029994000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.66 Joules power/energy-pkg/                                                     
+              9.52 Joules power/energy-cores/                                                   
+
+       1.209925829 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.27
+ Mop/s total     =                   316.35
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,182.21 msec task-clock                                                            
+     4,218,527,296      cycles                                                                
+     3,771,063,441      instructions                                                          
+        61,975,365      cache-references                                                      
+        42,724,761      cache-misses                                                          
+            17,031      page-faults                                                           
+
+       1.187685707 seconds time elapsed
+
+       1.159563000 seconds user
+       0.028013000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.49 Joules power/energy-pkg/                                                     
+              9.52 Joules power/energy-cores/                                                   
+
+       1.211837309 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.26
+ Mop/s total     =                   319.76
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,178.51 msec task-clock                                                            
+     4,208,359,675      cycles                                                                
+     3,768,699,681      instructions                                                          
+        61,131,402      cache-references                                                      
+        41,818,314      cache-misses                                                          
+            17,029      page-faults                                                           
+
+       1.185405469 seconds time elapsed
+
+       1.152139000 seconds user
+       0.032003000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.32 Joules power/energy-pkg/                                                     
+              9.35 Joules power/energy-cores/                                                   
+
+       1.208941044 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.27
+ Mop/s total     =                   315.62
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,182.99 msec task-clock                                                            
+     4,220,727,582      cycles                                                                
+     3,772,414,169      instructions                                                          
+        62,009,172      cache-references                                                      
+        42,719,016      cache-misses                                                          
+            17,030      page-faults                                                           
+
+       1.188606810 seconds time elapsed
+
+       1.160006000 seconds user
+       0.027976000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.46 Joules power/energy-pkg/                                                     
+              9.48 Joules power/energy-cores/                                                   
+
+       1.212814382 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.26
+ Mop/s total     =                   317.64
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,182.33 msec task-clock                                                            
+     4,215,777,481      cycles                                                                
+     3,776,021,770      instructions                                                          
+        61,387,253      cache-references                                                      
+        42,540,967      cache-misses                                                          
+            17,031      page-faults                                                           
+
+       1.188378495 seconds time elapsed
+
+       1.159951000 seconds user
+       0.027998000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.51 Joules power/energy-pkg/                                                     
+              9.46 Joules power/energy-cores/                                                   
+
+       1.213607967 seconds time elapsed
+
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - IS Benchmark
+
+ Size:  8388608  (class A)
+ Iterations:   10
+
+
+   iteration
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+
+
+ IS Benchmark Completed
+ class_npb       =                        A
+ Size            =                  8388608
+ Iterations      =                       10
+ Time in seconds =                     0.26
+ Mop/s total     =                   321.64
+ Operation type  =              keys ranked
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   15.0.7
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_15/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/is.A':
+
+          1,177.28 msec task-clock                                                            
+     4,209,824,001      cycles                                                                
+     3,775,883,072      instructions                                                          
+        61,382,318      cache-references                                                      
+        42,443,206      cache-misses                                                          
+            17,029      page-faults                                                           
+
+       1.182912026 seconds time elapsed
+
+       1.147644000 seconds user
+       0.035019000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             10.25 Joules power/energy-pkg/                                                     
+              9.31 Joules power/energy-cores/                                                   
+
+       1.206761318 seconds time elapsed
+

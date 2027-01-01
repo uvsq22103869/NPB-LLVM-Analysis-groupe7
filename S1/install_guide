@@ -1,0 +1,37 @@
+git clone --branch release/15.x --single-branch --depth 1 https://github.com/llvm/llvm-project.git
+
+cmake -G Ninja -S $llvm/llvm -B $build_llvm \
+      -DLLVM_ENABLE_PROJECTS="clang" \
+      -DLLVM_ENABLE_RUNTIMES="openmp" \
+      -DLLVM_INSTALL_UTILS=ON \
+      -DCMAKE_INSTALL_PREFIX=$installprefix \
+      -DCMAKE_BUILD_TYPE=Release
+ -DLLVM_INCLUDE_TESTS=OFF \
+  -DLLVM_INCLUDE_EXAMPLES=OFF \
+  -DLLVM_INCLUDE_BENCHMARKS=OFF \
+  -DCLANG_INCLUDE_TESTS=OFF
+  
+ninja -C $build_llvm install
+  
+cmake -G Ninja -S src/llvm -B llvm_23/build \
+	-DLLVM_ENABLE_PROJECTS="clang" \
+	-DLLVM_INSTALL_UTILS=ON \
+	-DLLVM_INCLUDE_TESTS=OFF \
+	-DLLVM_INCLUDE_EXAMPLES=OFF \
+	-DLLVM_INCLUDE_BENCHMARKS=OFF \
+	-DCLANG_INCLUDE_TESTS=OFF\
+	-DCMAKE_INSTALL_PREFIX=llvm_23/install \
+	-DCMAKE_BUILD_TYPE=Release
+
+ninja -C llvm_23/build install -j4
+  
+  
+  Clone les branches uniques de LLVM:
+git clone --branch <branch> --single-branch ---depth 1 <url>
+
+
+3. build + install llvm
+ 
+ 
+4. rm -r chaque build 
+ 

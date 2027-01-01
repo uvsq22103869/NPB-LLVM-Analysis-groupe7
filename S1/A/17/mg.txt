@@ -1,0 +1,576 @@
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.292 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.77
+ Mop/s total     =                  5022.95
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,062.54 msec task-clock                                                            
+    10,932,725,148      cycles                                                                
+    17,667,941,714      instructions                                                          
+       522,968,257      cache-references                                                      
+       234,555,741      cache-misses                                                          
+           110,647      page-faults                                                           
+
+       3.098690581 seconds time elapsed
+
+       2.877524000 seconds user
+       0.214964000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             30.29 Joules power/energy-pkg/                                                     
+             27.15 Joules power/energy-cores/                                                   
+
+       3.131240284 seconds time elapsed
+
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.298 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.78
+ Mop/s total     =                  5002.83
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,077.01 msec task-clock                                                            
+    10,951,304,935      cycles                                                                
+    17,684,193,449      instructions                                                          
+       521,485,138      cache-references                                                      
+       235,546,777      cache-misses                                                          
+           110,648      page-faults                                                           
+
+       3.107882004 seconds time elapsed
+
+       2.904306000 seconds user
+       0.203021000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             33.03 Joules power/energy-pkg/                                                     
+             28.33 Joules power/energy-cores/                                                   
+
+       3.132610227 seconds time elapsed
+
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.286 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.78
+ Mop/s total     =                  5011.91
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,063.47 msec task-clock                                                            
+    10,933,179,583      cycles                                                                
+    17,644,052,114      instructions                                                          
+       522,285,822      cache-references                                                      
+       235,120,912      cache-misses                                                          
+           110,647      page-faults                                                           
+
+       3.094398918 seconds time elapsed
+
+       2.877010000 seconds user
+       0.217000000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             30.43 Joules power/energy-pkg/                                                     
+             27.18 Joules power/energy-cores/                                                   
+
+       3.118762461 seconds time elapsed
+
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.290 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.78
+ Mop/s total     =                  5021.41
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,065.55 msec task-clock                                                            
+    10,942,011,979      cycles                                                                
+    17,666,088,885      instructions                                                          
+       519,778,780      cache-references                                                      
+       234,154,838      cache-misses                                                          
+           110,648      page-faults                                                           
+
+       3.096276897 seconds time elapsed
+
+       2.886748000 seconds user
+       0.208981000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             30.36 Joules power/energy-pkg/                                                     
+             27.25 Joules power/energy-cores/                                                   
+
+       3.120581750 seconds time elapsed
+
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.280 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.77
+ Mop/s total     =                  5038.05
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,052.77 msec task-clock                                                            
+    10,900,100,878      cycles                                                                
+    17,595,459,071      instructions                                                          
+       520,813,224      cache-references                                                      
+       234,149,781      cache-misses                                                          
+           110,649      page-faults                                                           
+
+       3.084431303 seconds time elapsed
+
+       2.879882000 seconds user
+       0.203920000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             30.21 Joules power/energy-pkg/                                                     
+             27.03 Joules power/energy-cores/                                                   
+
+       3.110114958 seconds time elapsed
+
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.284 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.77
+ Mop/s total     =                  5061.80
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,053.20 msec task-clock                                                            
+    10,917,289,355      cycles                                                                
+    17,641,872,078      instructions                                                          
+       521,018,013      cache-references                                                      
+       234,348,934      cache-misses                                                          
+           110,647      page-faults                                                           
+
+       3.085017113 seconds time elapsed
+
+       2.886386000 seconds user
+       0.197957000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             29.86 Joules power/energy-pkg/                                                     
+             26.96 Joules power/energy-cores/                                                   
+
+       3.109937732 seconds time elapsed
+
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.282 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.78
+ Mop/s total     =                  4987.77
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,063.21 msec task-clock                                                            
+    10,955,133,764      cycles                                                                
+    17,655,218,642      instructions                                                          
+       532,406,597      cache-references                                                      
+       237,871,984      cache-misses                                                          
+           110,646      page-faults                                                           
+
+       3.094651947 seconds time elapsed
+
+       2.894971000 seconds user
+       0.198929000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             30.13 Joules power/energy-pkg/                                                     
+             27.04 Joules power/energy-cores/                                                   
+
+       3.119392942 seconds time elapsed
+
+ No input file. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - MG Benchmark
+
+ Size: 256x256x256 (class_npb A)
+ Iterations:   4
+ Initialization time:           2.288 seconds
+  iter   1
+  iter   4
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is  2.4333653090693e-06
+ Error is    1.1330367179302e-13
+
+
+ MG Benchmark Completed
+ class_npb       =                        A
+ Size            =            256x 256x 256
+ Iterations      =                        4
+ Time in seconds =                     0.78
+ Mop/s total     =                  4990.47
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   17.0.6
+ Compile date    =              18 Dec 2026
+
+ Compile options:
+    CC           = /home/observer/Documents/M1/PPN/llvm_17/ins...
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -g -mcmodel=medium -gline-tables-only -...
+    CLINKFLAGS   = -O3 -mcmodel=medium
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+ Performance counter stats for './bin/mg.A':
+
+          3,068.79 msec task-clock                                                            
+    10,957,291,837      cycles                                                                
+    17,657,526,386      instructions                                                          
+       532,184,094      cache-references                                                      
+       237,755,356      cache-misses                                                          
+           110,647      page-faults                                                           
+
+       3.099439848 seconds time elapsed
+
+       2.906099000 seconds user
+       0.192940000 seconds sys
+
+
+
+ Performance counter stats for 'system wide':
+
+             30.22 Joules power/energy-pkg/                                                     
+             27.19 Joules power/energy-cores/                                                   
+
+       3.124224876 seconds time elapsed
+

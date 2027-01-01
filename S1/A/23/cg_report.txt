@@ -1,0 +1,145 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 5K of event 'cycles:u'
+# Event count (approx.): 4921281507
+#
+# Children      Self  Command  Shared Object         Symbol                                                                                  
+# ........  ........  .......  ....................  ........................................................................................
+#
+    99.97%    21.07%  cg.A     cg.A                  [.] main
+            |          
+            |--78.90%--main
+            |          |          
+            |          |--78.24%--conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)
+            |          |          
+            |           --0.66%--makea (inlined)
+            |                     |          
+            |                      --0.61%--sprnvc (inlined)
+            |                                randlc(double*, double)
+            |          
+             --21.07%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       |          
+                        --21.05%--makea (inlined)
+                                  |          
+                                   --20.94%--sparse (inlined)
+
+    99.97%     0.00%  cg.A     cg.A                  [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--78.24%--conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)
+               |          
+                --21.71%--makea (inlined)
+                          |          
+                          |--20.99%--sparse (inlined)
+                          |          
+                           --0.71%--sprnvc (inlined)
+                                     |          
+                                      --0.61%--randlc(double*, double)
+
+    99.97%     0.00%  cg.A     libc.so.6             [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--78.24%--conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)
+               |          
+                --21.71%--makea (inlined)
+                          |          
+                          |--20.99%--sparse (inlined)
+                          |          
+                           --0.71%--sprnvc (inlined)
+                                     |          
+                                      --0.61%--randlc(double*, double)
+
+    99.97%     0.00%  cg.A     libc.so.6             [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+               |--78.24%--conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)
+               |          
+                --21.71%--makea (inlined)
+                          |          
+                          |--20.99%--sparse (inlined)
+                          |          
+                           --0.71%--sprnvc (inlined)
+                                     |          
+                                      --0.61%--randlc(double*, double)
+
+    78.24%    78.24%  cg.A     cg.A                  [.] conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)
+
+    21.71%     0.00%  cg.A     cg.A                  [.] makea (inlined)
+            |
+            ---makea (inlined)
+               |          
+               |--20.99%--sparse (inlined)
+               |          
+                --0.71%--sprnvc (inlined)
+                          |          
+                           --0.61%--randlc(double*, double)
+
+    20.99%     0.00%  cg.A     cg.A                  [.] sparse (inlined)
+            |
+            ---sparse (inlined)
+
+     0.71%     0.00%  cg.A     cg.A                  [.] sprnvc (inlined)
+            |
+            ---sprnvc (inlined)
+               |          
+                --0.61%--randlc(double*, double)
+
+     0.61%     0.61%  cg.A     cg.A                  [.] randlc(double*, double)
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               makea (inlined)
+               sprnvc (inlined)
+               randlc(double*, double)
+
+     0.05%     0.05%  cg.A     [unknown]             [k] 0xffffffffbc400b90
+     0.03%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _start
+     0.03%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_start
+     0.03%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_start_final (inlined)
+     0.03%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_sysdep_start
+     0.03%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] dl_main
+     0.02%     0.00%  cg.A     cg.A                  [.] icnvrt (inlined)
+     0.02%     0.02%  cg.A     ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.02%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.02%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] elf_dynamic_do_Rela (inlined)
+     0.02%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] elf_machine_rela (inlined)
+     0.02%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] resolve_map (inlined)
+     0.02%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.01%     0.01%  cg.A     ld-linux-x86-64.so.2  [.] _dlfo_process_initial
+     0.01%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_find_object_init
+     0.01%     0.01%  cg.A     ld-linux-x86-64.so.2  [.] check_match
+     0.00%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_check_protected_symbol (inlined)
+     0.00%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_map_object_from_fd
+     0.00%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_map_object_deps
+     0.00%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_catch_exception
+     0.00%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] openaux
+     0.00%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_map_object
+     0.00%     0.00%  cg.A     ld-linux-x86-64.so.2  [.] _dl_map_segments (inlined)
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

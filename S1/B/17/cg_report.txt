@@ -1,0 +1,25 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 65K of event 'cycles:u'
+# Event count (approx.): 230377222157
+#
+# Overhead  Command  Shared Object         Symbol                                                                                  
+# ........  .......  ....................  ........................................................................................
+#
+    96.16%  cg.B     cg.B                  [.] conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)
+     3.69%  cg.B     cg.B                  [.] main
+     0.12%  cg.B     cg.B                  [.] randlc(double*, double)
+     0.02%  cg.B     [unknown]             [k] 0xffffffffbc400ef0
+     0.01%  cg.B     [unknown]             [k] 0xffffffffbc400b90
+     0.00%  cg.B     libc.so.6             [.] _IO_file_write@@GLIBC_2.2.5
+     0.00%  cg.B     libc.so.6             [.] __printf_buffer
+     0.00%  cg.B     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.00%  cg.B     ld-linux-x86-64.so.2  [.] do_lookup_x
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

@@ -1,0 +1,22 @@
+
+ Performance counter stats for 'taskset -c 2 ./cg.B' (5 runs):
+
+   212,811,996,921      cycles                                                                  ( +-  3.11% )
+   158,847,802,206      instructions                                                            ( +-  0.02% )
+    22,534,112,571      LLC-loads                                                               ( +-  7.32% )
+       717,879,483      LLC-load-misses                                                         ( +-  9.27% )
+    31,283,544,651      L1-dcache-load-misses                                                   ( +-  0.03% )
+
+      60.998565387 +- 2.479132548 seconds time elapsed  ( +-  4.06% )
+
+
+
+# Samples: 192K of event 'LLC-loads'
+# Event count (approx.): 19209800000
+#
+# Overhead  Symbol                                                                                    IPC   [IPC Coverage]
+# ........  ........................................................................................  ....................
+#
+    99.88%  [.] conj_grad(int*, int*, double*, double*, double*, double*, double*, double*, double*)  -      -            
+     0.07%  [.] main  
+     0.01%  [k] update_se                                                                             -      -  

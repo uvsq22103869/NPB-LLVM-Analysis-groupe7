@@ -1,0 +1,131 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 4K of event 'cycles:u'
+# Event count (approx.): 4177530805
+#
+# Children      Self  Command  Shared Object         Symbol                           
+# ........  ........  .......  ....................  .................................
+#
+    99.96%     0.00%  is.A     is.A                  [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               |          
+               |--72.15%--main
+               |          |          
+               |           --71.85%--create_seq (inlined)
+               |                     |          
+               |                      --66.45%--randlc(double*, double)
+               |          
+                --27.81%--0x56d85996c5ec
+                          |          
+                          |--26.44%--0x56d85996cf5d
+                          |          
+                           --1.37%--0x56d85996c959
+
+    99.96%     0.00%  is.A     libc.so.6             [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--71.85%--create_seq (inlined)
+               |          |          
+               |           --66.45%--randlc(double*, double)
+               |          
+               |--26.44%--rank(int)
+               |          
+                --1.37%--full_verify (inlined)
+
+    99.96%     6.71%  is.A     is.A                  [.] main
+            |          
+            |--93.25%--main
+            |          |          
+            |          |--66.51%--create_seq (inlined)
+            |          |          |          
+            |          |           --66.45%--randlc(double*, double)
+            |          |          
+            |           --26.44%--rank(int)
+            |          
+             --6.71%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       |          
+                       |--5.34%--create_seq (inlined)
+                       |          
+                        --1.37%--full_verify (inlined)
+
+    99.96%     0.00%  is.A     libc.so.6             [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+               |--71.85%--create_seq (inlined)
+               |          |          
+               |           --66.45%--randlc(double*, double)
+               |          
+               |--26.44%--rank(int)
+               |          
+                --1.37%--full_verify (inlined)
+
+    71.85%     0.00%  is.A     is.A                  [.] create_seq (inlined)
+            |
+            ---create_seq (inlined)
+               |          
+                --66.45%--randlc(double*, double)
+
+    66.45%    66.43%  is.A     is.A                  [.] randlc(double*, double)
+            |          
+             --66.43%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       create_seq (inlined)
+                       randlc(double*, double)
+
+    26.44%    26.35%  is.A     is.A                  [.] rank(int)
+            |          
+             --26.35%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       rank(int)
+
+     1.37%     0.00%  is.A     is.A                  [.] full_verify (inlined)
+            |
+            ---full_verify (inlined)
+
+     0.39%     0.18%  is.A     libc.so.6             [.] __memset_avx2_unaligned_erms
+     0.30%     0.00%  is.A     is.A                  [.] alloc_key_buff (inlined)
+     0.29%     0.29%  is.A     [unknown]             [k] 0xffffffffbc400b90
+     0.04%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _start
+     0.04%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_start
+     0.04%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_start_final (inlined)
+     0.04%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_sysdep_start
+     0.04%     0.00%  is.A     ld-linux-x86-64.so.2  [.] dl_main
+     0.03%     0.02%  is.A     ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.03%     0.00%  is.A     ld-linux-x86-64.so.2  [.] elf_dynamic_do_Rela (inlined)
+     0.02%     0.00%  is.A     ld-linux-x86-64.so.2  [.] elf_machine_rela (inlined)
+     0.02%     0.00%  is.A     ld-linux-x86-64.so.2  [.] resolve_map (inlined)
+     0.02%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_new_hash (inlined)
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.01%     0.01%  is.A     ld-linux-x86-64.so.2  [.] strcmp
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] __rtld_malloc_init_real
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] lookup_malloc_symbol
+     0.01%     0.00%  is.A     ld-linux-x86-64.so.2  [.] check_match
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_map_object_from_fd
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_map_object_deps
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_catch_exception
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] openaux
+     0.00%     0.00%  is.A     ld-linux-x86-64.so.2  [.] _dl_map_object
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

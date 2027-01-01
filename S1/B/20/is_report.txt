@@ -1,0 +1,24 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 4K of event 'cycles:u'
+# Event count (approx.): 16517520822
+#
+# Overhead  Command  Shared Object         Symbol                          
+# ........  .......  ....................  ................................
+#
+    66.86%  is.B     is.B                  [.] randlc(double*, double)
+    24.88%  is.B     is.B                  [.] rank(int)
+     7.69%  is.B     is.B                  [.] main
+     0.32%  is.B     [unknown]             [k] 0xffffffffbc400b90
+     0.23%  is.B     libc.so.6             [.] __memset_avx2_unaligned_erms
+     0.02%  is.B     [unknown]             [k] 0xffffffffbc400ef0
+     0.01%  is.B     ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%  is.B     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

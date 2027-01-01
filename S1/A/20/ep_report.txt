@@ -1,0 +1,129 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 64K of event 'cycles:u'
+# Event count (approx.): 57030794216
+#
+# Children      Self  Command  Shared Object         Symbol                                                                 
+# ........  ........  .......  ....................  .......................................................................
+#
+   100.00%     0.00%  ep.A     ep.A                  [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--77.65%--vranlc(int, double*, double, double*)
+               |          
+               |--5.65%--__ieee754_log_fma
+               |          
+                --0.74%--log@@GLIBC_2.29
+
+   100.00%     0.00%  ep.A     libc.so.6             [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--77.65%--vranlc(int, double*, double, double*)
+               |          
+               |--5.65%--__ieee754_log_fma
+               |          
+                --0.74%--log@@GLIBC_2.29
+
+   100.00%    15.87%  ep.A     ep.A                  [.] main
+            |          
+            |--84.13%--main
+            |          |          
+            |          |--77.65%--vranlc(int, double*, double, double*)
+            |          |          
+            |          |--5.65%--__ieee754_log_fma
+            |          |          
+            |           --0.74%--log@@GLIBC_2.29
+            |          
+             --15.87%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+
+   100.00%     0.00%  ep.A     libc.so.6             [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+               |--77.65%--vranlc(int, double*, double, double*)
+               |          
+               |--5.65%--__ieee754_log_fma
+               |          
+                --0.74%--log@@GLIBC_2.29
+
+    77.65%    77.63%  ep.A     ep.A                  [.] vranlc(int, double*, double, double*)
+            |          
+             --77.63%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       vranlc(int, double*, double, double*)
+
+     5.65%     5.65%  ep.A     libm.so.6             [.] __ieee754_log_fma
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               __ieee754_log_fma
+
+     0.74%     0.74%  ep.A     libm.so.6             [.] log@@GLIBC_2.29
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               log@@GLIBC_2.29
+
+     0.09%     0.00%  ep.A     libm.so.6             [.] top16 (inlined)
+     0.08%     0.08%  ep.A     ep.A                  [.] log@plt
+     0.02%     0.02%  ep.A     [unknown]             [k] 0xffffffffbc400ef0
+     0.01%     0.01%  ep.A     ep.A                  [.] randlc(double*, double)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _start
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_start
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_start_final (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_sysdep_start
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] dl_main
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] elf_dynamic_do_Rela (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] elf_machine_rela (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] resolve_map (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_new_hash (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_start_user
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_init
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] call_init (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] call_init.part.0
+     0.00%     0.00%  ep.A     libstdc++.so.6.0.33   [.] 0x000075bbc14b750b
+     0.00%     0.00%  ep.A     libstdc++.so.6.0.33   [.] std::ios_base_library_init()
+     0.00%     0.00%  ep.A     libstdc++.so.6.0.33   [.] std::locale::locale()
+     0.00%     0.00%  ep.A     libstdc++.so.6.0.33   [.] 0x000075bbc14e9883
+     0.00%     0.00%  ep.A     libstdc++.so.6.0.33   [.] std::locale::_Impl::_Impl(unsigned long)
+     0.00%     0.00%  ep.A     libstdc++.so.6.0.33   [.] std::ctype<char>::ctype(unsigned short const*, bool, unsigned long)
+     0.00%     0.00%  ep.A     libstdc++.so.6.0.33   [.] std::locale::facet::_S_get_c_locale()
+     0.00%     0.00%  ep.A     libc.so.6             [.] __pthread_once_slow
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_runtime_resolve_xsavec
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_fixup
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_cache_libcmp
+     0.00%     0.00%  ep.A     libc.so.6             [.] __wmemchr_ifunc
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_map_object_deps
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_catch_exception
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] openaux
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_map_object
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_load_cache_lookup
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] search_cache (inlined)
+     0.00%     0.00%  ep.A     libc.so.6             [.] wmemchr_ifunc_selector (inlined)
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

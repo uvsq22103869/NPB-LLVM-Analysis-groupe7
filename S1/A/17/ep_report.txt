@@ -1,0 +1,121 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 67K of event 'cycles:u'
+# Event count (approx.): 57582768974
+#
+# Children      Self  Command  Shared Object         Symbol                                   
+# ........  ........  .......  ....................  .........................................
+#
+   100.00%     0.00%  ep.A     ep.A                  [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--77.02%--vranlc(int, double*, double, double*)
+               |          
+               |--5.28%--__ieee754_log_fma
+               |          
+                --0.77%--log@@GLIBC_2.29
+
+   100.00%     0.00%  ep.A     libc.so.6             [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               |          
+               |--77.02%--vranlc(int, double*, double, double*)
+               |          
+               |--5.28%--__ieee754_log_fma
+               |          
+                --0.77%--log@@GLIBC_2.29
+
+   100.00%    16.63%  ep.A     ep.A                  [.] main
+            |          
+            |--83.36%--main
+            |          |          
+            |          |--77.02%--vranlc(int, double*, double, double*)
+            |          |          
+            |          |--5.28%--__ieee754_log_fma
+            |          |          
+            |           --0.77%--log@@GLIBC_2.29
+            |          
+             --16.63%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+
+   100.00%     0.00%  ep.A     libc.so.6             [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+               |--77.02%--vranlc(int, double*, double, double*)
+               |          
+               |--5.28%--__ieee754_log_fma
+               |          
+                --0.77%--log@@GLIBC_2.29
+
+    77.02%    77.01%  ep.A     ep.A                  [.] vranlc(int, double*, double, double*)
+            |          
+             --77.01%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       vranlc(int, double*, double, double*)
+
+     5.28%     5.27%  ep.A     libm.so.6             [.] __ieee754_log_fma
+            |          
+             --5.27%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       __libc_start_call_main
+                       main
+                       __ieee754_log_fma
+
+     0.77%     0.77%  ep.A     libm.so.6             [.] log@@GLIBC_2.29
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               __libc_start_call_main
+               main
+               log@@GLIBC_2.29
+
+     0.30%     0.30%  ep.A     ep.A                  [.] log@plt
+     0.27%     0.00%  ep.A     libm.so.6             [.] top16 (inlined)
+     0.01%     0.01%  ep.A     [unknown]             [k] 0xffffffffbc400ef0
+     0.00%     0.00%  ep.A     ep.A                  [.] randlc(double*, double)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _start
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_start
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_start_final (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_sysdep_start
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] dl_main
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] elf_dynamic_do_Rela (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] elf_machine_rela (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] do_lookup_x
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] resolve_map (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_lookup_symbol_x
+     0.00%     0.00%  ep.A     [unknown]             [k] 0xffffffffbc400b90
+     0.00%     0.00%  ep.A     libgcc_s.so.1         [.] 0x0000000000005b10
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_start_user
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_init
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] call_init (inlined)
+     0.00%     0.00%  ep.A     libgcc_s.so.1         [.] 0x00007479e00e3b10
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_higher_prime_number
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] do_lookup_unique (inlined)
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_cache_libcmp
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_map_object_deps
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_catch_exception
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] openaux
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_map_object
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] _dl_load_cache_lookup
+     0.00%     0.00%  ep.A     ld-linux-x86-64.so.2  [.] search_cache (inlined)
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

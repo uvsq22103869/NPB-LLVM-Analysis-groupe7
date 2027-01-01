@@ -1,0 +1,30 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 5K of event 'cycles:u'
+# Event count (approx.): 20154385964
+#
+# Overhead  Command  Shared Object         Symbol                                                                   
+# ........  .......  ....................  .........................................................................
+#
+    33.13%  mg.B     mg.B                  [.] resid(void*, void*, void*, int, int, int, double*, int)
+    17.77%  mg.B     mg.B                  [.] zran3(void*, int, int, int, int, int, int)
+    16.71%  mg.B     mg.B                  [.] psinv(void*, void*, int, int, int, double*, int)
+    13.71%  mg.B     mg.B                  [.] vranlc(int, double*, double, double*)
+     7.24%  mg.B     mg.B                  [.] mg3P(double*, double*, double*, double*, double*, int, int, int, int)
+     6.57%  mg.B     mg.B                  [.] interp(void*, int, int, int, void*, int, int, int, int)
+     1.96%  mg.B     mg.B                  [.] comm3(void*, int, int, int, int)
+     1.45%  mg.B     mg.B                  [.] main
+     0.88%  mg.B     libc.so.6             [.] __memset_avx2_unaligned_erms
+     0.48%  mg.B     [unknown]             [k] 0xffffffffbc400b90
+     0.09%  mg.B     [unknown]             [k] 0xffffffffbc400ef0
+     0.00%  mg.B     ld-linux-x86-64.so.2  [.] _dl_relocate_object
+     0.00%  mg.B     ld-linux-x86-64.so.2  [.] check_match
+     0.00%  mg.B     ld-linux-x86-64.so.2  [.] do_lookup_x
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

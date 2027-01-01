@@ -1,0 +1,2501 @@
+
+Sorted summary for file /home/observer/Documents/M1/PPN/NPB-CPP/NPB-SER/bin/is.B
+----------------------------------------------
+
+   17.83 c_randdp.cpp:106
+   16.73 c_randdp.cpp:102
+   15.89 c_randdp.cpp:103
+   14.57 c_randdp.cpp:105
+   10.44 c_randdp.cpp:89
+    8.70 c_randdp.cpp:107
+    4.84 c_randdp.cpp:109
+    4.50 c_randdp.cpp:104
+    4.28 c_randdp.cpp:90
+    0.98 c_randdp.cpp:99
+    0.60 c_randdp.cpp:88
+ Percent |	Source code & Disassembly of is.B for cycles:u (3169 samples, percent: local period)
+----------------------------------------------------------------------------------------------------
+         : 0    0x2a20 <randlc(double*, double)>:
+    0.98 :   2a20:        movhpd  (%rdi), %xmm0 // c_randdp.cpp:99
+    0.00 :   2a24:        leaq    0x25bd(%rip), %rax  # 0x4fe8 <_GLOBAL_OFFSET_TABLE_>
+    0.35 :   2a2b:        movabsq $-0x1878, %rcx
+    0.00 :   2a35:        movapd  (%rax,%rcx), %xmm1
+    0.60 :   2a3a:        mulpd   %xmm0, %xmm1 // c_randdp.cpp:88
+    0.78 :   2a3e:        cvttpd2dq       %xmm1, %xmm1 // c_randdp.cpp:89
+    5.03 :   2a42:        cvtdq2pd        %xmm1, %xmm1
+    4.63 :   2a46:        movabsq $-0x1868, %rcx
+    0.30 :   2a50:        movapd  (%rax,%rcx), %xmm2
+    0.00 :   2a55:        mulpd   %xmm1, %xmm2
+    4.28 :   2a59:        addpd   %xmm2, %xmm0 // c_randdp.cpp:90
+    6.09 :   2a5d:        movapd  %xmm1, %xmm2 // c_randdp.cpp:102
+    0.00 :   2a61:        unpckhpd        %xmm1, %xmm2
+    0.00 :   2a65:        mulsd   %xmm0, %xmm2
+    4.01 :   2a69:        movapd  %xmm0, %xmm3
+    0.00 :   2a6d:        unpckhpd        %xmm0, %xmm3
+    0.00 :   2a71:        mulsd   %xmm3, %xmm1
+    1.32 :   2a75:        addsd   %xmm2, %xmm1
+    5.31 :   2a79:        movabsq $-0x1fb0, %rcx
+    0.00 :   2a83:        movsd   (%rax,%rcx), %xmm2
+    0.00 :   2a88:        mulsd   %xmm1, %xmm2
+    4.21 :   2a8c:        cvttpd2dq       %xmm2, %xmm2 // c_randdp.cpp:103
+    5.85 :   2a90:        cvtdq2pd        %xmm2, %xmm2
+    5.83 :   2a94:        movabsq $-0x1fa8, %rcx
+    0.00 :   2a9e:        mulsd   (%rax,%rcx), %xmm2
+    4.50 :   2aa3:        addsd   %xmm1, %xmm2 // c_randdp.cpp:104
+    5.04 :   2aa7:        mulsd   %xmm3, %xmm0 // c_randdp.cpp:105
+    0.00 :   2aab:        movabsq $-0x1fa0, %rcx
+    0.00 :   2ab5:        mulsd   (%rax,%rcx), %xmm2
+    5.14 :   2aba:        addsd   %xmm2, %xmm0
+    4.39 :   2abe:        movabsq $-0x1f98, %rcx
+    0.00 :   2ac8:        movsd   (%rax,%rcx), %xmm1
+    0.00 :   2acd:        movapd  %xmm0, %xmm2
+    0.00 :   2ad1:        mulsd   %xmm1, %xmm2
+    5.30 :   2ad5:        cvttpd2dq       %xmm2, %xmm2 // c_randdp.cpp:106
+    6.16 :   2ad9:        cvtdq2pd        %xmm2, %xmm2
+    6.37 :   2add:        movabsq $-0x1f90, %rcx
+    0.00 :   2ae7:        mulsd   (%rax,%rcx), %xmm2
+    4.51 :   2aec:        addsd   %xmm2, %xmm0 // c_randdp.cpp:107
+    4.19 :   2af0:        movsd   %xmm0, (%rdi)
+    1.20 :   2af4:        mulsd   %xmm1, %xmm0 // c_randdp.cpp:109
+    3.64 :   2af8:        retq
+
+Sorted summary for file /home/observer/Documents/M1/PPN/NPB-CPP/NPB-SER/bin/is.B
+----------------------------------------------
+
+   27.68 is.cpp:604
+   15.73 is.cpp:585
+   15.17 is.cpp:603
+   14.13 is.cpp:629
+   13.59 is.cpp:602
+    7.84 is.cpp:630
+    4.78 is.cpp:584
+ Percent |	Source code & Disassembly of is.B for cycles:u (1195 samples, percent: local period)
+----------------------------------------------------------------------------------------------------
+         : 0    0x1e80 <rank(int)>:
+    0.00 :   1e80:        pushq   %rbp
+    0.00 :   1e81:        pushq   %r15
+    0.00 :   1e83:        pushq   %r14
+    0.00 :   1e85:        pushq   %r13
+    0.00 :   1e87:        pushq   %r12
+    0.00 :   1e89:        pushq   %rbx
+    0.00 :   1e8a:        subq    $0x18, %rsp
+    0.00 :   1e8e:        leaq    0x3153(%rip), %rdx  # 0x4fe8 <_GLOBAL_OFFSET_TABLE_>
+    0.00 :   1e95:        movabsq $0xa8, %rax
+    0.00 :   1e9f:        movq    (%rdx,%rax), %r15
+    0.00 :   1ea3:        movl    %edi, 0xc(%rsp)
+    0.00 :   1ea7:        movslq  %edi, %rax
+    0.00 :   1eaa:        movl    %eax, (%r15,%rax,4)
+    0.00 :   1eae:        movl    $0x200000, %ecx
+    0.00 :   1eb3:        subl    %eax, %ecx
+    0.00 :   1eb5:        movl    %ecx, 0x28(%r15,%rax,4)
+    0.00 :   1eba:        movabsq $0xc0, %rax
+    0.00 :   1ec4:        movq    (%rdx,%rax), %rsi
+    0.00 :   1ec8:        movabsq $0xe8, %rax
+    0.00 :   1ed2:        movslq  (%rdx,%rax), %rcx
+    0.00 :   1ed6:        movl    (%r15,%rcx,4), %ecx
+    0.00 :   1eda:        movl    %ecx, (%rsi)
+    0.00 :   1edc:        movslq  0x4(%rdx,%rax), %rcx
+    0.00 :   1ee1:        movl    (%r15,%rcx,4), %ecx
+    0.00 :   1ee5:        movl    %ecx, 0x4(%rsi)
+    0.00 :   1ee8:        movslq  0x8(%rdx,%rax), %rcx
+    0.00 :   1eed:        movl    (%r15,%rcx,4), %ecx
+    0.00 :   1ef1:        movl    %ecx, 0x8(%rsi)
+    0.00 :   1ef4:        movslq  0xc(%rdx,%rax), %rcx
+    0.00 :   1ef9:        movl    (%r15,%rcx,4), %ecx
+    0.00 :   1efd:        movl    %ecx, 0xc(%rsi)
+    0.00 :   1f00:        movslq  0x10(%rdx,%rax), %rax
+    0.00 :   1f05:        movl    (%r15,%rax,4), %eax
+    0.00 :   1f09:        movq    %rsi, 0x10(%rsp)
+    0.00 :   1f0e:        movl    %eax, 0x10(%rsi)
+    0.00 :   1f11:        movabsq $0xb8, %rax
+    0.00 :   1f1b:        movq    (%rdx,%rax), %r13
+    0.00 :   1f1f:        movabsq $0xb0, %rax
+    0.00 :   1f29:        movq    (%rdx,%rax), %r12
+    0.00 :   1f2d:        movabsq $0xd0, %rax
+    0.00 :   1f37:        movq    (%rdx,%rax), %rax
+    0.00 :   1f3b:        movq    (%rax), %r14
+    0.00 :   1f3e:        xorl    %ebx, %ebx
+    0.00 :   1f40:        movl    $0x1000, %edx
+    0.00 :   1f45:        movq    %r14, %rdi
+    0.00 :   1f48:        xorl    %esi, %esi
+    0.00 :   1f4a:        callq   0x1050 <_init+0x50>
+    0.00 :   1f4f:        nop
+    1.39 :   1f50:        movl    (%r15,%rbx,4), %eax // is.cpp:585
+    4.40 :   1f54:        sarl    $0xb, %eax
+    2.77 :   1f57:        cltq
+    0.07 :   1f59:        incl    (%r14,%rax,4)
+    4.53 :   1f5d:        movl    0x4(%r15,%rbx,4), %eax
+    0.00 :   1f62:        sarl    $0xb, %eax
+    2.65 :   1f65:        cltq
+    0.00 :   1f67:        incl    (%r14,%rax,4)
+    4.78 :   1f6b:        addq    $0x2, %rbx // is.cpp:584
+    0.08 :   1f6f:        cmpq    $0x2000000, %rbx
+    0.00 :   1f76:        jne     0x1f50 <rank(int)+0xd0>
+    0.00 :   1f78:        movabsq $0xd8, %rax
+    0.00 :   1f82:        leaq    0x305f(%rip), %rcx  # 0x4fe8 <_GLOBAL_OFFSET_TABLE_>
+    0.00 :   1f89:        movq    (%rcx,%rax), %rbx
+    0.00 :   1f8d:        movl    $0x0, (%rbx)
+    0.00 :   1f93:        xorl    %eax, %eax
+    0.00 :   1f95:        xorl    %ecx, %ecx
+    0.00 :   1f97:        nopw    (%rax,%rax)
+    0.00 :   1fa0:        movl    %ecx, 0x4(%rbx,%rax,4)
+    0.00 :   1fa4:        addl    (%r14,%rax,4), %ecx
+    0.00 :   1fa8:        movl    %ecx, 0x4(%rbx,%rax,4)
+    0.00 :   1fac:        movl    %ecx, 0x8(%rbx,%rax,4)
+    0.00 :   1fb0:        addl    0x4(%r14,%rax,4), %ecx
+    0.00 :   1fb5:        movl    %ecx, 0x8(%rbx,%rax,4)
+    0.00 :   1fb9:        movl    %ecx, 0xc(%rbx,%rax,4)
+    0.00 :   1fbd:        addl    0x8(%r14,%rax,4), %ecx
+    0.00 :   1fc2:        movl    %ecx, 0xc(%rbx,%rax,4)
+    0.00 :   1fc6:        addq    $0x3, %rax
+    0.00 :   1fca:        cmpq    $0x3ff, %rax
+    0.00 :   1fd0:        jne     0x1fa0 <rank(int)+0x120>
+    0.00 :   1fd2:        xorl    %eax, %eax
+    0.00 :   1fd4:        nopw    %cs:(%rax,%rax)
+    0.00 :   1fde:        nop
+    0.51 :   1fe0:        movl    (%r15,%rax,4), %ecx // is.cpp:603
+    3.66 :   1fe4:        movl    %ecx, %edx // is.cpp:604
+    3.22 :   1fe6:        sarl    $0xb, %edx
+    0.00 :   1fe9:        movslq  %edx, %rdx
+    1.36 :   1fec:        movslq  (%rbx,%rdx,4), %rsi
+    3.31 :   1ff0:        leal    0x1(%rsi), %edi
+    2.89 :   1ff3:        movl    %edi, (%rbx,%rdx,4)
+    1.61 :   1ff6:        movl    %ecx, (%r13,%rsi,4)
+   14.66 :   1ffb:        movl    0x4(%r15,%rax,4), %ecx // is.cpp:603
+    0.77 :   2000:        movl    %ecx, %edx // is.cpp:604
+    1.61 :   2002:        sarl    $0xb, %edx
+    0.09 :   2005:        movslq  %edx, %rdx
+    2.98 :   2008:        movslq  (%rbx,%rdx,4), %rsi
+    2.03 :   200c:        leal    0x1(%rsi), %edi
+    2.81 :   200f:        movl    %edi, (%rbx,%rdx,4)
+    1.44 :   2012:        movl    %ecx, (%r13,%rsi,4)
+   13.59 :   2017:        addq    $0x2, %rax // is.cpp:602
+    0.00 :   201b:        cmpq    $0x2000000, %rax
+    0.00 :   2021:        jne     0x1fe0 <rank(int)+0x160>
+    0.00 :   2023:        xorl    %r14d, %r14d
+    0.00 :   2026:        movq    %r12, %r15
+    0.00 :   2029:        jmp     0x2047 <rank(int)+0x1c7>
+    0.00 :   202b:        nopl    (%rax,%rax)
+    0.00 :   2030:        incq    %r14
+    0.00 :   2033:        addq    $0x2000, %r15
+    0.00 :   203a:        cmpq    $0x400, %r14
+    0.00 :   2041:        je      0x20e9 <rank(int)+0x269>
+    0.00 :   2047:        movq    %r14, %rbp
+    0.00 :   204a:        shlq    $0xd, %rbp
+    0.00 :   204e:        leaq    (%r12,%rbp), %rdi
+    0.00 :   2052:        movl    $0x2000, %edx
+    0.00 :   2057:        xorl    %esi, %esi
+    0.00 :   2059:        callq   0x1050 <_init+0x50>
+    0.00 :   205e:        movl    $0x0, %eax
+    0.00 :   2063:        testq   %r14, %r14
+    0.00 :   2066:        je      0x206f <rank(int)+0x1ef>
+    0.00 :   2068:        leal    -0x1(%r14), %eax
+    0.00 :   206c:        movl    (%rbx,%rax,4), %eax
+    0.00 :   206f:        cmpl    (%rbx,%r14,4), %eax
+    0.00 :   2073:        jge     0x2095 <rank(int)+0x215>
+    0.00 :   2075:        movslq  %eax, %rcx
+    0.00 :   2078:        nopl    (%rax,%rax)
+    2.11 :   2080:        movslq  (%r13,%rcx,4), %rdx // is.cpp:630
+    5.73 :   2085:        incl    (%r12,%rdx,4)
+    9.50 :   2089:        incq    %rcx // is.cpp:629
+    3.45 :   208c:        movslq  (%rbx,%r14,4), %rdx
+    1.18 :   2090:        cmpq    %rdx, %rcx
+    0.00 :   2093:        jl      0x2080 <rank(int)+0x200>
+    0.00 :   2095:        movq    %r14, %rcx
+    0.00 :   2098:        shlq    $0xb, %rcx
+    0.00 :   209c:        addl    %eax, (%r12,%rcx,4)
+    0.00 :   20a0:        movl    (%r12,%rbp), %eax
+    0.00 :   20a4:        movl    $0x4, %ecx
+    0.00 :   20a9:        nopl    (%rax)
+    0.00 :   20b0:        addl    -0xc(%r15,%rcx,4), %eax
+    0.00 :   20b5:        movl    %eax, -0xc(%r15,%rcx,4)
+    0.17 :   20ba:        addl    -0x8(%r15,%rcx,4), %eax
+    0.00 :   20bf:        movl    %eax, -0x8(%r15,%rcx,4)
+    0.26 :   20c4:        addl    -0x4(%r15,%rcx,4), %eax
+    0.00 :   20c9:        movl    %eax, -0x4(%r15,%rcx,4)
+    0.25 :   20ce:        cmpq    $0x800, %rcx
+    0.00 :   20d5:        je      0x2030 <rank(int)+0x1b0>
+    0.00 :   20db:        addl    (%r15,%rcx,4), %eax
+    0.08 :   20df:        movl    %eax, (%r15,%rcx,4)
+    0.08 :   20e3:        addq    $0x4, %rcx
+    0.00 :   20e7:        jmp     0x20b0 <rank(int)+0x230>
+    0.00 :   20e9:        movq    0x10(%rsp), %rdx
+    0.00 :   20ee:        movl    (%rdx), %eax
+    0.00 :   20f0:        decl    %eax
+    0.00 :   20f2:        movabsq $0x108, %r14
+    0.00 :   20fc:        cmpl    $0x1fffffe, %eax
+    0.00 :   2101:        ja      0x2137 <rank(int)+0x2b7>
+    0.00 :   2103:        movl    %eax, %eax
+    0.00 :   2105:        leaq    0x2edc(%rip), %rbx  # 0x4fe8 <_GLOBAL_OFFSET_TABLE_>
+    0.00 :   210c:        movl    (%rbx,%r14), %ecx
+    0.00 :   2110:        movl    0xc(%rsp), %ebp
+    0.00 :   2114:        subl    %ebp, %ecx
+    0.00 :   2116:        cmpl    %ecx, (%r12,%rax,4)
+    0.00 :   211a:        jne     0x2150 <rank(int)+0x2d0>
+    0.00 :   211c:        movabsq $0xa0, %rax
+    0.00 :   2126:        incl    (%rbx,%rax)
+    0.00 :   2129:        movl    0x4(%rdx), %eax
+    0.00 :   212c:        decl    %eax
+    0.00 :   212e:        cmpl    $0x1fffffe, %eax
+    0.00 :   2133:        jbe     0x2182 <rank(int)+0x302>
+    0.00 :   2135:        jmp     0x219e <rank(int)+0x31e>
+    0.00 :   2137:        leaq    0x2eaa(%rip), %rbx  # 0x4fe8 <_GLOBAL_OFFSET_TABLE_>
+    0.00 :   213e:        movl    0xc(%rsp), %ebp
+    0.00 :   2142:        movl    0x4(%rdx), %eax
+    0.00 :   2145:        decl    %eax
+    0.00 :   2147:        cmpl    $0x1fffffe, %eax
+    0.00 :   214c:        jbe     0x2182 <rank(int)+0x302>
+    0.00 :   214e:        jmp     0x219e <rank(int)+0x31e>
+    0.00 :   2150:        movabsq $-0x1dbe, %rdi
+    0.00 :   215a:        addq    %rbx, %rdi
+    0.00 :   215d:        movl    %ebp, %esi
+    0.00 :   215f:        xorl    %edx, %edx
+    0.00 :   2161:        xorl    %eax, %eax
+    0.00 :   2163:        callq   0x1030 <_init+0x30>
+    0.00 :   2168:        movabsq $0xc0, %rax
+    0.00 :   2172:        movq    (%rbx,%rax), %rdx
+    0.00 :   2176:        movl    0x4(%rdx), %eax
+    0.00 :   2179:        decl    %eax
+    0.00 :   217b:        cmpl    $0x1fffffe, %eax
+    0.00 :   2180:        ja      0x219e <rank(int)+0x31e>
+    0.00 :   2182:        movl    %eax, %eax
+    0.00 :   2184:        movl    0x4(%rbx,%r14), %ecx
+    0.00 :   2189:        addl    %ebp, %ecx
+    0.00 :   218b:        cmpl    %ecx, (%r12,%rax,4)
+    0.00 :   218f:        jne     0x21ec <rank(int)+0x36c>
+    0.00 :   2191:        movabsq $0xa0, %rax
+    0.00 :   219b:        incl    (%rbx,%rax)
+    0.00 :   219e:        movl    0x8(%rdx), %eax
+    0.00 :   21a1:        decl    %eax
+    0.00 :   21a3:        cmpl    $0x1fffffe, %eax
+    0.00 :   21a8:        jbe     0x2221 <rank(int)+0x3a1>
+    0.00 :   21aa:        movl    0xc(%rdx), %eax
+    0.00 :   21ad:        decl    %eax
+    0.00 :   21af:        cmpl    $0x1fffffe, %eax
+    0.00 :   21b4:        jbe     0x2288 <rank(int)+0x408>
+    0.00 :   21ba:        movl    0x10(%rdx), %eax
+    0.00 :   21bd:        decl    %eax
+    0.00 :   21bf:        cmpl    $0x1fffffe, %eax
+    0.00 :   21c4:        jbe     0x22ef <rank(int)+0x46f>
+    0.00 :   21ca:        cmpl    $0xa, %ebp
+    0.00 :   21cd:        jne     0x21dd <rank(int)+0x35d>
+    0.00 :   21cf:        movabsq $0x98, %rax
+    0.00 :   21d9:        movq    %r12, (%rbx,%rax)
+    0.00 :   21dd:        addq    $0x18, %rsp
+    0.00 :   21e1:        popq    %rbx
+    0.00 :   21e2:        popq    %r12
+    0.00 :   21e4:        popq    %r13
+    0.00 :   21e6:        popq    %r14
+    0.00 :   21e8:        popq    %r15
+    0.00 :   21ea:        popq    %rbp
+    0.00 :   21eb:        retq
+    0.00 :   21ec:        movabsq $-0x1dbe, %rdi
+    0.00 :   21f6:        addq    %rbx, %rdi
+    0.00 :   21f9:        movl    %ebp, %esi
+    0.00 :   21fb:        movl    $0x1, %edx
+    0.00 :   2200:        xorl    %eax, %eax
+    0.00 :   2202:        callq   0x1030 <_init+0x30>
+    0.00 :   2207:        movabsq $0xc0, %rax
+    0.00 :   2211:        movq    (%rbx,%rax), %rdx
+    0.00 :   2215:        movl    0x8(%rdx), %eax
+    0.00 :   2218:        decl    %eax
+    0.00 :   221a:        cmpl    $0x1fffffe, %eax
+    0.00 :   221f:        ja      0x21aa <rank(int)+0x32a>
+    0.00 :   2221:        movl    %eax, %eax
+    0.00 :   2223:        movl    0x8(%rbx,%r14), %ecx
+    0.00 :   2228:        addl    %ebp, %ecx
+    0.00 :   222a:        cmpl    %ecx, (%r12,%rax,4)
+    0.00 :   222e:        jne     0x224f <rank(int)+0x3cf>
+    0.00 :   2230:        movabsq $0xa0, %rax
+    0.00 :   223a:        incl    (%rbx,%rax)
+    0.00 :   223d:        movl    0xc(%rdx), %eax
+    0.00 :   2240:        decl    %eax
+    0.00 :   2242:        cmpl    $0x1fffffe, %eax
+    0.00 :   2247:        ja      0x21ba <rank(int)+0x33a>
+    0.00 :   224d:        jmp     0x2288 <rank(int)+0x408>
+    0.00 :   224f:        movabsq $-0x1dbe, %rdi
+    0.00 :   2259:        addq    %rbx, %rdi
+    0.00 :   225c:        movl    %ebp, %esi
+    0.00 :   225e:        movl    $0x2, %edx
+    0.00 :   2263:        xorl    %eax, %eax
+    0.00 :   2265:        callq   0x1030 <_init+0x30>
+    0.00 :   226a:        movabsq $0xc0, %rax
+    0.00 :   2274:        movq    (%rbx,%rax), %rdx
+    0.00 :   2278:        movl    0xc(%rdx), %eax
+    0.00 :   227b:        decl    %eax
+    0.00 :   227d:        cmpl    $0x1fffffe, %eax
+    0.00 :   2282:        ja      0x21ba <rank(int)+0x33a>
+    0.00 :   2288:        movl    %eax, %eax
+    0.00 :   228a:        movl    0xc(%rbx,%r14), %ecx
+    0.00 :   228f:        subl    %ebp, %ecx
+    0.00 :   2291:        cmpl    %ecx, (%r12,%rax,4)
+    0.00 :   2295:        jne     0x22b6 <rank(int)+0x436>
+    0.00 :   2297:        movabsq $0xa0, %rax
+    0.00 :   22a1:        incl    (%rbx,%rax)
+    0.00 :   22a4:        movl    0x10(%rdx), %eax
+    0.00 :   22a7:        decl    %eax
+    0.00 :   22a9:        cmpl    $0x1fffffe, %eax
+    0.00 :   22ae:        ja      0x21ca <rank(int)+0x34a>
+    0.00 :   22b4:        jmp     0x22ef <rank(int)+0x46f>
+    0.00 :   22b6:        movabsq $-0x1dbe, %rdi
+    0.00 :   22c0:        addq    %rbx, %rdi
+    0.00 :   22c3:        movl    %ebp, %esi
+    0.00 :   22c5:        movl    $0x3, %edx
+    0.00 :   22ca:        xorl    %eax, %eax
+    0.00 :   22cc:        callq   0x1030 <_init+0x30>
+    0.00 :   22d1:        movabsq $0xc0, %rax
+    0.00 :   22db:        movq    (%rbx,%rax), %rdx
+    0.00 :   22df:        movl    0x10(%rdx), %eax
+    0.00 :   22e2:        decl    %eax
+    0.00 :   22e4:        cmpl    $0x1fffffe, %eax
+    0.00 :   22e9:        ja      0x21ca <rank(int)+0x34a>
+    0.00 :   22ef:        movl    %eax, %eax
+    0.00 :   22f1:        movl    0x10(%rbx,%r14), %ecx
+    0.00 :   22f6:        addl    %ebp, %ecx
+    0.00 :   22f8:        cmpl    %ecx, (%r12,%rax,4)
+    0.00 :   22fc:        jne     0x2319 <rank(int)+0x499>
+    0.00 :   22fe:        movabsq $0xa0, %rax
+    0.00 :   2308:        incl    (%rbx,%rax)
+    0.00 :   230b:        cmpl    $0xa, %ebp
+    0.00 :   230e:        je      0x21cf <rank(int)+0x34f>
+    0.00 :   2314:        jmp     0x21dd <rank(int)+0x35d>
+    0.00 :   2319:        movabsq $-0x1dbe, %rdi
+    0.00 :   2323:        addq    %rbx, %rdi
+    0.00 :   2326:        movl    %ebp, %esi
+    0.00 :   2328:        movl    $0x4, %edx
+    0.00 :   232d:        xorl    %eax, %eax
+    0.00 :   232f:        callq   0x1030 <_init+0x30>
+    0.00 :   2334:        cmpl    $0xa, %ebp
+    0.00 :   2337:        je      0x21cf <rank(int)+0x34f>
+    0.00 :   233d:        jmp     0x21dd <rank(int)+0x35d>
+
+Sorted summary for file /home/observer/Documents/M1/PPN/NPB-CPP/NPB-SER/bin/is.B
+----------------------------------------------
+
+   31.21 is.cpp:442
+   17.28 is.cpp:439
+   14.37 is.cpp:509
+   14.09 is.cpp:440
+    5.81 is.cpp:508
+    4.09 is.cpp:441
+    4.09 is.cpp:437
+    3.60 is.cpp:510
+    2.18 is.cpp:438
+    1.92 is.cpp:533
+ Percent |	Source code & Disassembly of is.B for cycles:u (367 samples, percent: local period)
+---------------------------------------------------------------------------------------------------
+         : 0    0x1280 <main>:
+    0.00 :   1280:        pushq   %rbp
+    0.00 :   1281:        pushq   %r15
+    0.00 :   1283:        pushq   %r14
+    0.00 :   1285:        pushq   %r13
+    0.00 :   1287:        pushq   %r12
+    0.00 :   1289:        pushq   %rbx
+    0.00 :   128a:        subq    $0x48, %rsp
+    0.00 :   128e:        leaq    0x3d53(%rip), %rbx  # 0x4fe8 <_GLOBAL_OFFSET_TABLE_>
+    0.00 :   1295:        movabsq $-0x1f80, %rdi
+    0.00 :   129f:        addq    %rbx, %rdi
+    0.00 :   12a2:        movabsq $-0x191b, %rsi
+    0.00 :   12ac:        addq    %rbx, %rsi
+    0.00 :   12af:        callq   0x1080 <_init+0x80>
+    0.00 :   12b4:        movq    %rax, %r14
+    0.00 :   12b7:        testq   %rax, %rax
+    0.00 :   12ba:        je      0x12f5 <main+0x75>
+    0.00 :   12bc:        movq    %r14, %rdi
+    0.00 :   12bf:        callq   0x1070 <_init+0x70>
+    0.00 :   12c4:        xorl    %edi, %edi
+    0.00 :   12c6:        callq   0x2c40 <timer_clear(int)>
+    0.00 :   12cb:        movl    $0x1, %edi
+    0.00 :   12d0:        callq   0x2c40 <timer_clear(int)>
+    0.00 :   12d5:        movl    $0x2, %edi
+    0.00 :   12da:        callq   0x2c40 <timer_clear(int)>
+    0.00 :   12df:        movl    $0x3, %edi
+    0.00 :   12e4:        callq   0x2c40 <timer_clear(int)>
+    0.00 :   12e9:        movl    $0x3, %edi
+    0.00 :   12ee:        callq   0x2c60 <timer_start(int)>
+    0.00 :   12f3:        jmp     0x12fc <main+0x7c>
+    0.00 :   12f5:        xorl    %edi, %edi
+    0.00 :   12f7:        callq   0x2c40 <timer_clear(int)>
+    0.00 :   12fc:        movabsq $0x25e8, %rax
+    0.00 :   1306:        movl    0x10(%rbx,%rax), %ecx
+    0.00 :   130a:        movabsq $0xe8, %rdx
+    0.00 :   1314:        movl    %ecx, 0x10(%rbx,%rdx)
+    0.00 :   1318:        movaps  (%rbx,%rax), %xmm0
+    0.00 :   131c:        movaps  %xmm0, (%rbx,%rdx)
+    0.00 :   1320:        movabsq $0x2608, %rax
+    0.00 :   132a:        movaps  (%rbx,%rax), %xmm0
+    0.00 :   132e:        movabsq $0x108, %rcx
+    0.00 :   1338:        movaps  %xmm0, (%rbx,%rcx)
+    0.00 :   133c:        movl    0x10(%rbx,%rax), %eax
+    0.00 :   1340:        movl    %eax, 0x10(%rbx,%rcx)
+    0.00 :   1344:        movabsq $-0x1d86, %rdi
+    0.00 :   134e:        addq    %rbx, %rdi
+    0.00 :   1351:        callq   0x10d0 <_init+0xd0>
+    0.00 :   1356:        movabsq $-0x1f75, %rdi
+    0.00 :   1360:        addq    %rbx, %rdi
+    0.00 :   1363:        movl    $0x2000000, %esi
+    0.00 :   1368:        movl    $0x42, %edx
+    0.00 :   136d:        xorl    %eax, %eax
+    0.00 :   136f:        callq   0x1030 <_init+0x30>
+    0.00 :   1374:        movabsq $-0x1f5c, %rdi
+    0.00 :   137e:        addq    %rbx, %rdi
+    0.00 :   1381:        movl    $0xa, %esi
+    0.00 :   1386:        xorl    %eax, %eax
+    0.00 :   1388:        callq   0x1030 <_init+0x30>
+    0.00 :   138d:        movl    $0xa, %edi
+    0.00 :   1392:        callq   0x10b0 <_init+0xb0>
+    0.00 :   1397:        movabsq $0xa8, %r13
+    0.00 :   13a1:        movabsq $0x41b2b9b0a1000000, %r12
+    0.00 :   13ab:        movabsq $-0x1fe0, %r15
+    0.00 :   13b5:        movabsq $-0x1fd8, %rbp
+    0.00 :   13bf:        movq    %r14, 0x28(%rsp)
+    0.00 :   13c4:        testq   %r14, %r14
+    0.00 :   13c7:        je      0x14e2 <main+0x262>
+    0.00 :   13cd:        movl    $0x1, %edi
+    0.00 :   13d2:        callq   0x2c60 <timer_start(int)>
+    0.00 :   13d7:        movq    %r12, 0x30(%rsp)
+    0.00 :   13dc:        xorl    %r12d, %r12d
+    0.00 :   13df:        movsd   (%rbx,%r15), %xmm0
+    0.00 :   13e5:        movsd   %xmm0, 0x10(%rsp)
+    0.00 :   13eb:        leaq    0x30(%rsp), %r15
+    0.00 :   13f0:        movsd   (%rbx,%rbp), %xmm0
+    0.00 :   13f5:        movsd   %xmm0, 0x20(%rsp)
+    0.00 :   13fb:        nopl    (%rax,%rax)
+    0.00 :   1400:        movq    %r15, %rdi
+    0.00 :   1403:        movsd   0x10(%rsp), %xmm0
+    0.00 :   1409:        callq   0x2a20 <randlc(double*, double)>
+    0.00 :   140e:        movsd   %xmm0, 0x8(%rsp)
+    0.00 :   1414:        movq    %r15, %rdi
+    0.00 :   1417:        movsd   0x10(%rsp), %xmm0
+    0.00 :   141d:        callq   0x2a20 <randlc(double*, double)>
+    0.00 :   1422:        addsd   0x8(%rsp), %xmm0
+    0.00 :   1428:        movsd   %xmm0, 0x8(%rsp)
+    0.00 :   142e:        movq    %r15, %rdi
+    0.00 :   1431:        movsd   0x10(%rsp), %xmm0
+    0.00 :   1437:        callq   0x2a20 <randlc(double*, double)>
+    0.00 :   143c:        addsd   0x8(%rsp), %xmm0
+    0.00 :   1442:        movsd   %xmm0, 0x8(%rsp)
+    0.00 :   1448:        movq    %r15, %rdi
+    0.00 :   144b:        movsd   0x10(%rsp), %xmm0
+    0.00 :   1451:        callq   0x2a20 <randlc(double*, double)>
+    0.00 :   1456:        addsd   0x8(%rsp), %xmm0
+    0.00 :   145c:        mulsd   0x20(%rsp), %xmm0
+    0.00 :   1462:        cvttsd2si       %xmm0, %eax
+    0.00 :   1466:        movq    (%rbx,%r13), %rcx
+    0.00 :   146a:        movl    %eax, (%rcx,%r12,4)
+    0.00 :   146e:        incq    %r12
+    0.00 :   1471:        cmpq    $0x2000000, %r12
+    0.00 :   1478:        jne     0x1400 <main+0x180>
+    0.00 :   147a:        movl    $0x8, %edi
+    0.00 :   147f:        callq   0x10a0 <_init+0xa0>
+    0.00 :   1484:        testq   %rax, %rax
+    0.00 :   1487:        movq    0x28(%rsp), %r14
+    0.00 :   148c:        movabsq $0xb8, %rbp
+    0.00 :   1496:        je      0x1cf3 <main+0xa73>
+    0.00 :   149c:        movq    %rax, %r15
+    0.00 :   149f:        movabsq $0xd0, %rax
+    0.00 :   14a9:        movq    %r15, (%rbx,%rax)
+    0.00 :   14ad:        movl    $0x1000, %edi
+    0.00 :   14b2:        callq   0x10a0 <_init+0xa0>
+    0.00 :   14b7:        testq   %rax, %rax
+    0.00 :   14ba:        je      0x1cf3 <main+0xa73>
+    0.00 :   14c0:        movq    %rax, (%r15)
+    0.00 :   14c3:        movq    (%rbx,%rbp), %rdi
+    0.00 :   14c7:        movl    $0x8000000, %edx
+    0.00 :   14cc:        xorl    %esi, %esi
+    0.00 :   14ce:        callq   0x1050 <_init+0x50>
+    0.00 :   14d3:        movl    $0x1, %edi
+    0.00 :   14d8:        callq   0x2ca0 <timer_stop(int)>
+    0.00 :   14dd:        jmp     0x15e3 <main+0x363>
+    0.00 :   14e2:        movq    %r12, 0x30(%rsp)
+    0.00 :   14e7:        xorl    %r12d, %r12d
+    0.00 :   14ea:        movsd   (%rbx,%r15), %xmm0
+    0.00 :   14f0:        movsd   %xmm0, 0x10(%rsp)
+    0.00 :   14f6:        leaq    0x30(%rsp), %r15
+    0.00 :   14fb:        movsd   (%rbx,%rbp), %xmm0
+    0.00 :   1500:        movsd   %xmm0, 0x20(%rsp)
+    0.00 :   1506:        nopw    %cs:(%rax,%rax)
+    0.00 :   1510:        movq    %r15, %rdi
+    0.00 :   1513:        movsd   0x10(%rsp), %xmm0
+    2.18 :   1519:        callq   0x2a20 <randlc(double*, double)> // is.cpp:438
+    0.00 :   151e:        movsd   %xmm0, 0x8(%rsp)
+    4.06 :   1524:        movq    %r15, %rdi // is.cpp:439
+    0.00 :   1527:        movsd   0x10(%rsp), %xmm0
+    0.00 :   152d:        callq   0x2a20 <randlc(double*, double)>
+    0.00 :   1532:        addsd   0x8(%rsp), %xmm0
+   13.21 :   1538:        movsd   %xmm0, 0x8(%rsp)
+    2.44 :   153e:        movq    %r15, %rdi // is.cpp:440
+    0.00 :   1541:        movsd   0x10(%rsp), %xmm0
+    0.00 :   1547:        callq   0x2a20 <randlc(double*, double)>
+    0.00 :   154c:        addsd   0x8(%rsp), %xmm0
+   11.65 :   1552:        movsd   %xmm0, 0x8(%rsp)
+    4.09 :   1558:        movq    %r15, %rdi // is.cpp:441
+    0.00 :   155b:        movsd   0x10(%rsp), %xmm0
+    0.00 :   1561:        callq   0x2a20 <randlc(double*, double)>
+    0.00 :   1566:        addsd   0x8(%rsp), %xmm0
+    8.17 :   156c:        mulsd   0x20(%rsp), %xmm0 // is.cpp:442
+   10.82 :   1572:        cvttsd2si       %xmm0, %eax
+   11.68 :   1576:        movq    (%rbx,%r13), %rcx
+    0.55 :   157a:        movl    %eax, (%rcx,%r12,4)
+    4.09 :   157e:        incq    %r12 // is.cpp:437
+    0.00 :   1581:        cmpq    $0x2000000, %r12
+    0.00 :   1588:        jne     0x1510 <main+0x290>
+    0.00 :   158a:        movl    $0x8, %edi
+    0.00 :   158f:        callq   0x10a0 <_init+0xa0>
+    0.00 :   1594:        testq   %rax, %rax
+    0.00 :   1597:        movq    0x28(%rsp), %r14
+    0.00 :   159c:        movabsq $0xb8, %rbp
+    0.00 :   15a6:        je      0x1cf3 <main+0xa73>
+    0.00 :   15ac:        movq    %rax, %r15
+    0.00 :   15af:        movabsq $0xd0, %rax
+    0.00 :   15b9:        movq    %r15, (%rbx,%rax)
+    0.00 :   15bd:        movl    $0x1000, %edi
+    0.00 :   15c2:        callq   0x10a0 <_init+0xa0>
+    0.00 :   15c7:        testq   %rax, %rax
+    0.00 :   15ca:        je      0x1cf3 <main+0xa73>
+    0.00 :   15d0:        movq    %rax, (%r15)
+    0.00 :   15d3:        movq    (%rbx,%rbp), %rdi
+    0.00 :   15d7:        movl    $0x8000000, %edx
+    0.00 :   15dc:        xorl    %esi, %esi
+    0.00 :   15de:        callq   0x1050 <_init+0x50>
+    0.00 :   15e3:        movl    $0x1, %edi
+    0.00 :   15e8:        callq   0x1e80 <rank(int)>
+    0.00 :   15ed:        movabsq $0xa0, %r12
+    0.00 :   15f7:        movl    $0x0, (%rbx,%r12)
+    0.00 :   15ff:        movabsq $-0x1d44, %rdi
+    0.00 :   1609:        addq    %rbx, %rdi
+    0.00 :   160c:        callq   0x10d0 <_init+0xd0>
+    0.00 :   1611:        xorl    %edi, %edi
+    0.00 :   1613:        callq   0x2c60 <timer_start(int)>
+    0.00 :   1618:        movabsq $-0x1f49, %r15
+    0.00 :   1622:        addq    %rbx, %r15
+    0.00 :   1625:        movq    %r15, %rdi
+    0.00 :   1628:        movl    $0x1, %esi
+    0.00 :   162d:        xorl    %eax, %eax
+    0.00 :   162f:        callq   0x1030 <_init+0x30>
+    0.00 :   1634:        movl    $0x1, %edi
+    0.00 :   1639:        callq   0x1e80 <rank(int)>
+    0.00 :   163e:        movq    %r15, %rdi
+    0.00 :   1641:        movl    $0x2, %esi
+    0.00 :   1646:        xorl    %eax, %eax
+    0.00 :   1648:        callq   0x1030 <_init+0x30>
+    0.00 :   164d:        movl    $0x2, %edi
+    0.00 :   1652:        callq   0x1e80 <rank(int)>
+    0.00 :   1657:        movq    %r15, %rdi
+    0.00 :   165a:        movl    $0x3, %esi
+    0.00 :   165f:        xorl    %eax, %eax
+    0.00 :   1661:        callq   0x1030 <_init+0x30>
+    0.00 :   1666:        movl    $0x3, %edi
+    0.00 :   166b:        callq   0x1e80 <rank(int)>
+    0.00 :   1670:        movq    %r15, %rdi
+    0.00 :   1673:        movl    $0x4, %esi
+    0.00 :   1678:        xorl    %eax, %eax
+    0.00 :   167a:        callq   0x1030 <_init+0x30>
+    0.00 :   167f:        movl    $0x4, %edi
+    0.00 :   1684:        callq   0x1e80 <rank(int)>
+    0.00 :   1689:        movq    %r15, %rdi
+    0.00 :   168c:        movl    $0x5, %esi
+    0.00 :   1691:        xorl    %eax, %eax
+    0.00 :   1693:        callq   0x1030 <_init+0x30>
+    0.00 :   1698:        movl    $0x5, %edi
+    0.00 :   169d:        callq   0x1e80 <rank(int)>
+    0.00 :   16a2:        movq    %r15, %rdi
+    0.00 :   16a5:        movl    $0x6, %esi
+    0.00 :   16aa:        xorl    %eax, %eax
+    0.00 :   16ac:        callq   0x1030 <_init+0x30>
+    0.00 :   16b1:        movl    $0x6, %edi
+    0.00 :   16b6:        callq   0x1e80 <rank(int)>
+    0.00 :   16bb:        movq    %r15, %rdi
+    0.00 :   16be:        movl    $0x7, %esi
+    0.00 :   16c3:        xorl    %eax, %eax
+    0.00 :   16c5:        callq   0x1030 <_init+0x30>
+    0.00 :   16ca:        movl    $0x7, %edi
+    0.00 :   16cf:        callq   0x1e80 <rank(int)>
+    0.00 :   16d4:        movq    %r15, %rdi
+    0.00 :   16d7:        movl    $0x8, %esi
+    0.00 :   16dc:        xorl    %eax, %eax
+    0.00 :   16de:        callq   0x1030 <_init+0x30>
+    0.00 :   16e3:        movl    $0x8, %edi
+    0.00 :   16e8:        callq   0x1e80 <rank(int)>
+    0.00 :   16ed:        movq    %r15, %rdi
+    0.00 :   16f0:        movl    $0x9, %esi
+    0.00 :   16f5:        xorl    %eax, %eax
+    0.00 :   16f7:        callq   0x1030 <_init+0x30>
+    0.00 :   16fc:        movl    $0x9, %edi
+    0.00 :   1701:        callq   0x1e80 <rank(int)>
+    0.00 :   1706:        movq    %r15, %rdi
+    0.00 :   1709:        movl    $0xa, %esi
+    0.00 :   170e:        xorl    %eax, %eax
+    0.00 :   1710:        callq   0x1030 <_init+0x30>
+    0.00 :   1715:        movl    $0xa, %edi
+    0.00 :   171a:        callq   0x1e80 <rank(int)>
+    0.00 :   171f:        xorl    %edi, %edi
+    0.00 :   1721:        callq   0x2ca0 <timer_stop(int)>
+    0.00 :   1726:        xorl    %edi, %edi
+    0.00 :   1728:        callq   0x2cf0 <timer_read(int)>
+    0.00 :   172d:        testq   %r14, %r14
+    0.00 :   1730:        movsd   %xmm0, 0x10(%rsp)
+    0.00 :   1736:        je      0x18de <main+0x65e>
+    0.00 :   173c:        movl    $0xffffffff, %r15d
+    0.00 :   1742:        movl    $0x2, %edi
+    0.00 :   1747:        callq   0x2c60 <timer_start(int)>
+    0.00 :   174c:        movabsq $0xd8, %rax
+    0.00 :   1756:        movq    (%rbx,%rax), %rcx
+    0.00 :   175a:        movabsq $0x98, %rax
+    0.00 :   1764:        movq    (%rbx,%rax), %rdx
+    0.00 :   1768:        movq    (%rbx,%rbp), %rsi
+    0.00 :   176c:        movq    (%rbx,%r13), %rax
+    0.00 :   1770:        xorl    %edi, %edi
+    0.00 :   1772:        jmp     0x178c <main+0x50c>
+    0.00 :   1774:        nopw    %cs:(%rax,%rax)
+    0.00 :   177e:        nop
+    0.00 :   1780:        incq    %rdi
+    0.00 :   1783:        cmpq    $0x400, %rdi
+    0.00 :   178a:        je      0x17d7 <main+0x557>
+    0.00 :   178c:        movl    $0x0, %r8d
+    0.00 :   1792:        testq   %rdi, %rdi
+    0.00 :   1795:        je      0x179f <main+0x51f>
+    0.00 :   1797:        leal    (%rdi,%r15), %r8d
+    0.00 :   179b:        movl    (%rcx,%r8,4), %r8d
+    0.00 :   179f:        cmpl    (%rcx,%rdi,4), %r8d
+    0.00 :   17a3:        jge     0x1780 <main+0x500>
+    0.00 :   17a5:        movslq  %r8d, %r8
+    0.00 :   17a8:        nopl    (%rax,%rax)
+    0.00 :   17b0:        movslq  (%rsi,%r8,4), %r9
+    0.00 :   17b4:        movslq  (%rdx,%r9,4), %r10
+    0.00 :   17b8:        leaq    -0x1(%r10), %r11
+    0.00 :   17bc:        movl    %r11d, (%rdx,%r9,4)
+    0.00 :   17c0:        movl    (%rsi,%r8,4), %r9d
+    0.00 :   17c4:        movl    %r9d, -0x4(%rax,%r10,4)
+    0.00 :   17c9:        incq    %r8
+    0.00 :   17cc:        movslq  (%rcx,%rdi,4), %r9
+    0.00 :   17d0:        cmpq    %r9, %r8
+    0.00 :   17d3:        jl      0x17b0 <main+0x530>
+    0.00 :   17d5:        jmp     0x1780 <main+0x500>
+    0.00 :   17d7:        movd    (%rax), %xmm0
+    0.00 :   17db:        pshufd  $0x0, %xmm0, %xmm2
+    0.00 :   17e0:        pxor    %xmm0, %xmm0
+    0.00 :   17e4:        movl    $0x5, %ecx
+    0.00 :   17e9:        pxor    %xmm1, %xmm1
+    0.00 :   17ed:        nopl    (%rax)
+    0.00 :   17f0:        movups  -0x10(%rax,%rcx,4), %xmm3
+    0.00 :   17f5:        shufps  $0x3, %xmm3, %xmm2
+    0.00 :   17f9:        shufps  $0x98, %xmm3, %xmm2
+    0.00 :   17fd:        pcmpgtd %xmm3, %xmm2
+    0.00 :   1801:        psubd   %xmm2, %xmm0
+    0.00 :   1805:        movups  (%rax,%rcx,4), %xmm2
+    0.00 :   1809:        shufps  $0x3, %xmm2, %xmm3
+    0.00 :   180d:        shufps  $0x98, %xmm2, %xmm3
+    0.00 :   1811:        pcmpgtd %xmm2, %xmm3
+    0.00 :   1815:        psubd   %xmm3, %xmm1
+    0.00 :   1819:        addq    $0x8, %rcx
+    0.00 :   181d:        cmpq    $0x1fffffd, %rcx
+    0.00 :   1824:        jne     0x17f0 <main+0x570>
+    0.00 :   1826:        pshufd  $0xff, %xmm2, %xmm2
+    0.00 :   182b:        movd    %xmm2, %edx
+    0.00 :   182f:        paddd   %xmm0, %xmm1
+    0.00 :   1833:        pshufd  $0xee, %xmm1, %xmm0
+    0.00 :   1838:        paddd   %xmm1, %xmm0
+    0.00 :   183c:        pshufd  $0x55, %xmm0, %xmm1
+    0.00 :   1841:        paddd   %xmm0, %xmm1
+    0.00 :   1845:        movd    %xmm1, %ecx
+    0.00 :   1849:        movl    0x7ffffe4(%rax), %esi
+    0.00 :   184f:        movl    0x7ffffe8(%rax), %edi
+    0.00 :   1855:        xorl    %r8d, %r8d
+    0.00 :   1858:        cmpl    %esi, %edx
+    0.00 :   185a:        setg    %r8b
+    0.00 :   185e:        xorl    %edx, %edx
+    0.00 :   1860:        cmpl    %edi, %esi
+    0.00 :   1862:        setg    %dl
+    0.00 :   1865:        addl    %r8d, %edx
+    0.00 :   1868:        movl    0x7ffffec(%rax), %esi
+    0.00 :   186e:        xorl    %r8d, %r8d
+    0.00 :   1871:        cmpl    %esi, %edi
+    0.00 :   1873:        setg    %r8b
+    0.00 :   1877:        addl    %edx, %r8d
+    0.00 :   187a:        movl    0x7fffff0(%rax), %edx
+    0.00 :   1880:        xorl    %edi, %edi
+    0.00 :   1882:        cmpl    %edx, %esi
+    0.00 :   1884:        setg    %dil
+    0.00 :   1888:        addl    %r8d, %edi
+    0.00 :   188b:        movl    0x7fffff4(%rax), %esi
+    0.00 :   1891:        xorl    %r8d, %r8d
+    0.00 :   1894:        cmpl    %esi, %edx
+    0.00 :   1896:        setg    %r8b
+    0.00 :   189a:        addl    %edi, %r8d
+    0.00 :   189d:        movl    0x7fffff8(%rax), %edx
+    0.00 :   18a3:        xorl    %edi, %edi
+    0.00 :   18a5:        cmpl    %edx, %esi
+    0.00 :   18a7:        setg    %dil
+    0.00 :   18ab:        addl    %r8d, %edi
+    0.00 :   18ae:        addl    %ecx, %edi
+    0.00 :   18b0:        xorl    %ecx, %ecx
+    0.00 :   18b2:        cmpl    0x7fffffc(%rax), %edx
+    0.00 :   18b8:        setg    %cl
+    0.00 :   18bb:        addl    %edi, %ecx
+    0.00 :   18bd:        je      0x1a75 <main+0x7f5>
+    0.00 :   18c3:        movl    %ecx, %esi
+    0.00 :   18c5:        movabsq $-0x1dec, %rdi
+    0.00 :   18cf:        addq    %rbx, %rdi
+    0.00 :   18d2:        xorl    %eax, %eax
+    0.00 :   18d4:        callq   0x1030 <_init+0x30>
+    0.00 :   18d9:        jmp     0x1a79 <main+0x7f9>
+    0.00 :   18de:        movl    $0xffffffff, %ecx
+    0.00 :   18e3:        movabsq $0xd8, %rax
+    0.00 :   18ed:        movq    (%rbx,%rax), %rdx
+    0.00 :   18f1:        movabsq $0x98, %rax
+    0.00 :   18fb:        movq    (%rbx,%rax), %rsi
+    0.00 :   18ff:        movq    (%rbx,%rbp), %rdi
+    0.00 :   1903:        movq    (%rbx,%r13), %rax
+    0.00 :   1907:        xorl    %r8d, %r8d
+    0.00 :   190a:        jmp     0x191c <main+0x69c>
+    0.00 :   190c:        nopl    (%rax)
+    0.00 :   1910:        incq    %r8
+    0.00 :   1913:        cmpq    $0x400, %r8
+    0.00 :   191a:        je      0x1967 <main+0x6e7>
+    0.00 :   191c:        movl    $0x0, %r9d
+    0.00 :   1922:        testq   %r8, %r8
+    0.00 :   1925:        je      0x192f <main+0x6af>
+    0.00 :   1927:        leal    (%r8,%rcx), %r9d
+    0.00 :   192b:        movl    (%rdx,%r9,4), %r9d
+    0.00 :   192f:        cmpl    (%rdx,%r8,4), %r9d
+    0.00 :   1933:        jge     0x1910 <main+0x690>
+    0.00 :   1935:        movslq  %r9d, %r9
+    0.00 :   1938:        nopl    (%rax,%rax)
+    1.11 :   1940:        movslq  (%rdi,%r9,4), %r10 // is.cpp:509
+    4.42 :   1944:        movslq  (%rsi,%r10,4), %r11
+    6.64 :   1948:        leaq    -0x1(%r11), %r14
+    2.21 :   194c:        movl    %r14d, (%rsi,%r10,4)
+    3.60 :   1950:        movl    (%rdi,%r9,4), %r10d // is.cpp:510
+    0.28 :   1954:        movl    %r10d, -0x4(%rax,%r11,4)
+    4.70 :   1959:        incq    %r9 // is.cpp:508
+    0.00 :   195c:        movslq  (%rdx,%r8,4), %r10
+    1.11 :   1960:        cmpq    %r10, %r9
+    0.00 :   1963:        jl      0x1940 <main+0x6c0>
+    0.00 :   1965:        jmp     0x1910 <main+0x690>
+    0.00 :   1967:        movd    (%rax), %xmm0
+    0.00 :   196b:        pshufd  $0x0, %xmm0, %xmm2
+    0.00 :   1970:        pxor    %xmm0, %xmm0
+    0.00 :   1974:        movl    $0x5, %ecx
+    0.00 :   1979:        pxor    %xmm1, %xmm1
+    0.00 :   197d:        nopl    (%rax)
+    0.00 :   1980:        movups  -0x10(%rax,%rcx,4), %xmm3
+    1.37 :   1985:        shufps  $0x3, %xmm3, %xmm2 // is.cpp:533
+    0.27 :   1989:        shufps  $0x98, %xmm3, %xmm2
+    0.00 :   198d:        pcmpgtd %xmm3, %xmm2
+    0.00 :   1991:        psubd   %xmm2, %xmm0
+    0.27 :   1995:        movups  (%rax,%rcx,4), %xmm2
+    0.27 :   1999:        shufps  $0x3, %xmm2, %xmm3
+    0.00 :   199d:        shufps  $0x98, %xmm2, %xmm3
+    0.00 :   19a1:        pcmpgtd %xmm2, %xmm3
+    0.27 :   19a5:        psubd   %xmm3, %xmm1
+    0.55 :   19a9:        addq    $0x8, %rcx
+    0.00 :   19ad:        cmpq    $0x1fffffd, %rcx
+    0.00 :   19b4:        jne     0x1980 <main+0x700>
+    0.00 :   19b6:        pshufd  $0xff, %xmm2, %xmm2
+    0.00 :   19bb:        movd    %xmm2, %edx
+    0.00 :   19bf:        paddd   %xmm0, %xmm1
+    0.00 :   19c3:        pshufd  $0xee, %xmm1, %xmm0
+    0.00 :   19c8:        paddd   %xmm1, %xmm0
+    0.00 :   19cc:        pshufd  $0x55, %xmm0, %xmm1
+    0.00 :   19d1:        paddd   %xmm0, %xmm1
+    0.00 :   19d5:        movd    %xmm1, %ecx
+    0.00 :   19d9:        movl    0x7ffffe4(%rax), %esi
+    0.00 :   19df:        movl    0x7ffffe8(%rax), %edi
+    0.00 :   19e5:        xorl    %r8d, %r8d
+    0.00 :   19e8:        cmpl    %esi, %edx
+    0.00 :   19ea:        setg    %r8b
+    0.00 :   19ee:        xorl    %edx, %edx
+    0.00 :   19f0:        cmpl    %edi, %esi
+    0.00 :   19f2:        setg    %dl
+    0.00 :   19f5:        addl    %r8d, %edx
+    0.00 :   19f8:        movl    0x7ffffec(%rax), %esi
+    0.00 :   19fe:        xorl    %r8d, %r8d
+    0.00 :   1a01:        cmpl    %esi, %edi
+    0.00 :   1a03:        setg    %r8b
+    0.00 :   1a07:        addl    %edx, %r8d
+    0.00 :   1a0a:        movl    0x7fffff0(%rax), %edx
+    0.00 :   1a10:        xorl    %edi, %edi
+    0.00 :   1a12:        cmpl    %edx, %esi
+    0.00 :   1a14:        setg    %dil
+    0.00 :   1a18:        addl    %r8d, %edi
+    0.00 :   1a1b:        movl    0x7fffff4(%rax), %esi
+    0.00 :   1a21:        xorl    %r8d, %r8d
+    0.00 :   1a24:        cmpl    %esi, %edx
+    0.00 :   1a26:        setg    %r8b
+    0.00 :   1a2a:        addl    %edi, %r8d
+    0.00 :   1a2d:        movl    0x7fffff8(%rax), %edx
+    0.00 :   1a33:        xorl    %edi, %edi
+    0.00 :   1a35:        cmpl    %edx, %esi
+    0.00 :   1a37:        setg    %dil
+    0.00 :   1a3b:        addl    %r8d, %edi
+    0.00 :   1a3e:        addl    %ecx, %edi
+    0.00 :   1a40:        xorl    %ecx, %ecx
+    0.00 :   1a42:        cmpl    0x7fffffc(%rax), %edx
+    0.00 :   1a48:        setg    %cl
+    0.00 :   1a4b:        addl    %edi, %ecx
+    0.00 :   1a4d:        movq    0x28(%rsp), %r14
+    0.00 :   1a52:        je      0x1ce1 <main+0xa61>
+    0.00 :   1a58:        movl    %ecx, %esi
+    0.00 :   1a5a:        movabsq $-0x1dec, %rdi
+    0.00 :   1a64:        addq    %rbx, %rdi
+    0.00 :   1a67:        xorl    %eax, %eax
+    0.00 :   1a69:        callq   0x1030 <_init+0x30>
+    0.00 :   1a6e:        testq   %r14, %r14
+    0.00 :   1a71:        jne     0x1a88 <main+0x808>
+    0.00 :   1a73:        jmp     0x1a92 <main+0x812>
+    0.00 :   1a75:        incl    (%rbx,%r12)
+    0.00 :   1a79:        movl    $0x2, %edi
+    0.00 :   1a7e:        callq   0x2ca0 <timer_stop(int)>
+    0.00 :   1a83:        testq   %r14, %r14
+    0.00 :   1a86:        je      0x1a92 <main+0x812>
+    0.00 :   1a88:        movl    $0x3, %edi
+    0.00 :   1a8d:        callq   0x2ca0 <timer_stop(int)>
+    0.00 :   1a92:        movl    $0x33, %eax
+    0.00 :   1a97:        cmpl    $0x33, (%rbx,%r12)
+    0.00 :   1a9c:        je      0x1aa8 <main+0x828>
+    0.00 :   1a9e:        movl    $0x0, (%rbx,%r12)
+    0.00 :   1aa6:        xorl    %eax, %eax
+    0.00 :   1aa8:        movq    %rax, 0x8(%rsp)
+    0.00 :   1aad:        movabsq $-0x1fd0, %rax
+    0.00 :   1ab7:        movsd   (%rbx,%rax), %xmm1
+    0.00 :   1abc:        movsd   0x10(%rsp), %xmm0
+    0.00 :   1ac2:        divsd   %xmm0, %xmm1
+    0.00 :   1ac6:        movabsq $-0x1fc8, %rax
+    0.00 :   1ad0:        divsd   (%rbx,%rax), %xmm1
+    0.00 :   1ad5:        movabsq $-0x1e8d, %rax
+    0.00 :   1adf:        addq    %rbx, %rax
+    0.00 :   1ae2:        movq    %rax, 0x20(%rsp)
+    0.00 :   1ae7:        movabsq $-0x1ea1, %rax
+    0.00 :   1af1:        addq    %rbx, %rax
+    0.00 :   1af4:        movq    %rax, 0x40(%rsp)
+    0.00 :   1af9:        movabsq $-0x1ed0, %rax
+    0.00 :   1b03:        addq    %rbx, %rax
+    0.00 :   1b06:        movq    %rax, 0x38(%rsp)
+    0.00 :   1b0b:        movabsq $-0x1edd, %r12
+    0.00 :   1b15:        addq    %rbx, %r12
+    0.00 :   1b18:        movabsq $-0x1ee2, %r13
+    0.00 :   1b22:        addq    %rbx, %r13
+    0.00 :   1b25:        movabsq $-0x1ee8, %rbp
+    0.00 :   1b2f:        addq    %rbx, %rbp
+    0.00 :   1b32:        movabsq $-0x1f17, %r14
+    0.00 :   1b3c:        addq    %rbx, %r14
+    0.00 :   1b3f:        movabsq $-0x1f1e, %rax
+    0.00 :   1b49:        addq    %rbx, %rax
+    0.00 :   1b4c:        movabsq $-0x1f2a, %r11
+    0.00 :   1b56:        addq    %rbx, %r11
+    0.00 :   1b59:        movabsq $-0x1f2e, %r15
+    0.00 :   1b63:        addq    %rbx, %r15
+    0.00 :   1b66:        movabsq $-0x1f3a, %r10
+    0.00 :   1b70:        addq    %rbx, %r10
+    0.00 :   1b73:        movabsq $-0x1f3d, %rdi
+    0.00 :   1b7d:        addq    %rbx, %rdi
+    0.00 :   1b80:        movl    $0x42, %esi
+    0.00 :   1b85:        movl    $0x80000, %edx
+    0.00 :   1b8a:        movl    $0x40, %ecx
+    0.00 :   1b8f:        xorl    %r8d, %r8d
+    0.00 :   1b92:        movl    $0xa, %r9d
+    0.00 :   1b98:        pushq   0x20(%rsp)
+    0.00 :   1b9c:        pushq   0x48(%rsp)
+    0.00 :   1ba0:        pushq   0x48(%rsp)
+    0.00 :   1ba4:        pushq   %r12
+    0.00 :   1ba6:        pushq   %r13
+    0.00 :   1ba8:        pushq   %rbp
+    0.00 :   1ba9:        pushq   %r14
+    0.00 :   1bab:        pushq   %rax
+    0.00 :   1bac:        pushq   %r11
+    0.00 :   1bae:        pushq   %r15
+    0.00 :   1bb0:        pushq   0x58(%rsp)
+    0.00 :   1bb4:        pushq   %r10
+    0.00 :   1bb6:        callq   0x2610 <c_print_results(char*, char, int, int, int, int, double, double, char*, int, char*, char*, char*, char*, char*, char*, char*, char*, char*, char*)>
+    0.00 :   1bbb:        addq    $0x60, %rsp
+    0.00 :   1bbf:        cmpq    $0x0, 0x28(%rsp)
+    0.00 :   1bc5:        je      0x1cd0 <main+0xa50>
+    0.00 :   1bcb:        movl    $0x3, %edi
+    0.00 :   1bd0:        callq   0x2cf0 <timer_read(int)>
+    0.00 :   1bd5:        movapd  %xmm0, 0x10(%rsp)
+    0.00 :   1bdb:        movabsq $-0x1d36, %rdi
+    0.00 :   1be5:        addq    %rbx, %rdi
+    0.00 :   1be8:        callq   0x10d0 <_init+0xd0>
+    0.00 :   1bed:        movabsq $-0x1e86, %rdi
+    0.00 :   1bf7:        addq    %rbx, %rdi
+    0.00 :   1bfa:        movaps  0x10(%rsp), %xmm0
+    0.00 :   1bff:        movb    $0x1, %al
+    0.00 :   1c01:        callq   0x1030 <_init+0x30>
+    0.00 :   1c06:        xorpd   %xmm1, %xmm1
+    0.00 :   1c0a:        movapd  0x10(%rsp), %xmm2
+    0.00 :   1c10:        cmpeqsd %xmm2, %xmm1
+    0.00 :   1c15:        movabsq $-0x1fc0, %rax
+    0.00 :   1c1f:        movsd   (%rbx,%rax), %xmm0
+    0.00 :   1c24:        andpd   %xmm1, %xmm0
+    0.00 :   1c28:        andnpd  %xmm2, %xmm1
+    0.00 :   1c2c:        orpd    %xmm0, %xmm1
+    0.00 :   1c30:        movapd  %xmm1, 0x10(%rsp)
+    0.00 :   1c36:        movl    $0x1, %edi
+    0.00 :   1c3b:        callq   0x2cf0 <timer_read(int)>
+    0.00 :   1c40:        movapd  %xmm0, %xmm1
+    0.00 :   1c44:        divsd   0x10(%rsp), %xmm1
+    0.00 :   1c4a:        movabsq $-0x1fb8, %rax
+    0.00 :   1c54:        movsd   (%rbx,%rax), %xmm2
+    0.00 :   1c59:        movsd   %xmm2, 0x8(%rsp)
+    0.00 :   1c5f:        mulsd   %xmm2, %xmm1
+    0.00 :   1c63:        movabsq $-0x1e6d, %rdi
+    0.00 :   1c6d:        addq    %rbx, %rdi
+    0.00 :   1c70:        movb    $0x2, %al
+    0.00 :   1c72:        callq   0x1030 <_init+0x30>
+    0.00 :   1c77:        xorl    %edi, %edi
+    0.00 :   1c79:        callq   0x2cf0 <timer_read(int)>
+    0.00 :   1c7e:        movapd  %xmm0, %xmm1
+    0.00 :   1c82:        divsd   0x10(%rsp), %xmm1
+    0.00 :   1c88:        mulsd   0x8(%rsp), %xmm1
+    0.00 :   1c8e:        movabsq $-0x1e4a, %rdi
+    0.00 :   1c98:        addq    %rbx, %rdi
+    0.00 :   1c9b:        movb    $0x2, %al
+    0.00 :   1c9d:        callq   0x1030 <_init+0x30>
+    0.00 :   1ca2:        movl    $0x2, %edi
+    0.00 :   1ca7:        callq   0x2cf0 <timer_read(int)>
+    0.00 :   1cac:        movapd  %xmm0, %xmm1
+    0.00 :   1cb0:        divsd   0x10(%rsp), %xmm1
+    0.00 :   1cb6:        mulsd   0x8(%rsp), %xmm1
+    0.00 :   1cbc:        movabsq $-0x1e27, %rdi
+    0.00 :   1cc6:        addq    %rbx, %rdi
+    0.00 :   1cc9:        movb    $0x2, %al
+    0.00 :   1ccb:        callq   0x1030 <_init+0x30>
+    0.00 :   1cd0:        xorl    %eax, %eax
+    0.00 :   1cd2:        addq    $0x48, %rsp
+    0.00 :   1cd6:        popq    %rbx
+    0.00 :   1cd7:        popq    %r12
+    0.00 :   1cd9:        popq    %r13
+    0.00 :   1cdb:        popq    %r14
+    0.00 :   1cdd:        popq    %r15
+    0.00 :   1cdf:        popq    %rbp
+    0.00 :   1ce0:        retq
+    0.00 :   1ce1:        incl    (%rbx,%r12)
+    0.00 :   1ce5:        testq   %r14, %r14
+    0.00 :   1ce8:        jne     0x1a88 <main+0x808>
+    0.00 :   1cee:        jmp     0x1a92 <main+0x812>
+    0.00 :   1cf3:        movabsq $-0x1e04, %rax
+    0.00 :   1cfd:        addq    %rax, %rbx
+    0.00 :   1d00:        movq    %rbx, %rdi
+    0.00 :   1d03:        callq   0x1060 <_init+0x60>
+    0.00 :   1d08:        movl    $0x1, %edi
+    0.00 :   1d0d:        callq   0x1090 <_init+0x90>
+
+Sorted summary for file /usr/lib/x86_64-linux-gnu/libc.so.6
+----------------------------------------------
+
+   63.83 memset-vec-unaligned-erms.S:328
+   36.17 memset-vec-unaligned-erms.S:329
+ Percent |	Source code & Disassembly of libc.so.6 for cycles:u (14 samples, percent: local period)
+-------------------------------------------------------------------------------------------------------
+         : 0      0x189400 <__memset_avx2_unaligned_erms>:
+    0.00 :   189400:        endbr64
+    0.00 :   189404:        vmovd   %esi, %xmm0
+    0.00 :   189408:        movq    %rdi, %rax
+    0.00 :   18940b:        cmpq    $0x20, %rdx
+    0.00 :   18940f:        jb      0x1894e0 <__memset_avx2_unaligned_erms+0xe0>
+    0.00 :   189415:        vpbroadcastb    %xmm0, %ymm0
+    0.00 :   18941a:        cmpq    $0x40, %rdx
+    0.00 :   18941e:        ja      0x189440 <__memset_avx2_unaligned_erms+0x40>
+    0.00 :   189420:        vmovdqu %ymm0, (%rdi)
+    0.00 :   189424:        vmovdqu %ymm0, -0x20(%rdi,%rdx)
+    0.00 :   18942a:        vzeroupper
+    0.00 :   18942d:        retq
+    0.00 :   18942e:        nop
+    0.00 :   189430:        vmovdqu %ymm0, -0x40(%rdi)
+    0.00 :   189435:        vmovdqu %ymm0, -0x20(%rdi)
+    0.00 :   18943a:        vzeroupper
+    0.00 :   18943d:        retq
+    0.00 :   18943e:        nop
+    0.00 :   189440:        cmpq    0x79dc9(%rip), %rdx  # 0x203210
+    0.00 :   189447:        ja      0x1894c0 <__memset_avx2_unaligned_erms+0xc0>
+    0.00 :   189449:        vmovdqu %ymm0, (%rdi)
+    0.00 :   18944d:        vmovdqu %ymm0, 0x20(%rdi)
+    0.00 :   189452:        addq    %rdx, %rdi
+    0.00 :   189455:        cmpq    $0x80, %rdx
+    0.00 :   18945c:        jbe     0x189430 <__memset_avx2_unaligned_erms+0x30>
+    0.00 :   18945e:        vmovdqu %ymm0, 0x40(%rax)
+    0.00 :   189463:        vmovdqu %ymm0, 0x60(%rax)
+    0.00 :   189468:        addq    $-0x80, %rdi
+    0.00 :   18946c:        cmpq    $0x100, %rdx
+    0.00 :   189473:        jbe     0x1894a0 <__memset_avx2_unaligned_erms+0xa0>
+    0.00 :   189475:        leaq    0x80(%rax), %rdx
+    0.00 :   18947c:        andq    $-0x20, %rdx
+    0.00 :   189480:        vmovdqa %ymm0, (%rdx)
+    0.00 :   189484:        vmovdqa %ymm0, 0x20(%rdx)
+    0.00 :   189489:        vmovdqa %ymm0, 0x40(%rdx)
+    0.00 :   18948e:        vmovdqa %ymm0, 0x60(%rdx)
+    0.00 :   189493:        subq    $-0x80, %rdx
+    0.00 :   189497:        cmpq    %rdi, %rdx
+    0.00 :   18949a:        jb      0x189480 <__memset_avx2_unaligned_erms+0x80>
+    0.00 :   18949c:        nopl    (%rax)
+    0.00 :   1894a0:        vmovdqu %ymm0, (%rdi)
+    0.00 :   1894a4:        vmovdqu %ymm0, 0x20(%rdi)
+    0.00 :   1894a9:        vmovdqu %ymm0, 0x40(%rdi)
+    0.00 :   1894ae:        vmovdqu %ymm0, 0x60(%rdi)
+    0.00 :   1894b3:        vzeroupper
+    0.00 :   1894b6:        retq
+    0.00 :   1894b7:        nopw    (%rax,%rax)
+    0.00 :   1894c0:        movzbl  %sil, %eax
+    0.00 :   1894c4:        movq    %rdx, %rcx
+    0.00 :   1894c7:        movq    %rdi, %rdx
+   63.83 :   1894ca:        rep             stosb   %al, %es:(%rdi) // memset-vec-unaligned-erms.S:328
+   36.17 :   1894cc:        movq    %rdx, %rax // memset-vec-unaligned-erms.S:329
+    0.00 :   1894cf:        vzeroupper
+    0.00 :   1894d2:        retq
+    0.00 :   1894d3:        nopw    %cs:(%rax,%rax)
+    0.00 :   1894de:        nop
+    0.00 :   1894e0:        vpbroadcastb    %xmm0, %xmm0
+    0.00 :   1894e5:        cmpl    $0x10, %edx
+    0.00 :   1894e8:        jge     0x189500 <__memset_avx2_unaligned_erms+0x100>
+    0.00 :   1894ea:        cmpl    $0x8, %edx
+    0.00 :   1894ed:        jge     0x189510 <__memset_avx2_unaligned_erms+0x110>
+    0.00 :   1894ef:        cmpl    $0x4, %edx
+    0.00 :   1894f2:        jge     0x189520 <__memset_avx2_unaligned_erms+0x120>
+    0.00 :   1894f4:        cmpl    $0x1, %edx
+    0.00 :   1894f7:        jg      0x189530 <__memset_avx2_unaligned_erms+0x130>
+    0.00 :   1894f9:        jl      0x1894fe <__memset_avx2_unaligned_erms+0xfe>
+    0.00 :   1894fb:        movb    %sil, (%rdi)
+    0.00 :   1894fe:        retq
+    0.00 :   1894ff:        nop
+    0.00 :   189500:        vmovdqu %xmm0, (%rdi)
+    0.00 :   189504:        vmovdqu %xmm0, -0x10(%rdi,%rdx)
+    0.00 :   18950a:        retq
+    0.00 :   18950b:        nopl    (%rax,%rax)
+    0.00 :   189510:        vmovq   %xmm0, (%rdi)
+    0.00 :   189514:        vmovq   %xmm0, -0x8(%rdi,%rdx)
+    0.00 :   18951a:        retq
+    0.00 :   18951b:        nopl    (%rax,%rax)
+    0.00 :   189520:        vmovd   %xmm0, (%rdi)
+    0.00 :   189524:        vmovd   %xmm0, -0x4(%rdi,%rdx)
+    0.00 :   18952a:        retq
+    0.00 :   18952b:        nopl    (%rax,%rax)
+    0.00 :   189530:        movb    %sil, (%rdi)
+    0.00 :   189533:        movb    %sil, 0x1(%rdi)
+    0.00 :   189537:        movb    %sil, -0x1(%rdi,%rdx)
+    0.00 :   18953c:        retq
+
+Sorted summary for file /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+----------------------------------------------
+
+  100.00 dl-lookup.c:416
+ Percent |	Source code & Disassembly of ld-linux-x86-64.so.2 for cycles:u (2 samples, percent: local period)
+-----------------------------------------------------------------------------------------------------------------
+         : 0    0xa520 <do_lookup_x>:
+    0.00 :   a520:        pushq   %rbp
+    0.00 :   a521:        movq    %rsp, %rbp
+    0.00 :   a524:        pushq   %r15
+    0.00 :   a526:        pushq   %r14
+    0.00 :   a528:        pushq   %r13
+    0.00 :   a52a:        pushq   %r12
+    0.00 :   a52c:        pushq   %rbx
+    0.00 :   a52d:        subq    $0x88, %rsp
+    0.00 :   a534:        movq    %rdi, -0x48(%rbp)
+    0.00 :   a538:        movl    0x8(%r9), %edi
+    0.00 :   a53c:        movq    0x10(%rbp), %r12
+    0.00 :   a540:        movq    0x28(%rbp), %r10
+    0.00 :   a544:        movq    %rdx, -0x80(%rbp)
+    0.00 :   a548:        movq    %rcx, -0x58(%rbp)
+    0.00 :   a54c:        movq    %rdi, %r11
+    0.00 :   a54f:        movq    %r8, -0x78(%rbp)
+    0.00 :   a553:        movl    %esi, %eax
+    0.00 :   a555:        movq    (%r9), %r8
+    0.00 :   a558:        movl    0x30(%rbp), %r9d
+    0.00 :   a55c:        movl    %esi, -0x50(%rbp)
+    0.00 :   a55f:        shrl    $0x6, %eax
+    0.00 :   a562:        movl    %eax, -0x60(%rbp)
+    0.00 :   a565:        movl    %esi, %eax
+    0.00 :   a567:        movq    %r8, %r13
+    0.00 :   a56a:        andl    $0x2, %r9d
+    0.00 :   a56e:        andl    $0x3f, %eax
+    0.00 :   a571:        movq    0x38(%rbp), %r8
+    0.00 :   a575:        movl    %eax, -0x68(%rbp)
+    0.00 :   a578:        jmp     0xa60d <do_lookup_x+0xed>
+    0.00 :   a57d:        nopl    (%rax)
+    0.00 :   a580:        movl    0x32c(%rbx), %edi
+    0.00 :   a586:        testl   %edi, %edi
+    0.00 :   a588:        je      0xa600 <do_lookup_x+0xe0>
+    0.00 :   a58a:        movq    0x70(%rbx), %rax
+    0.00 :   a58e:        movl    $0x0, -0x3c(%rbp)
+    0.00 :   a595:        movq    $0x0, -0x38(%rbp)
+    0.00 :   a59d:        movq    0x8(%rax), %rsi
+    0.00 :   a5a1:        xorl    %eax, %eax
+    0.00 :   a5a3:        testb   $0x20, 0x356(%rbx)
+    0.00 :   a5aa:        je      0xa5b2 <do_lookup_x+0x92>
+    0.00 :   a5ac:        movq    (%rbx), %rax
+    0.00 :   a5af:        addq    %rax, %rsi
+    0.00 :   a5b2:        movq    0x68(%rbx), %rdx
+    0.00 :   a5b6:        addq    0x8(%rdx), %rax
+    0.00 :   a5ba:        movq    0x338(%rbx), %rdx
+    0.00 :   a5c1:        movq    %rax, %r15
+    0.00 :   a5c4:        testq   %rdx, %rdx
+    0.00 :   a5c7:        je      0xa6c0 <do_lookup_x+0x1a0>
+    0.00 :   a5cd:        movl    -0x60(%rbp), %eax
+    0.00 :   a5d0:        andl    0x330(%rbx), %eax
+    0.00 :   a5d6:        movq    (%rdx,%rax,8), %rax
+   50.00 :   a5da:        movl    0x334(%rbx), %ecx // dl-lookup.c:416
+    0.00 :   a5e0:        movl    -0x50(%rbp), %edx
+   50.00 :   a5e3:        shrl    %cl, %edx
+    0.00 :   a5e5:        movl    %edx, %ecx
+    0.00 :   a5e7:        movq    %rax, %rdx
+    0.00 :   a5ea:        shrq    %cl, %rdx
+    0.00 :   a5ed:        movzbl  -0x68(%rbp), %ecx
+    0.00 :   a5f1:        shrq    %cl, %rax
+    0.00 :   a5f4:        andq    %rax, %rdx
+    0.00 :   a5f7:        andl    $0x1, %edx
+    0.00 :   a5fa:        jne     0xa808 <do_lookup_x+0x2e8>
+    0.00 :   a600:        addq    $0x1, %r12
+    0.00 :   a604:        cmpq    %r11, %r12
+    0.00 :   a607:        jae     0xa9a5 <do_lookup_x+0x485>
+    0.00 :   a60d:        movq    (%r13,%r12,8), %rax
+    0.00 :   a612:        movq    0x28(%rax), %rbx
+    0.00 :   a616:        cmpq    %r10, %rbx
+    0.00 :   a619:        je      0xa600 <do_lookup_x+0xe0>
+    0.00 :   a61b:        testl   %r9d, %r9d
+    0.00 :   a61e:        je      0xa629 <do_lookup_x+0x109>
+    0.00 :   a620:        testb   $0x3, 0x354(%rbx)
+    0.00 :   a627:        je      0xa600 <do_lookup_x+0xe0>
+    0.00 :   a629:        testb   $0x4, 0x356(%rbx)
+    0.00 :   a630:        je      0xa641 <do_lookup_x+0x121>
+    0.00 :   a632:        testq   %r8, %r8
+    0.00 :   a635:        je      0xa600 <do_lookup_x+0xe0>
+    0.00 :   a637:        testb   $0x4, 0x356(%r8)
+    0.00 :   a63f:        je      0xa600 <do_lookup_x+0xe0>
+    0.00 :   a641:        testb   $0x8, 0x2d458(%rip)  # 0x37aa0 <_rtld_global_ro>
+    0.00 :   a648:        je      0xa580 <do_lookup_x+0x60>
+    0.00 :   a64e:        movq    0x8(%rbx), %rdx
+    0.00 :   a652:        movq    0x30(%rbx), %rcx
+    0.00 :   a656:        cmpb    $0x0, (%rdx)
+    0.00 :   a659:        je      0xa6a0 <do_lookup_x+0x180>
+    0.00 :   a65b:        movq    -0x48(%rbp), %rsi
+    0.00 :   a65f:        leaq    0x25aba(%rip), %rdi  # 0x30120
+    0.00 :   a666:        xorl    %eax, %eax
+    0.00 :   a668:        movq    %r11, -0x88(%rbp)
+    0.00 :   a66f:        movq    %r8, 0x38(%rbp)
+    0.00 :   a673:        movq    %r10, 0x28(%rbp)
+    0.00 :   a677:        movl    %r9d, -0x70(%rbp)
+    0.00 :   a67b:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   a680:        movq    -0x88(%rbp), %r11
+    0.00 :   a687:        movq    0x38(%rbp), %r8
+    0.00 :   a68b:        movq    0x28(%rbp), %r10
+    0.00 :   a68f:        movl    -0x70(%rbp), %r9d
+    0.00 :   a693:        jmp     0xa580 <do_lookup_x+0x60>
+    0.00 :   a698:        nopl    (%rax,%rax)
+    0.00 :   a6a0:        movq    0x2d3d1(%rip), %rax  # 0x37a78 <_dl_argv>
+    0.00 :   a6a7:        movq    (%rax), %rdx
+    0.00 :   a6aa:        leaq    0x23604(%rip), %rax  # 0x2dcb5
+    0.00 :   a6b1:        testq   %rdx, %rdx
+    0.00 :   a6b4:        cmoveq  %rax, %rdx
+    0.00 :   a6b8:        jmp     0xa65b <do_lookup_x+0x13b>
+    0.00 :   a6ba:        nopw    (%rax,%rax)
+    0.00 :   a6c0:        movq    -0x80(%rbp), %rax
+    0.00 :   a6c4:        movl    $0xffffffff, %edx
+    0.00 :   a6c9:        movq    (%rax), %rax
+    0.00 :   a6cc:        cmpq    %rdx, %rax
+    0.00 :   a6cf:        je      0xae77 <_dl_elf_hash>
+    0.00 :   a6d5:        xorl    %edx, %edx
+    0.00 :   a6d7:        divq    %rdi
+    0.00 :   a6da:        shlq    $0x2, %rdx
+    0.00 :   a6de:        movq    0x348(%rbx), %rax
+    0.00 :   a6e5:        movl    (%rax,%rdx), %eax
+    0.00 :   a6e8:        testl   %eax, %eax
+    0.00 :   a6ea:        je      0xa600 <do_lookup_x+0xe0>
+    0.00 :   a6f0:        leaq    -0x3c(%rbp), %rdi
+    0.00 :   a6f4:        movq    %r12, 0x10(%rbp)
+    0.00 :   a6f8:        leaq    -0x38(%rbp), %r14
+    0.00 :   a6fc:        movq    %rsi, %r12
+    0.00 :   a6ff:        movq    %rdi, -0x70(%rbp)
+    0.00 :   a703:        movl    %r9d, -0x88(%rbp)
+    0.00 :   a70a:        movq    %r13, -0x90(%rbp)
+    0.00 :   a711:        movq    %r10, 0x28(%rbp)
+    0.00 :   a715:        movq    %r8, 0x38(%rbp)
+    0.00 :   a719:        movq    %r11, -0x98(%rbp)
+    0.00 :   a720:        jmp     0xa73b <do_lookup_x+0x21b>
+    0.00 :   a722:        nopw    (%rax,%rax)
+    0.00 :   a728:        movq    0x340(%rbx), %rax
+    0.00 :   a72f:        movl    (%rax,%r13,4), %eax
+    0.00 :   a733:        testl   %eax, %eax
+    0.00 :   a735:        je      0xa960 <do_lookup_x+0x440>
+    0.00 :   a73b:        subq    $0x8, %rsp
+    0.00 :   a73f:        movl    %eax, %r13d
+    0.00 :   a742:        pushq   -0x70(%rbp)
+    0.00 :   a745:        movq    -0x58(%rbp), %rsi
+    0.00 :   a749:        leaq    (%r13,%r13,2), %rdx
+    0.00 :   a74e:        movq    -0x48(%rbp), %rdi
+    0.00 :   a752:        pushq   %r14
+    0.00 :   a754:        pushq   %rbx
+    0.00 :   a755:        leaq    (%r12,%rdx,8), %r9
+    0.00 :   a759:        movq    0x18(%rbp), %rdx
+    0.00 :   a75d:        pushq   %r15
+    0.00 :   a75f:        pushq   %rax
+    0.00 :   a760:        movl    0x30(%rbp), %r8d
+    0.00 :   a764:        movl    0x20(%rbp), %ecx
+    0.00 :   a767:        callq   0xa380 <check_match>
+    0.00 :   a76c:        addq    $0x30, %rsp
+    0.00 :   a770:        testq   %rax, %rax
+    0.00 :   a773:        je      0xa728 <do_lookup_x+0x208>
+    0.00 :   a775:        movl    -0x88(%rbp), %r9d
+    0.00 :   a77c:        movq    -0x90(%rbp), %r13
+    0.00 :   a783:        movq    %rax, %rcx
+    0.00 :   a786:        movq    0x10(%rbp), %r12
+    0.00 :   a78a:        movq    0x28(%rbp), %r10
+    0.00 :   a78e:        movq    0x38(%rbp), %r8
+    0.00 :   a792:        movq    -0x98(%rbp), %r11
+    0.00 :   a799:        nopl    (%rax)
+    0.00 :   a7a0:        movzbl  0x5(%rcx), %eax
+    0.00 :   a7a4:        movl    %eax, %edx
+    0.00 :   a7a6:        andl    $0x3, %eax
+    0.00 :   a7a9:        subl    $0x1, %eax
+    0.00 :   a7ac:        andl    $0x3, %edx
+    0.00 :   a7af:        cmpl    $0x1, %eax
+    0.00 :   a7b2:        jbe     0xa600 <do_lookup_x+0xe0>
+    0.00 :   a7b8:        testq   %r8, %r8
+    0.00 :   a7bb:        je      0xa7c6 <do_lookup_x+0x2a6>
+    0.00 :   a7bd:        cmpb    $0x3, %dl
+    0.00 :   a7c0:        je      0xa8d0 <_dl_check_protected_symbol>
+    0.00 :   a7c6:        movzbl  0x4(%rcx), %eax
+    0.00 :   a7ca:        shrb    $0x4, %al
+    0.00 :   a7cd:        cmpb    $0x2, %al
+    0.00 :   a7cf:        je      0xab20 <do_lookup_x+0x600>
+    0.00 :   a7d5:        cmpb    $0xa, %al
+    0.00 :   a7d7:        je      0xa9c0 <do_lookup_unique>
+    0.00 :   a7dd:        cmpb    $0x1, %al
+    0.00 :   a7df:        jne     0xa600 <do_lookup_x+0xe0>
+    0.00 :   a7e5:        movq    -0x78(%rbp), %rax
+    0.00 :   a7e9:        movq    %rcx, (%rax)
+    0.00 :   a7ec:        movq    %rbx, 0x8(%rax)
+    0.00 :   a7f0:        leaq    -0x28(%rbp), %rsp
+    0.00 :   a7f4:        movl    $0x1, %eax
+    0.00 :   a7f9:        popq    %rbx
+    0.00 :   a7fa:        popq    %r12
+    0.00 :   a7fc:        popq    %r13
+    0.00 :   a7fe:        popq    %r14
+    0.00 :   a800:        popq    %r15
+    0.00 :   a802:        popq    %rbp
+    0.00 :   a803:        retq
+    0.00 :   a804:        nopl    (%rax)
+    0.00 :   a808:        movl    -0x50(%rbp), %eax
+    0.00 :   a80b:        xorl    %edx, %edx
+    0.00 :   a80d:        divl    %edi
+    0.00 :   a80f:        movq    0x340(%rbx), %rax
+    0.00 :   a816:        movl    (%rax,%rdx,4), %eax
+    0.00 :   a819:        testl   %eax, %eax
+    0.00 :   a81b:        je      0xa600 <do_lookup_x+0xe0>
+    0.00 :   a821:        movq    0x348(%rbx), %rdx
+    0.00 :   a828:        movq    %r13, -0x90(%rbp)
+    0.00 :   a82f:        movq    %rsi, %r13
+    0.00 :   a832:        movq    %r12, 0x10(%rbp)
+    0.00 :   a836:        movl    -0x50(%rbp), %r12d
+    0.00 :   a83a:        leaq    (%rdx,%rax,4), %r14
+    0.00 :   a83e:        leaq    -0x3c(%rbp), %rax
+    0.00 :   a842:        movl    %r9d, -0x88(%rbp)
+    0.00 :   a849:        movq    %rax, -0x70(%rbp)
+    0.00 :   a84d:        movq    %r10, 0x28(%rbp)
+    0.00 :   a851:        movq    %r8, 0x38(%rbp)
+    0.00 :   a855:        movq    %r11, -0x98(%rbp)
+    0.00 :   a85c:        jmp     0xa86c <do_lookup_x+0x34c>
+    0.00 :   a85e:        nop
+    0.00 :   a860:        addq    $0x4, %r14
+    0.00 :   a864:        testb   $0x1, %al
+    0.00 :   a866:        jne     0xa960 <do_lookup_x+0x440>
+    0.00 :   a86c:        movl    (%r14), %eax
+    0.00 :   a86f:        movl    %eax, %edx
+    0.00 :   a871:        xorl    %r12d, %edx
+    0.00 :   a874:        shrl    %edx
+    0.00 :   a876:        jne     0xa860 <do_lookup_x+0x340>
+    0.00 :   a878:        movq    %r14, %rax
+    0.00 :   a87b:        subq    $0x8, %rsp
+    0.00 :   a87f:        leaq    -0x38(%rbp), %rcx
+    0.00 :   a883:        movq    -0x58(%rbp), %rsi
+    0.00 :   a887:        subq    0x348(%rbx), %rax
+    0.00 :   a88e:        movq    -0x48(%rbp), %rdi
+    0.00 :   a892:        pushq   -0x70(%rbp)
+    0.00 :   a895:        sarq    $0x2, %rax
+    0.00 :   a899:        pushq   %rcx
+    0.00 :   a89a:        movl    %eax, %edx
+    0.00 :   a89c:        pushq   %rbx
+    0.00 :   a89d:        leaq    (%rdx,%rdx,2), %rdx
+    0.00 :   a8a1:        pushq   %r15
+    0.00 :   a8a3:        pushq   %rax
+    0.00 :   a8a4:        leaq    (%r13,%rdx,8), %r9
+    0.00 :   a8a9:        movl    0x30(%rbp), %r8d
+    0.00 :   a8ad:        movl    0x20(%rbp), %ecx
+    0.00 :   a8b0:        movq    0x18(%rbp), %rdx
+    0.00 :   a8b4:        callq   0xa380 <check_match>
+    0.00 :   a8b9:        addq    $0x30, %rsp
+    0.00 :   a8bd:        testq   %rax, %rax
+    0.00 :   a8c0:        jne     0xa775 <do_lookup_x+0x255>
+    0.00 :   a8c6:        movl    (%r14), %eax
+    0.00 :   a8c9:        jmp     0xa860 <do_lookup_x+0x340>
+    0.00 :   a8cb:        nopl    (%rax,%rax)
+    0.00 :   a8d0:        testb   $0x3, 0x354(%r8)
+    0.00 :   a8d8:        jne     0xa7c6 <do_lookup_x+0x2a6>
+    0.00 :   a8de:        testl   %r9d, %r9d
+    0.00 :   a8e1:        jne     0xaf2f <_dl_check_protected_symbol>
+    0.00 :   a8e7:        testb   $0x1, 0x30(%rbp)
+    0.00 :   a8eb:        je      0xa7c6 <do_lookup_x+0x2a6>
+    0.00 :   a8f1:        movq    -0x58(%rbp), %rax
+    0.00 :   a8f5:        cmpq    $0x0, 0x8(%rax)
+    0.00 :   a8fa:        je      0xa7c6 <do_lookup_x+0x2a6>
+    0.00 :   a900:        cmpw    $0x0, 0x6(%rax)
+    0.00 :   a905:        jne     0xa7c6 <do_lookup_x+0x2a6>
+    0.00 :   a90b:        movq    0x8(%rbx), %rdx
+    0.00 :   a90f:        movq    -0x48(%rbp), %rsi
+    0.00 :   a913:        xorl    %eax, %eax
+    0.00 :   a915:        movq    %r8, 0x38(%rbp)
+    0.00 :   a919:        leaq    0x25878(%rip), %rdi  # 0x30198
+    0.00 :   a920:        movq    %rcx, -0x90(%rbp)
+    0.00 :   a927:        movq    %r11, -0x88(%rbp)
+    0.00 :   a92e:        movq    %r10, 0x28(%rbp)
+    0.00 :   a932:        movl    %r9d, -0x70(%rbp)
+    0.00 :   a936:        callq   0xed60 <_dl_error_printf>
+    0.00 :   a93b:        movq    -0x90(%rbp), %rcx
+    0.00 :   a942:        movq    -0x88(%rbp), %r11
+    0.00 :   a949:        movq    0x38(%rbp), %r8
+    0.00 :   a94d:        movq    0x28(%rbp), %r10
+    0.00 :   a951:        movl    -0x70(%rbp), %r9d
+    0.00 :   a955:        jmp     0xaf79 <_dl_check_protected_symbol>
+    0.00 :   a95a:        nopw    (%rax,%rax)
+    0.00 :   a960:        cmpl    $0x1, -0x3c(%rbp)
+    0.00 :   a964:        movl    -0x88(%rbp), %r9d
+    0.00 :   a96b:        movq    -0x90(%rbp), %r13
+    0.00 :   a972:        movq    0x10(%rbp), %r12
+    0.00 :   a976:        movq    0x28(%rbp), %r10
+    0.00 :   a97a:        movq    0x38(%rbp), %r8
+    0.00 :   a97e:        movq    -0x98(%rbp), %r11
+    0.00 :   a985:        jne     0xa600 <do_lookup_x+0xe0>
+    0.00 :   a98b:        movq    -0x38(%rbp), %rcx
+    0.00 :   a98f:        testq   %rcx, %rcx
+    0.00 :   a992:        jne     0xa7a0 <dl_symbol_visibility_binds_local_p>
+    0.00 :   a998:        addq    $0x1, %r12
+    0.00 :   a99c:        cmpq    %r11, %r12
+    0.00 :   a99f:        jb      0xa60d <do_lookup_x+0xed>
+    0.00 :   a9a5:        leaq    -0x28(%rbp), %rsp
+    0.00 :   a9a9:        xorl    %eax, %eax
+    0.00 :   a9ab:        popq    %rbx
+    0.00 :   a9ac:        popq    %r12
+    0.00 :   a9ae:        popq    %r13
+    0.00 :   a9b0:        popq    %r14
+    0.00 :   a9b2:        popq    %r15
+    0.00 :   a9b4:        popq    %rbp
+    0.00 :   a9b5:        retq
+    0.00 :   a9b6:        nopw    %cs:(%rax,%rax)
+    0.00 :   a9c0:        movq    0x30(%rbx), %rax
+    0.00 :   a9c4:        leaq    0x2d635(%rip), %r14  # 0x38000 <_rtld_global>
+    0.00 :   a9cb:        movq    %rcx, -0x70(%rbp)
+    0.00 :   a9cf:        movl    %r9d, -0x88(%rbp)
+    0.00 :   a9d6:        movl    -0x50(%rbp), %r13d
+    0.00 :   a9da:        leaq    (,%rax,4), %rsi
+    0.00 :   a9e2:        movq    %rax, -0x60(%rbp)
+    0.00 :   a9e6:        leaq    (%rsi,%rax), %r12
+    0.00 :   a9ea:        movq    %r15, -0x90(%rbp)
+    0.00 :   a9f1:        shlq    $0x5, %r12
+    0.00 :   a9f5:        movq    %rsi, -0x68(%rbp)
+    0.00 :   a9f9:        leaq    0x28(%r14,%r12), %rax
+    0.00 :   a9fe:        addq    %r14, %r12
+    0.00 :   aa01:        movq    %rax, -0x80(%rbp)
+    0.00 :   aa05:        movq    %rax, %rdi
+    0.00 :   aa08:        callq   *0x2d022(%rip)  # 0x37a30
+    0.00 :   aa0e:        movq    0x50(%r12), %r10
+    0.00 :   aa13:        movq    -0x70(%rbp), %rcx
+    0.00 :   aa17:        movq    0x58(%r12), %r15
+    0.00 :   aa1c:        movl    -0x88(%rbp), %r9d
+    0.00 :   aa23:        testq   %r10, %r10
+    0.00 :   aa26:        je      0xab52 <do_lookup_x+0x632>
+    0.00 :   aa2c:        movl    %r13d, %eax
+    0.00 :   aa2f:        xorl    %edx, %edx
+    0.00 :   aa31:        leaq    -0x2(%r15), %rdi
+    0.00 :   aa35:        movq    %rcx, -0x98(%rbp)
+    0.00 :   aa3c:        movq    %rax, %r11
+    0.00 :   aa3f:        movq    %r10, -0x70(%rbp)
+    0.00 :   aa43:        movl    %r13d, %r12d
+    0.00 :   aa46:        movq    %rax, -0xb0(%rbp)
+    0.00 :   aa4d:        divq    %r15
+    0.00 :   aa50:        movq    %rbx, -0xa0(%rbp)
+    0.00 :   aa57:        movq    %r11, %rax
+    0.00 :   aa5a:        movq    %r15, %rbx
+    0.00 :   aa5d:        movq    %rdx, %rsi
+    0.00 :   aa60:        xorl    %edx, %edx
+    0.00 :   aa62:        divq    %rdi
+    0.00 :   aa65:        movq    %rsi, -0xa8(%rbp)
+    0.00 :   aa6c:        movq    %rsi, %r14
+    0.00 :   aa6f:        leaq    0x1(%rdx), %r8
+    0.00 :   aa73:        movq    %r8, %rdx
+    0.00 :   aa76:        movq    %r8, %r13
+    0.00 :   aa79:        shlq    $0x5, %rdx
+    0.00 :   aa7d:        movq    %rdx, %r15
+    0.00 :   aa80:        movq    -0x70(%rbp), %rax
+    0.00 :   aa84:        movq    %r14, %rcx
+    0.00 :   aa87:        movq    %r15, %r8
+    0.00 :   aa8a:        movq    %r14, %r15
+    0.00 :   aa8d:        shlq    $0x5, %rcx
+    0.00 :   aa91:        addq    %rax, %rcx
+    0.00 :   aa94:        movl    %r12d, %eax
+    0.00 :   aa97:        movq    %r13, %r12
+    0.00 :   aa9a:        movq    %rcx, %r14
+    0.00 :   aa9d:        movl    %eax, %r13d
+    0.00 :   aaa0:        jmp     0xaac0 <do_lookup_unique>
+    0.00 :   aaa2:        nopw    (%rax,%rax)
+    0.00 :   aaa8:        testq   %rdi, %rdi
+    0.00 :   aaab:        je      0xad08 <do_lookup_unique>
+    0.00 :   aab1:        addq    %r12, %r15
+    0.00 :   aab4:        addq    %r8, %r14
+    0.00 :   aab7:        cmpq    %rbx, %r15
+    0.00 :   aaba:        jae     0xae58 <do_lookup_unique>
+    0.00 :   aac0:        movq    0x8(%r14), %rdi
+    0.00 :   aac4:        cmpl    (%r14), %r13d
+    0.00 :   aac7:        jne     0xaaa8 <do_lookup_unique>
+    0.00 :   aac9:        movq    -0x48(%rbp), %rsi
+    0.00 :   aacd:        movq    %r8, -0x50(%rbp)
+    0.00 :   aad1:        callq   0x274c0 <strcmp>
+    0.00 :   aad6:        movq    -0x50(%rbp), %r8
+    0.00 :   aada:        testl   %eax, %eax
+    0.00 :   aadc:        jne     0xaab1 <do_lookup_unique>
+    0.00 :   aade:        movl    -0x88(%rbp), %r9d
+    0.00 :   aae5:        movq    -0x98(%rbp), %rcx
+    0.00 :   aaec:        movq    -0xa0(%rbp), %rbx
+    0.00 :   aaf3:        testl   %r9d, %r9d
+    0.00 :   aaf6:        je      0xb033 <do_lookup_unique>
+    0.00 :   aafc:        movq    %rcx, %xmm0
+    0.00 :   ab01:        movq    %rbx, %xmm1
+    0.00 :   ab06:        punpcklqdq      %xmm1, %xmm0
+    0.00 :   ab0a:        movq    -0x78(%rbp), %rax
+    0.00 :   ab0e:        movq    -0x80(%rbp), %rdi
+    0.00 :   ab12:        movups  %xmm0, (%rax)
+    0.00 :   ab15:        callq   *0x2cf0d(%rip)  # 0x37a28
+    0.00 :   ab1b:        jmp     0xa7f0 <do_lookup_x+0x2d0>
+    0.00 :   ab20:        movl    0x2cfce(%rip), %eax  # 0x37af4 <_rtld_global_ro+0x54>
+    0.00 :   ab26:        testl   %eax, %eax
+    0.00 :   ab28:        je      0xa7e5 <do_lookup_x+0x2c5>
+    0.00 :   ab2e:        movq    -0x78(%rbp), %rax
+    0.00 :   ab32:        cmpq    $0x0, (%rax)
+    0.00 :   ab36:        jne     0xa600 <do_lookup_x+0xe0>
+    0.00 :   ab3c:        movq    %rcx, %xmm0
+    0.00 :   ab41:        movq    %rbx, %xmm2
+    0.00 :   ab46:        punpcklqdq      %xmm2, %xmm0
+    0.00 :   ab4a:        movups  %xmm0, (%rax)
+    0.00 :   ab4d:        jmp     0xa600 <do_lookup_x+0xe0>
+    0.00 :   ab52:        movq    %rcx, -0x50(%rbp)
+    0.00 :   ab56:        movl    $0x1f, %esi
+    0.00 :   ab5b:        movl    $0x20, %edi
+    0.00 :   ab60:        movl    %r9d, -0x48(%rbp)
+    0.00 :   ab64:        callq   *0x2ceb6(%rip)  # 0x37a20
+    0.00 :   ab6a:        movq    %rax, %r10
+    0.00 :   ab6d:        testq   %rax, %rax
+    0.00 :   ab70:        je      0xb0a3 <do_lookup_unique>
+    0.00 :   ab76:        movl    %r13d, %r8d
+    0.00 :   ab79:        movq    -0x50(%rbp), %rcx
+    0.00 :   ab7d:        movl    -0x48(%rbp), %r9d
+    0.00 :   ab81:        movq    %rax, 0x50(%r12)
+    0.00 :   ab86:        movq    0x2ce8b(%rip), %rax  # 0x37a18
+    0.00 :   ab8d:        movl    $0x1f, %r15d
+    0.00 :   ab93:        movq    $0x1f, 0x58(%r12)
+    0.00 :   ab9c:        movq    %rax, 0x68(%r12)
+    0.00 :   aba1:        movabsq $0x842108421084211, %rax
+    0.00 :   abab:        mulq    %r8
+    0.00 :   abae:        movq    %r8, %rax
+    0.00 :   abb1:        subq    %rdx, %rax
+    0.00 :   abb4:        shrq    %rax
+    0.00 :   abb7:        leaq    (%rdx,%rax), %rsi
+    0.00 :   abbb:        shrq    $0x4, %rsi
+    0.00 :   abbf:        movq    %rsi, %rax
+    0.00 :   abc2:        shlq    $0x5, %rax
+    0.00 :   abc6:        subq    %rsi, %rax
+    0.00 :   abc9:        movq    %r8, %rsi
+    0.00 :   abcc:        subq    %rax, %rsi
+    0.00 :   abcf:        movabsq $0x469ee58469ee5847, %rax
+    0.00 :   abd9:        imulq   %r8
+    0.00 :   abdc:        movq    %rdx, %rax
+    0.00 :   abdf:        andq    $-0x8, %rdx
+    0.00 :   abe3:        sarq    $0x3, %rax
+    0.00 :   abe7:        subq    %rax, %rdx
+    0.00 :   abea:        leaq    (%rax,%rdx,4), %rax
+    0.00 :   abee:        subq    %rax, %r8
+    0.00 :   abf1:        addq    $0x1, %r8
+    0.00 :   abf5:        movl    (%rcx), %edx
+    0.00 :   abf7:        movq    -0x90(%rbp), %rax
+    0.00 :   abfe:        movq    %r8, %rdi
+    0.00 :   ac01:        shlq    $0x5, %rdi
+    0.00 :   ac05:        addq    %rdx, %rax
+    0.00 :   ac08:        movq    %rax, %rdx
+    0.00 :   ac0b:        testl   %r9d, %r9d
+    0.00 :   ac0e:        je      0xac8e <enter_unique_sym+0x3>
+    0.00 :   ac10:        movq    %rsi, %rax
+    0.00 :   ac13:        shlq    $0x5, %rax
+    0.00 :   ac17:        addq    %r10, %rax
+    0.00 :   ac1a:        jmp     0xac2f <enter_unique_sym>
+    0.00 :   ac1c:        nopl    (%rax)
+    0.00 :   ac20:        addq    %r8, %rsi
+    0.00 :   ac23:        addq    %rdi, %rax
+    0.00 :   ac26:        cmpq    %r15, %rsi
+    0.00 :   ac29:        jae     0xae6f <enter_unique_sym>
+    0.00 :   ac2f:        cmpq    $0x0, 0x8(%rax)
+    0.00 :   ac34:        jne     0xac20 <enter_unique_sym>
+    0.00 :   ac36:        movq    -0x58(%rbp), %rsi
+    0.00 :   ac3a:        movl    %r13d, (%rax)
+    0.00 :   ac3d:        movq    %rdx, 0x8(%rax)
+    0.00 :   ac41:        movq    %rsi, 0x10(%rax)
+    0.00 :   ac45:        movq    0x38(%rbp), %rsi
+    0.00 :   ac49:        movq    %rsi, 0x18(%rax)
+    0.00 :   ac4d:        movq    -0x60(%rbp), %rsi
+    0.00 :   ac51:        movq    -0x68(%rbp), %rax
+    0.00 :   ac55:        movq    %rcx, -0x48(%rbp)
+    0.00 :   ac59:        movq    -0x80(%rbp), %rdi
+    0.00 :   ac5d:        addq    %rsi, %rax
+    0.00 :   ac60:        leaq    0x2d399(%rip), %rsi  # 0x38000 <_rtld_global>
+    0.00 :   ac67:        shlq    $0x5, %rax
+    0.00 :   ac6b:        addq    $0x1, 0x60(%rsi,%rax)
+    0.00 :   ac71:        callq   *0x2cdb1(%rip)  # 0x37a28
+    0.00 :   ac77:        movq    -0x78(%rbp), %rax
+    0.00 :   ac7b:        movq    -0x48(%rbp), %rcx
+    0.00 :   ac7f:        movq    %rbx, 0x8(%rax)
+    0.00 :   ac83:        movq    %rcx, (%rax)
+    0.00 :   ac86:        jmp     0xa7f0 <do_lookup_x+0x2d0>
+    0.00 :   ac8b:        subq    %r15, %rsi
+    0.00 :   ac8e:        movq    %rsi, %rax
+    0.00 :   ac91:        shlq    $0x5, %rax
+    0.00 :   ac95:        addq    %r10, %rax
+    0.00 :   ac98:        jmp     0xacab <enter_unique_sym+0x20>
+    0.00 :   ac9a:        nopw    (%rax,%rax)
+    0.00 :   aca0:        addq    %r8, %rsi
+    0.00 :   aca3:        addq    %rdi, %rax
+    0.00 :   aca6:        cmpq    %r15, %rsi
+    0.00 :   aca9:        jae     0xac8b <enter_unique_sym>
+    0.00 :   acab:        cmpq    $0x0, 0x8(%rax)
+    0.00 :   acb0:        jne     0xaca0 <enter_unique_sym+0x15>
+    0.00 :   acb2:        movl    %r13d, (%rax)
+    0.00 :   acb5:        movq    %rdx, 0x8(%rax)
+    0.00 :   acb9:        movq    %rcx, 0x10(%rax)
+    0.00 :   acbd:        movq    %rbx, 0x18(%rax)
+    0.00 :   acc1:        movzbl  0x354(%rbx), %eax
+    0.00 :   acc8:        andl    $0x3, %eax
+    0.00 :   accb:        cmpb    $0x2, %al
+    0.00 :   accd:        jne     0xac4d <do_lookup_unique>
+    0.00 :   acd3:        cmpb    $0x0, 0x357(%rbx)
+    0.00 :   acda:        jne     0xac4d <do_lookup_unique>
+    0.00 :   ace0:        testb   $0x8, 0x20(%rbp)
+    0.00 :   ace4:        jne     0xb03e <is_nodelete>
+    0.00 :   acea:        testb   $0x4, 0x2cdaf(%rip)  # 0x37aa0 <_rtld_global_ro>
+    0.00 :   acf1:        jne     0xb060 <do_lookup_unique>
+    0.00 :   acf7:        movb    $0x1, 0x357(%rbx)
+    0.00 :   acfe:        jmp     0xac4d <do_lookup_unique>
+    0.00 :   ad03:        nopl    (%rax,%rax)
+    0.00 :   ad08:        movq    -0x68(%rbp), %rdi
+    0.00 :   ad0c:        movq    -0x60(%rbp), %rdx
+    0.00 :   ad10:        movq    %rbx, %r15
+    0.00 :   ad13:        movq    %r12, %r8
+    0.00 :   ad16:        leaq    (%r15,%r15,2), %rax
+    0.00 :   ad1a:        movl    -0x88(%rbp), %r9d
+    0.00 :   ad21:        movq    -0x70(%rbp), %r10
+    0.00 :   ad25:        addq    %rdi, %rdx
+    0.00 :   ad28:        leaq    0x2d2d1(%rip), %rdi  # 0x38000 <_rtld_global>
+    0.00 :   ad2f:        movq    -0x98(%rbp), %rcx
+    0.00 :   ad36:        movq    -0xa0(%rbp), %rbx
+    0.00 :   ad3d:        shlq    $0x5, %rdx
+    0.00 :   ad41:        movq    -0xa8(%rbp), %rsi
+    0.00 :   ad48:        movq    0x60(%rdi,%rdx), %rdx
+    0.00 :   ad4d:        shlq    $0x2, %rdx
+    0.00 :   ad51:        cmpq    %rax, %rdx
+    0.00 :   ad54:        jb      0xabf5 <do_lookup_unique>
+    0.00 :   ad5a:        leaq    0x1(%r15), %rdi
+    0.00 :   ad5e:        movq    %r10, -0x98(%rbp)
+    0.00 :   ad65:        movq    %rcx, -0x88(%rbp)
+    0.00 :   ad6c:        movl    %r9d, -0x70(%rbp)
+    0.00 :   ad70:        callq   0xc3d0 <_dl_higher_prime_number>
+    0.00 :   ad75:        movl    $0x20, %edi
+    0.00 :   ad7a:        movq    %rax, %r12
+    0.00 :   ad7d:        movq    %rax, %rsi
+    0.00 :   ad80:        callq   *0x2cc9a(%rip)  # 0x37a20
+    0.00 :   ad86:        movq    %rax, -0x50(%rbp)
+    0.00 :   ad8a:        testq   %rax, %rax
+    0.00 :   ad8d:        je      0xb0a3 <do_lookup_unique>
+    0.00 :   ad93:        leaq    -0x2(%r12), %rax
+    0.00 :   ad98:        movq    -0x98(%rbp), %r10
+    0.00 :   ad9f:        movl    -0x70(%rbp), %r9d
+    0.00 :   ada3:        movq    %rax, -0x48(%rbp)
+    0.00 :   ada7:        movq    %r15, %rax
+    0.00 :   adaa:        movq    -0x88(%rbp), %rcx
+    0.00 :   adb1:        shlq    $0x5, %rax
+    0.00 :   adb5:        movq    %r10, %rdi
+    0.00 :   adb8:        addq    %r10, %rax
+    0.00 :   adbb:        testq   %r15, %r15
+    0.00 :   adbe:        je      0xafac <do_lookup_unique>
+    0.00 :   adc4:        movl    %r9d, -0x70(%rbp)
+    0.00 :   adc8:        movq    -0x50(%rbp), %r11
+    0.00 :   adcc:        movq    %rax, %r9
+    0.00 :   adcf:        jmp     0xade5 <do_lookup_unique>
+    0.00 :   add1:        nopl    (%rax)
+    0.00 :   add8:        addq    $0x20, %rdi
+    0.00 :   addc:        cmpq    %rdi, %r9
+    0.00 :   addf:        je      0xafa8 <do_lookup_unique>
+    0.00 :   ade5:        movq    0x8(%rdi), %rax
+    0.00 :   ade9:        testq   %rax, %rax
+    0.00 :   adec:        je      0xadd8 <do_lookup_unique>
+    0.00 :   adee:        movl    (%rdi), %r15d
+    0.00 :   adf1:        movq    %rax, %xmm0
+    0.00 :   adf6:        xorl    %edx, %edx
+    0.00 :   adf8:        movq    0x18(%rdi), %r14
+    0.00 :   adfc:        movhps  0x10(%rdi), %xmm0
+    0.00 :   ae00:        movq    %r15, %rax
+    0.00 :   ae03:        movq    %r15, %r8
+    0.00 :   ae06:        divq    %r12
+    0.00 :   ae09:        movq    %r15, %rax
+    0.00 :   ae0c:        movq    %rdx, %rsi
+    0.00 :   ae0f:        xorl    %edx, %edx
+    0.00 :   ae11:        divq    -0x48(%rbp)
+    0.00 :   ae15:        addq    $0x1, %rdx
+    0.00 :   ae19:        movq    %rdx, %r15
+    0.00 :   ae1c:        shlq    $0x5, %r15
+    0.00 :   ae20:        movq    %rsi, %rax
+    0.00 :   ae23:        shlq    $0x5, %rax
+    0.00 :   ae27:        addq    %r11, %rax
+    0.00 :   ae2a:        jmp     0xae3f <enter_unique_sym>
+    0.00 :   ae2c:        nopl    (%rax)
+    0.00 :   ae30:        addq    %rdx, %rsi
+    0.00 :   ae33:        addq    %r15, %rax
+    0.00 :   ae36:        cmpq    %r12, %rsi
+    0.00 :   ae39:        jae     0xafa0 <enter_unique_sym>
+    0.00 :   ae3f:        cmpq    $0x0, 0x8(%rax)
+    0.00 :   ae44:        jne     0xae30 <enter_unique_sym>
+    0.00 :   ae46:        movl    %r8d, (%rax)
+    0.00 :   ae49:        movq    %r14, 0x18(%rax)
+    0.00 :   ae4d:        movups  %xmm0, 0x8(%rax)
+    0.00 :   ae51:        jmp     0xadd8 <do_lookup_unique>
+    0.00 :   ae53:        nopl    (%rax,%rax)
+    0.00 :   ae58:        movq    %r15, %r14
+    0.00 :   ae5b:        movl    %r13d, %eax
+    0.00 :   ae5e:        movq    %r8, %r15
+    0.00 :   ae61:        movq    %r12, %r13
+    0.00 :   ae64:        subq    %rbx, %r14
+    0.00 :   ae67:        movl    %eax, %r12d
+    0.00 :   ae6a:        jmp     0xaa80 <do_lookup_unique>
+    0.00 :   ae6f:        subq    %r15, %rsi
+    0.00 :   ae72:        jmp     0xac10 <do_lookup_unique>
+    0.00 :   ae77:        movq    -0x48(%rbp), %rax
+    0.00 :   ae7b:        xorl    %edx, %edx
+    0.00 :   ae7d:        movzbl  (%rax), %ecx
+    0.00 :   ae80:        testq   %rcx, %rcx
+    0.00 :   ae83:        je      0xaf23 <do_lookup_x+0xa03>
+    0.00 :   ae89:        movzbl  0x1(%rax), %eax
+    0.00 :   ae8d:        testb   %al, %al
+    0.00 :   ae8f:        je      0xb022 <do_lookup_x+0xb02>
+    0.00 :   ae95:        shlq    $0x4, %rcx
+    0.00 :   ae99:        addq    %rax, %rcx
+    0.00 :   ae9c:        movq    -0x48(%rbp), %rax
+    0.00 :   aea0:        movzbl  0x2(%rax), %eax
+    0.00 :   aea4:        testb   %al, %al
+    0.00 :   aea6:        je      0xb022 <do_lookup_x+0xb02>
+    0.00 :   aeac:        shlq    $0x4, %rcx
+    0.00 :   aeb0:        addq    %rax, %rcx
+    0.00 :   aeb3:        movq    -0x48(%rbp), %rax
+    0.00 :   aeb7:        movzbl  0x3(%rax), %eax
+    0.00 :   aebb:        testb   %al, %al
+    0.00 :   aebd:        je      0xb022 <do_lookup_x+0xb02>
+    0.00 :   aec3:        shlq    $0x4, %rcx
+    0.00 :   aec7:        addq    %rax, %rcx
+    0.00 :   aeca:        movq    -0x48(%rbp), %rax
+    0.00 :   aece:        movzbl  0x4(%rax), %eax
+    0.00 :   aed2:        testb   %al, %al
+    0.00 :   aed4:        je      0xb022 <do_lookup_x+0xb02>
+    0.00 :   aeda:        shlq    $0x4, %rcx
+    0.00 :   aede:        addq    %rcx, %rax
+    0.00 :   aee1:        movq    -0x48(%rbp), %rcx
+    0.00 :   aee5:        leaq    0x5(%rcx), %rdx
+    0.00 :   aee9:        movzbl  0x5(%rcx), %ecx
+    0.00 :   aeed:        testb   %cl, %cl
+    0.00 :   aeef:        je      0xaf12 <_dl_elf_hash>
+    0.00 :   aef1:        shlq    $0x4, %rax
+    0.00 :   aef5:        addq    $0x1, %rdx
+    0.00 :   aef9:        addq    %rax, %rcx
+    0.00 :   aefc:        movq    %rcx, %rax
+    0.00 :   aeff:        shrq    $0x18, %rax
+    0.00 :   af03:        andl    $0xf0, %eax
+    0.00 :   af08:        xorq    %rcx, %rax
+    0.00 :   af0b:        movzbl  (%rdx), %ecx
+    0.00 :   af0e:        testb   %cl, %cl
+    0.00 :   af10:        jne     0xaef1 <_dl_elf_hash>
+    0.00 :   af12:        andl    $0xfffffff, %eax
+    0.00 :   af17:        xorl    %edx, %edx
+    0.00 :   af19:        movq    %rax, %rcx
+    0.00 :   af1c:        divq    %rdi
+    0.00 :   af1f:        shlq    $0x2, %rdx
+    0.00 :   af23:        movq    -0x80(%rbp), %rax
+    0.00 :   af27:        movq    %rcx, (%rax)
+    0.00 :   af2a:        jmp     0xa6de <do_lookup_x+0x1be>
+    0.00 :   af2f:        movq    0x8(%rbx), %rdx
+    0.00 :   af33:        movq    -0x48(%rbp), %rsi
+    0.00 :   af37:        xorl    %eax, %eax
+    0.00 :   af39:        movq    %r8, 0x38(%rbp)
+    0.00 :   af3d:        leaq    0x25204(%rip), %rdi  # 0x30148
+    0.00 :   af44:        movq    %rcx, -0x90(%rbp)
+    0.00 :   af4b:        movq    %r11, -0x88(%rbp)
+    0.00 :   af52:        movq    %r10, 0x28(%rbp)
+    0.00 :   af56:        movl    %r9d, -0x70(%rbp)
+    0.00 :   af5a:        callq   0xed60 <_dl_error_printf>
+    0.00 :   af5f:        movl    -0x70(%rbp), %r9d
+    0.00 :   af63:        movq    0x28(%rbp), %r10
+    0.00 :   af67:        movq    0x38(%rbp), %r8
+    0.00 :   af6b:        movq    -0x88(%rbp), %r11
+    0.00 :   af72:        movq    -0x90(%rbp), %rcx
+    0.00 :   af79:        testb   $0x1, 0x364(%rbx)
+    0.00 :   af80:        je      0xa7c6 <do_lookup_x+0x2a6>
+    0.00 :   af86:        movq    0x8(%rbx), %rsi
+    0.00 :   af8a:        movq    -0x48(%rbp), %rdx
+    0.00 :   af8e:        leaq    0x25263(%rip), %rcx  # 0x301f8
+    0.00 :   af95:        xorl    %edi, %edi
+    0.00 :   af97:        callq   0x1250 <_dl_signal_error>
+    0.00 :   af9c:        nopl    (%rax)
+    0.00 :   afa0:        subq    %r12, %rsi
+    0.00 :   afa3:        jmp     0xae20 <enter_unique_sym>
+    0.00 :   afa8:        movl    -0x70(%rbp), %r9d
+    0.00 :   afac:        movq    -0x68(%rbp), %rax
+    0.00 :   afb0:        movq    -0x60(%rbp), %rsi
+    0.00 :   afb4:        movl    %r9d, -0x70(%rbp)
+    0.00 :   afb8:        movq    %r10, %rdi
+    0.00 :   afbb:        movq    %rcx, -0x88(%rbp)
+    0.00 :   afc2:        movq    %r12, %r15
+    0.00 :   afc5:        leaq    (%rax,%rsi), %r14
+    0.00 :   afc9:        leaq    0x2d030(%rip), %rax  # 0x38000 <_rtld_global>
+    0.00 :   afd0:        shlq    $0x5, %r14
+    0.00 :   afd4:        addq    %rax, %r14
+    0.00 :   afd7:        callq   *0x68(%r14)
+    0.00 :   afdb:        xorl    %edx, %edx
+    0.00 :   afdd:        movq    -0x50(%rbp), %r10
+    0.00 :   afe1:        movq    %r12, 0x58(%r14)
+    0.00 :   afe5:        movq    0x2ca2c(%rip), %rax  # 0x37a18
+    0.00 :   afec:        movl    -0x70(%rbp), %r9d
+    0.00 :   aff0:        movq    %r10, 0x50(%r14)
+    0.00 :   aff4:        movq    -0x88(%rbp), %rcx
+    0.00 :   affb:        movq    %rax, 0x68(%r14)
+    0.00 :   afff:        movq    -0xb0(%rbp), %rax
+    0.00 :   b006:        divq    %r12
+    0.00 :   b009:        movq    -0xb0(%rbp), %rax
+    0.00 :   b010:        movq    %rdx, %rsi
+    0.00 :   b013:        xorl    %edx, %edx
+    0.00 :   b015:        divq    -0x48(%rbp)
+    0.00 :   b019:        leaq    0x1(%rdx), %r8
+    0.00 :   b01d:        jmp     0xabf5 <do_lookup_unique>
+    0.00 :   b022:        movq    %rcx, %rax
+    0.00 :   b025:        xorl    %edx, %edx
+    0.00 :   b027:        divq    %rdi
+    0.00 :   b02a:        shlq    $0x2, %rdx
+    0.00 :   b02e:        jmp     0xaf23 <do_lookup_x+0xa03>
+    0.00 :   b033:        movdqu  0x10(%r14), %xmm0
+    0.00 :   b039:        jmp     0xab0a <do_lookup_unique>
+    0.00 :   b03e:        cmpb    $0x0, 0x358(%rbx)
+    0.00 :   b045:        jne     0xac4d <do_lookup_unique>
+    0.00 :   b04b:        testb   $0x4, 0x2ca4e(%rip)  # 0x37aa0 <_rtld_global_ro>
+    0.00 :   b052:        jne     0xb083 <do_lookup_unique>
+    0.00 :   b054:        movb    $0x1, 0x358(%rbx)
+    0.00 :   b05b:        jmp     0xac4d <do_lookup_unique>
+    0.00 :   b060:        movq    0x30(%rbx), %rdx
+    0.00 :   b064:        movq    0x8(%rbx), %rsi
+    0.00 :   b068:        xorl    %eax, %eax
+    0.00 :   b06a:        movq    %rcx, -0x48(%rbp)
+    0.00 :   b06e:        leaq    0x251c3(%rip), %rdi  # 0x30238
+    0.00 :   b075:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   b07a:        movq    -0x48(%rbp), %rcx
+    0.00 :   b07e:        jmp     0xacf7 <mark_nodelete>
+    0.00 :   b083:        movq    0x30(%rbx), %rdx
+    0.00 :   b087:        movq    0x8(%rbx), %rsi
+    0.00 :   b08b:        xorl    %eax, %eax
+    0.00 :   b08d:        movq    %rcx, -0x48(%rbp)
+    0.00 :   b091:        leaq    0x251a0(%rip), %rdi  # 0x30238
+    0.00 :   b098:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   b09d:        movq    -0x48(%rbp), %rcx
+    0.00 :   b0a1:        jmp     0xb054 <mark_nodelete>
+    0.00 :   b0a3:        movq    -0x80(%rbp), %rdi
+    0.00 :   b0a7:        callq   *0x2c97b(%rip)  # 0x37a28
+    0.00 :   b0ad:        leaq    0x22f5a(%rip), %rdi  # 0x2e00e
+    0.00 :   b0b4:        xorl    %eax, %eax
+    0.00 :   b0b6:        callq   0xee00 <_dl_fatal_printf>
+
+Sorted summary for file /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+----------------------------------------------
+
+  100.00 dl-lookup.c:792
+ Percent |	Source code & Disassembly of ld-linux-x86-64.so.2 for cycles:u (1 samples, percent: local period)
+-----------------------------------------------------------------------------------------------------------------
+         : 0    0xb0c0 <_dl_lookup_symbol_x>:
+    0.00 :   b0c0:        endbr64
+    0.00 :   b0c4:        pushq   %rbp
+    0.00 :   b0c5:        movq    %rsp, %rbp
+    0.00 :   b0c8:        pushq   %r15
+    0.00 :   b0ca:        pushq   %r14
+    0.00 :   b0cc:        pushq   %r13
+    0.00 :   b0ce:        movq    %rdi, %r13
+    0.00 :   b0d1:        pushq   %r12
+    0.00 :   b0d3:        movq    %rdx, %r12
+    0.00 :   b0d6:        pushq   %rbx
+    0.00 :   b0d7:        movq    %r8, %rbx
+    0.00 :   b0da:        subq    $0x98, %rsp
+    0.00 :   b0e1:        movq    %rsi, -0x80(%rbp)
+    0.00 :   b0e5:        movq    %rcx, -0x98(%rbp)
+    0.00 :   b0ec:        movl    %r9d, -0x88(%rbp)
+    0.00 :   b0f3:        movzbl  (%r13), %eax
+    0.00 :   b0f8:        testl   %eax, %eax
+    0.00 :   b0fa:        je      0xb358 <_dl_new_hash>
+    0.00 :   b100:        movq    %r13, %rcx
+    0.00 :   b103:        movl    $0x1505, %r14d
+    0.00 :   b109:        nopl    (%rax)
+    0.00 :   b110:        movzbl  0x1(%rcx), %edx
+    0.00 :   b114:        testl   %edx, %edx
+    0.00 :   b116:        je      0xb340 <_dl_new_hash>
+    0.00 :   b11c:        imull   $0x441, %r14d, %r14d
+    0.00 :   b123:        addl    %eax, %edx
+    0.00 :   b125:        addq    $0x2, %rcx
+    0.00 :   b129:        shll    $0x5, %eax
+    0.00 :   b12c:        addl    %edx, %eax
+    0.00 :   b12e:        addl    %eax, %r14d
+    0.00 :   b131:        movzbl  (%rcx), %eax
+    0.00 :   b134:        testl   %eax, %eax
+    0.00 :   b136:        jne     0xb110 <_dl_new_hash>
+    0.00 :   b138:        movl    $0xffffffff, %eax
+    0.00 :   b13d:        pxor    %xmm1, %xmm1
+    0.00 :   b141:        addq    $0x1, 0x2d94f(%rip)  # 0x38a98 <_rtld_global+0xa98>
+    0.00 :   b149:        movq    %rax, -0x68(%rbp)
+    0.00 :   b14d:        movaps  %xmm1, -0x60(%rbp)
+    0.00 :   b151:        testq   %rbx, %rbx
+    0.00 :   b154:        je      0xb160 <_dl_lookup_symbol_x+0xa0>
+    0.00 :   b156:        testb   $0x2, 0x10(%rbp)
+    0.00 :   b15a:        jne     0xbbc0 <_dl_lookup_symbol_x+0xb00>
+    0.00 :   b160:        movq    -0x98(%rbp), %rax
+    0.00 :   b167:        cmpq    $0x0, 0x18(%rbp)
+    0.00 :   b16c:        movq    (%rax), %r9
+    0.00 :   b16f:        jne     0xb368 <_dl_lookup_symbol_x+0x2a8>
+    0.00 :   b175:        testq   %r9, %r9
+    0.00 :   b178:        je      0xb5b0 <_dl_lookup_symbol_x+0x4f0>
+    0.00 :   b17e:        xorl    %edx, %edx
+    0.00 :   b180:        movq    %rax, %r15
+    0.00 :   b183:        leaq    -0x60(%rbp), %rsi
+    0.00 :   b187:        leaq    -0x68(%rbp), %rdi
+    0.00 :   b18b:        movq    %rdx, -0xa0(%rbp)
+    0.00 :   b192:        movq    %rdx, %rax
+    0.00 :   b195:        movq    %rsi, -0x90(%rbp)
+    0.00 :   b19c:        movq    %r12, %rsi
+    0.00 :   b19f:        movq    %r15, %r12
+    0.00 :   b1a2:        movq    %rdi, -0x78(%rbp)
+    0.00 :   b1a6:        movq    %rsi, %r15
+    0.00 :   b1a9:        jmp     0xb1c0 <_dl_lookup_symbol_x+0x100>
+    0.00 :   b1ab:        nopl    (%rax,%rax)
+    0.00 :   b1b0:        movq    0x8(%r12), %r9
+    0.00 :   b1b5:        addq    $0x8, %r12
+    0.00 :   b1b9:        xorl    %eax, %eax
+    0.00 :   b1bb:        testq   %r9, %r9
+    0.00 :   b1be:        je      0xb1f4 <_dl_lookup_symbol_x+0x134>
+  100.00 :   b1c0:        movl    -0x88(%rbp), %esi // dl-lookup.c:792
+    0.00 :   b1c6:        movq    (%r15), %rcx
+    0.00 :   b1c9:        pushq   -0x80(%rbp)
+    0.00 :   b1cc:        movq    -0x90(%rbp), %r8
+    0.00 :   b1d3:        pushq   %rsi
+    0.00 :   b1d4:        movl    0x10(%rbp), %edi
+    0.00 :   b1d7:        movl    %r14d, %esi
+    0.00 :   b1da:        pushq   0x18(%rbp)
+    0.00 :   b1dd:        movq    -0x78(%rbp), %rdx
+    0.00 :   b1e1:        pushq   %rdi
+    0.00 :   b1e2:        movq    %r13, %rdi
+    0.00 :   b1e5:        pushq   %rbx
+    0.00 :   b1e6:        pushq   %rax
+    0.00 :   b1e7:        callq   0xa520 <do_lookup_x>
+    0.00 :   b1ec:        addq    $0x30, %rsp
+    0.00 :   b1f0:        testl   %eax, %eax
+    0.00 :   b1f2:        je      0xb1b0 <_dl_lookup_symbol_x+0xf0>
+    0.00 :   b1f4:        movq    (%r15), %rcx
+    0.00 :   b1f7:        movq    -0x60(%rbp), %rdi
+    0.00 :   b1fb:        movq    %r15, %r12
+    0.00 :   b1fe:        movq    -0xa0(%rbp), %rdx
+    0.00 :   b205:        movq    %rcx, %rax
+    0.00 :   b208:        testq   %rdi, %rdi
+    0.00 :   b20b:        je      0xb6c9 <_dl_lookup_symbol_x+0x609>
+    0.00 :   b211:        testq   %rcx, %rcx
+    0.00 :   b214:        je      0xb220 <_dl_lookup_symbol_x+0x160>
+    0.00 :   b216:        movzbl  0x5(%rcx), %eax
+    0.00 :   b21a:        notl    %eax
+    0.00 :   b21c:        testb   $0x3, %al
+    0.00 :   b21e:        je      0xb280 <_dl_lookup_symbol_x+0x1c0>
+    0.00 :   b220:        movq    -0x58(%rbp), %r15
+    0.00 :   b224:        xorl    %r9d, %r9d
+    0.00 :   b227:        movzbl  0x354(%r15), %eax
+    0.00 :   b22f:        andl    $0x3, %eax
+    0.00 :   b232:        cmpb    $0x2, %al
+    0.00 :   b234:        je      0xb430 <add_dependency>
+    0.00 :   b23a:        movq    %rbx, %rax
+    0.00 :   b23d:        movq    %r13, %rbx
+    0.00 :   b240:        movq    %rax, %r13
+    0.00 :   b243:        movq    -0x60(%rbp), %r10
+    0.00 :   b247:        movl    0x414(%r15), %esi
+    0.00 :   b24e:        testl   %esi, %esi
+    0.00 :   b250:        je      0xb3a0 <_dl_lookup_symbol_x+0x2e0>
+    0.00 :   b256:        testb   $0x4, 0x2c843(%rip)  # 0x37aa0 <_rtld_global_ro>
+    0.00 :   b25d:        jne     0xb3b0 <_dl_lookup_symbol_x+0x2f0>
+    0.00 :   b263:        movq    %r10, (%r12)
+    0.00 :   b267:        leaq    -0x28(%rbp), %rsp
+    0.00 :   b26b:        movq    %r15, %rax
+    0.00 :   b26e:        popq    %rbx
+    0.00 :   b26f:        popq    %r12
+    0.00 :   b271:        popq    %r13
+    0.00 :   b273:        popq    %r14
+    0.00 :   b275:        popq    %r15
+    0.00 :   b277:        popq    %rbp
+    0.00 :   b278:        retq
+    0.00 :   b279:        nopl    (%rax)
+    0.00 :   b280:        cmpl    $0x1, -0x88(%rbp)
+    0.00 :   b287:        je      0xb656 <_dl_lookup_symbol_x+0x596>
+    0.00 :   b28d:        movq    -0x98(%rbp), %r15
+    0.00 :   b294:        pxor    %xmm0, %xmm0
+    0.00 :   b298:        leaq    -0x50(%rbp), %rax
+    0.00 :   b29c:        movaps  %xmm0, -0x50(%rbp)
+    0.00 :   b2a0:        movq    (%r15), %r9
+    0.00 :   b2a3:        movq    %rax, -0x90(%rbp)
+    0.00 :   b2aa:        testq   %r9, %r9
+    0.00 :   b2ad:        je      0xb6c0 <_dl_lookup_symbol_x+0x600>
+    0.00 :   b2b3:        movl    %r14d, -0xa0(%rbp)
+    0.00 :   b2ba:        movq    %r15, %r14
+    0.00 :   b2bd:        movq    0x18(%rbp), %r15
+    0.00 :   b2c1:        jmp     0xb2db <_dl_lookup_symbol_x+0x21b>
+    0.00 :   b2c3:        nopl    (%rax,%rax)
+    0.00 :   b2c8:        movq    0x8(%r14), %r9
+    0.00 :   b2cc:        addq    $0x8, %r14
+    0.00 :   b2d0:        testq   %r9, %r9
+    0.00 :   b2d3:        je      0xb308 <_dl_lookup_symbol_x+0x248>
+    0.00 :   b2d5:        movq    (%r12), %rcx
+    0.00 :   b2d9:        xorl    %edx, %edx
+    0.00 :   b2db:        pushq   $0x0
+    0.00 :   b2dd:        movq    -0x90(%rbp), %r8
+    0.00 :   b2e4:        movq    %r13, %rdi
+    0.00 :   b2e7:        pushq   $0x1
+    0.00 :   b2e9:        movl    0x10(%rbp), %eax
+    0.00 :   b2ec:        pushq   %r15
+    0.00 :   b2ee:        movl    -0xa0(%rbp), %esi
+    0.00 :   b2f4:        pushq   %rax
+    0.00 :   b2f5:        pushq   %rbx
+    0.00 :   b2f6:        pushq   %rdx
+    0.00 :   b2f7:        movq    -0x78(%rbp), %rdx
+    0.00 :   b2fb:        callq   0xa520 <do_lookup_x>
+    0.00 :   b300:        addq    $0x30, %rsp
+    0.00 :   b304:        testl   %eax, %eax
+    0.00 :   b306:        je      0xb2c8 <_dl_lookup_symbol_x+0x208>
+    0.00 :   b308:        cmpq    $0x0, -0x50(%rbp)
+    0.00 :   b30d:        je      0xb6c0 <_dl_lookup_symbol_x+0x600>
+    0.00 :   b313:        movq    -0x80(%rbp), %r15
+    0.00 :   b317:        cmpq    %r15, -0x48(%rbp)
+    0.00 :   b31b:        je      0xb6c0 <_dl_lookup_symbol_x+0x600>
+    0.00 :   b321:        movq    (%r12), %xmm0
+    0.00 :   b327:        movq    %r15, %xmm2
+    0.00 :   b32c:        punpcklqdq      %xmm2, %xmm0
+    0.00 :   b330:        movaps  %xmm0, -0x60(%rbp)
+    0.00 :   b334:        movl    $0x1, %r9d
+    0.00 :   b33a:        jmp     0xb227 <_dl_lookup_symbol_x+0x167>
+    0.00 :   b33f:        nop
+    0.00 :   b340:        addl    %r14d, %eax
+    0.00 :   b343:        movl    %r14d, %esi
+    0.00 :   b346:        shll    $0x5, %esi
+    0.00 :   b349:        leal    (%rax,%rsi), %r14d
+    0.00 :   b34d:        jmp     0xb138 <_dl_lookup_symbol_x+0x78>
+    0.00 :   b352:        nopw    (%rax,%rax)
+    0.00 :   b358:        movl    $0x1505, %r14d
+    0.00 :   b35e:        jmp     0xb138 <_dl_lookup_symbol_x+0x78>
+    0.00 :   b363:        nopl    (%rax,%rax)
+    0.00 :   b368:        movq    (%r9), %rax
+    0.00 :   b36b:        movq    0x18(%rbp), %rdi
+    0.00 :   b36f:        xorl    %edx, %edx
+    0.00 :   b371:        cmpq    %rdi, (%rax)
+    0.00 :   b374:        je      0xb38a <_dl_lookup_symbol_x+0x2ca>
+    0.00 :   b376:        movq    %rdi, %rcx
+    0.00 :   b379:        nopl    (%rax)
+    0.00 :   b380:        addq    $0x1, %rdx
+    0.00 :   b384:        cmpq    %rcx, (%rax,%rdx,8)
+    0.00 :   b388:        jne     0xb380 <_dl_lookup_symbol_x+0x2c0>
+    0.00 :   b38a:        movq    -0x98(%rbp), %r15
+    0.00 :   b391:        jmp     0xb183 <_dl_lookup_symbol_x+0xc3>
+    0.00 :   b396:        nopw    %cs:(%rax,%rax)
+    0.00 :   b3a0:        movl    $0x1, 0x414(%r15)
+    0.00 :   b3ab:        jmp     0xb256 <_dl_lookup_symbol_x+0x196>
+    0.00 :   b3b0:        movq    -0x80(%rbp), %rax
+    0.00 :   b3b4:        movq    0x8(%r15), %rcx
+    0.00 :   b3b8:        testl   %r9d, %r9d
+    0.00 :   b3bb:        leaq    0x22c70(%rip), %r9  # 0x2e032
+    0.00 :   b3c2:        movq    0x30(%r15), %r8
+    0.00 :   b3c6:        movq    0x8(%rax), %rsi
+    0.00 :   b3ca:        leaq    0x22c57(%rip), %rax  # 0x2e028
+    0.00 :   b3d1:        cmovneq %rax, %r9
+    0.00 :   b3d5:        cmpb    $0x0, (%rcx)
+    0.00 :   b3d8:        je      0xb6a3 <_dl_lookup_symbol_x+0x5e3>
+    0.00 :   b3de:        movq    -0x80(%rbp), %rax
+    0.00 :   b3e2:        cmpb    $0x0, (%rsi)
+    0.00 :   b3e5:        movq    0x30(%rax), %rdx
+    0.00 :   b3e9:        je      0xb686 <_dl_lookup_symbol_x+0x5c6>
+    0.00 :   b3ef:        subq    $0x8, %rsp
+    0.00 :   b3f3:        movq    %r10, -0x78(%rbp)
+    0.00 :   b3f7:        xorl    %eax, %eax
+    0.00 :   b3f9:        leaq    0x24fb0(%rip), %rdi  # 0x303b0
+    0.00 :   b400:        pushq   %rbx
+    0.00 :   b401:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   b406:        testq   %r13, %r13
+    0.00 :   b409:        popq    %rdx
+    0.00 :   b40a:        movq    -0x78(%rbp), %r10
+    0.00 :   b40e:        popq    %rcx
+    0.00 :   b40f:        je      0xb6d7 <_dl_lookup_symbol_x+0x617>
+    0.00 :   b415:        movq    (%r13), %rsi
+    0.00 :   b419:        leaq    0x22c46(%rip), %rdi  # 0x2e066
+    0.00 :   b420:        xorl    %eax, %eax
+    0.00 :   b422:        callq   0xeb90 <_dl_debug_printf_c>
+    0.00 :   b427:        movq    -0x78(%rbp), %r10
+    0.00 :   b42b:        jmp     0xb263 <_dl_lookup_symbol_x+0x1a3>
+    0.00 :   b430:        testb   $0x1, 0x10(%rbp)
+    0.00 :   b434:        je      0xb23a <_dl_lookup_symbol_x+0x17a>
+    0.00 :   b43a:        cmpq    %r15, -0x80(%rbp)
+    0.00 :   b43e:        je      0xb23a <_dl_lookup_symbol_x+0x17a>
+    0.00 :   b444:        cmpb    $0x0, 0x357(%r15)
+    0.00 :   b44c:        jne     0xb23a <_dl_lookup_symbol_x+0x17a>
+    0.00 :   b452:        movl    0x10(%rbp), %eax
+    0.00 :   b455:        andl    $0x8, %eax
+    0.00 :   b458:        movl    %eax, -0x90(%rbp)
+    0.00 :   b45e:        je      0xb46e <add_dependency>
+    0.00 :   b460:        cmpb    $0x0, 0x358(%r15)
+    0.00 :   b468:        jne     0xb23a <_dl_lookup_symbol_x+0x17a>
+    0.00 :   b46e:        movq    -0x80(%rbp), %rax
+    0.00 :   b472:        movq    0x408(%rax), %rdi
+    0.00 :   b479:        movq    %rdi, -0x78(%rbp)
+    0.00 :   b47d:        movq    %rdi, -0xa0(%rbp)
+    0.00 :   b484:        movq    0x400(%rax), %rax
+    0.00 :   b48b:        movq    %rax, %r8
+    0.00 :   b48e:        movq    %rax, -0x78(%rbp)
+    0.00 :   b492:        testq   %r8, %r8
+    0.00 :   b495:        je      0xb4b9 <add_dependency>
+    0.00 :   b497:        movq    (%r8), %rax
+    0.00 :   b49a:        testq   %rax, %rax
+    0.00 :   b49d:        je      0xb4b9 <add_dependency>
+    0.00 :   b49f:        xorl    %edx, %edx
+    0.00 :   b4a1:        cmpq    %r15, %rax
+    0.00 :   b4a4:        je      0xb23a <_dl_lookup_symbol_x+0x17a>
+    0.00 :   b4aa:        leal    0x1(%rdx), %eax
+    0.00 :   b4ad:        movq    %rax, %rdx
+    0.00 :   b4b0:        movq    (%r8,%rax,8), %rax
+    0.00 :   b4b4:        testq   %rax, %rax
+    0.00 :   b4b7:        jne     0xb4a1 <add_dependency>
+    0.00 :   b4b9:        movq    -0xa0(%rbp), %rdi
+    0.00 :   b4c0:        movq    %rdi, %rax
+    0.00 :   b4c3:        testq   %rdi, %rdi
+    0.00 :   b4c6:        je      0xb740 <add_dependency>
+    0.00 :   b4cc:        movl    (%rdi), %r14d
+    0.00 :   b4cf:        testl   %r14d, %r14d
+    0.00 :   b4d2:        je      0xb4ee <add_dependency>
+    0.00 :   b4d4:        movl    %r14d, %edx
+    0.00 :   b4d7:        leaq    (%rdi,%rdx,8), %rdx
+    0.00 :   b4db:        cmpq    %r15, 0x8(%rax)
+    0.00 :   b4df:        je      0xb23a <_dl_lookup_symbol_x+0x17a>
+    0.00 :   b4e5:        addq    $0x8, %rax
+    0.00 :   b4e9:        cmpq    %rax, %rdx
+    0.00 :   b4ec:        jne     0xb4db <add_dependency>
+    0.00 :   b4ee:        movq    0x4b0(%r15), %rax
+    0.00 :   b4f5:        movq    %rax, -0xa8(%rbp)
+    0.00 :   b4fc:        movl    0x10(%rbp), %eax
+    0.00 :   b4ff:        andl    $0x4, %eax
+    0.00 :   b502:        movl    %eax, -0x78(%rbp)
+    0.00 :   b505:        jne     0xbaeb <add_dependency>
+    0.00 :   b50b:        leaq    0x2d4f6(%rip), %rdi  # 0x38a08 <_rtld_global+0xa08>
+    0.00 :   b512:        movl    %r9d, -0xb0(%rbp)
+    0.00 :   b519:        movq    %rdi, -0xa0(%rbp)
+    0.00 :   b520:        callq   *0x2c50a(%rip)  # 0x37a30
+    0.00 :   b526:        movq    -0xa0(%rbp), %rdi
+    0.00 :   b52d:        movl    -0xb0(%rbp), %r9d
+    0.00 :   b534:        movq    %r15, %r10
+    0.00 :   b537:        movq    -0x80(%rbp), %rax
+    0.00 :   b53b:        leaq    0x2cabe(%rip), %rcx  # 0x38000 <_rtld_global>
+    0.00 :   b542:        movq    0x30(%rax), %rdx
+    0.00 :   b546:        leaq    (%rdx,%rdx,4), %rax
+    0.00 :   b54a:        shlq    $0x5, %rax
+    0.00 :   b54e:        movq    (%rcx,%rax), %rax
+    0.00 :   b552:        cmpq    %r10, %rax
+    0.00 :   b555:        je      0xb748 <add_dependency>
+    0.00 :   b55b:        testq   %rax, %rax
+    0.00 :   b55e:        jne     0xb571 <add_dependency>
+    0.00 :   b560:        jmp     0xb57a <add_dependency>
+    0.00 :   b562:        nopw    (%rax,%rax)
+    0.00 :   b568:        cmpq    %r10, %rax
+    0.00 :   b56b:        je      0xb748 <add_dependency>
+    0.00 :   b571:        movq    0x18(%rax), %rax
+    0.00 :   b575:        testq   %rax, %rax
+    0.00 :   b578:        jne     0xb568 <add_dependency>
+    0.00 :   b57a:        callq   *0x2c4a8(%rip)  # 0x37a28
+    0.00 :   b580:        movl    -0x78(%rbp), %r8d
+    0.00 :   b584:        testl   %r8d, %r8d
+    0.00 :   b587:        je      0xb0f3 <_dl_new_hash>
+    0.00 :   b58d:        movl    $0x1, %fs:0x1c
+    0.00 :   b599:        movq    -0x80(%rbp), %rax
+    0.00 :   b59d:        movq    0x3c8(%rax), %rax
+    0.00 :   b5a4:        movq    %rax, -0x98(%rbp)
+    0.00 :   b5ab:        jmp     0xb0f3 <_dl_new_hash>
+    0.00 :   b5b0:        movq    %rbx, %rax
+    0.00 :   b5b3:        movq    %r13, %rbx
+    0.00 :   b5b6:        movq    %rax, %r13
+    0.00 :   b5b9:        movq    (%r12), %rax
+    0.00 :   b5bd:        testq   %rax, %rax
+    0.00 :   b5c0:        je      0xb5cd <_dl_lookup_symbol_x+0x50d>
+    0.00 :   b5c2:        movzbl  0x4(%rax), %eax
+    0.00 :   b5c6:        shrb    $0x4, %al
+    0.00 :   b5c9:        cmpb    $0x2, %al
+    0.00 :   b5cb:        je      0xb64b <_dl_lookup_symbol_x+0x58b>
+    0.00 :   b5cd:        testb   $0x1, 0x2c4cd(%rip)  # 0x37aa1 <_rtld_global_ro+0x1>
+    0.00 :   b5d4:        jne     0xb64b <_dl_lookup_symbol_x+0x58b>
+    0.00 :   b5d6:        movq    -0x80(%rbp), %rax
+    0.00 :   b5da:        testq   %rax, %rax
+    0.00 :   b5dd:        je      0xb6f2 <_dl_lookup_symbol_x+0x632>
+    0.00 :   b5e3:        movq    0x8(%rax), %rsi
+    0.00 :   b5e7:        leaq    0x239b9(%rip), %r8  # 0x2efa7
+    0.00 :   b5ee:        movq    %r8, %r9
+    0.00 :   b5f1:        movzbl  (%rsi), %eax
+    0.00 :   b5f4:        testq   %r13, %r13
+    0.00 :   b5f7:        je      0xb612 <_dl_lookup_symbol_x+0x552>
+    0.00 :   b5f9:        movq    (%r13), %r9
+    0.00 :   b5fd:        leaq    0x239a3(%rip), %rdx  # 0x2efa7
+    0.00 :   b604:        leaq    0x22a12(%rip), %r8  # 0x2e01d
+    0.00 :   b60b:        testq   %r9, %r9
+    0.00 :   b60e:        cmoveq  %rdx, %r9
+    0.00 :   b612:        testb   %al, %al
+    0.00 :   b614:        je      0xb718 <_dl_lookup_symbol_x+0x658>
+    0.00 :   b61a:        leaq    -0x50(%rbp), %r13
+    0.00 :   b61e:        movq    %rbx, %rcx
+    0.00 :   b621:        leaq    0x22a11(%rip), %rdx  # 0x2e039
+    0.00 :   b628:        xorl    %eax, %eax
+    0.00 :   b62a:        movq    %r13, %rdi
+    0.00 :   b62d:        callq   0x3cb0 <_dl_exception_create_format>
+    0.00 :   b632:        xorl    %edi, %edi
+    0.00 :   b634:        leaq    0x22a17(%rip), %rdx  # 0x2e052
+    0.00 :   b63b:        movq    %r13, %rsi
+    0.00 :   b63e:        callq   0x12c0 <_dl_signal_cexception>
+    0.00 :   b643:        movq    %r13, %rdi
+    0.00 :   b646:        callq   0x4150 <_dl_exception_free>
+    0.00 :   b64b:        xorl    %r10d, %r10d
+    0.00 :   b64e:        xorl    %r15d, %r15d
+    0.00 :   b651:        jmp     0xb263 <_dl_lookup_symbol_x+0x1a3>
+    0.00 :   b656:        movq    %rbx, %rax
+    0.00 :   b659:        movq    %rcx, %r10
+    0.00 :   b65c:        movq    %r13, %rbx
+    0.00 :   b65f:        movq    %rax, %r13
+    0.00 :   b662:        movq    -0x80(%rbp), %rax
+    0.00 :   b666:        cmpq    %rax, -0x58(%rbp)
+    0.00 :   b66a:        je      0xb735 <_dl_lookup_symbol_x+0x675>
+    0.00 :   b670:        movq    %r10, -0x60(%rbp)
+    0.00 :   b674:        movq    %rax, %r15
+    0.00 :   b677:        movq    %rax, -0x58(%rbp)
+    0.00 :   b67b:        movl    $0x1, %r9d
+    0.00 :   b681:        jmp     0xb247 <_dl_lookup_symbol_x+0x187>
+    0.00 :   b686:        movq    0x2c3eb(%rip), %rax  # 0x37a78 <_dl_argv>
+    0.00 :   b68d:        movq    (%rax), %rsi
+    0.00 :   b690:        leaq    0x2261e(%rip), %rax  # 0x2dcb5
+    0.00 :   b697:        testq   %rsi, %rsi
+    0.00 :   b69a:        cmoveq  %rax, %rsi
+    0.00 :   b69e:        jmp     0xb3ef <_dl_lookup_symbol_x+0x32f>
+    0.00 :   b6a3:        movq    0x2c3ce(%rip), %rax  # 0x37a78 <_dl_argv>
+    0.00 :   b6aa:        movq    (%rax), %rcx
+    0.00 :   b6ad:        leaq    0x22601(%rip), %rax  # 0x2dcb5
+    0.00 :   b6b4:        testq   %rcx, %rcx
+    0.00 :   b6b7:        cmoveq  %rax, %rcx
+    0.00 :   b6bb:        jmp     0xb3de <_dl_lookup_symbol_x+0x31e>
+    0.00 :   b6c0:        movq    -0x58(%rbp), %r15
+    0.00 :   b6c4:        jmp     0xb334 <_dl_lookup_symbol_x+0x274>
+    0.00 :   b6c9:        movq    %rbx, %rdi
+    0.00 :   b6cc:        movq    %r13, %rbx
+    0.00 :   b6cf:        movq    %rdi, %r13
+    0.00 :   b6d2:        jmp     0xb5bd <_dl_lookup_symbol_x+0x4fd>
+    0.00 :   b6d7:        leaq    0x238c8(%rip), %rdi  # 0x2efa6
+    0.00 :   b6de:        xorl    %eax, %eax
+    0.00 :   b6e0:        movq    %r10, -0x78(%rbp)
+    0.00 :   b6e4:        callq   0xeb90 <_dl_debug_printf_c>
+    0.00 :   b6e9:        movq    -0x78(%rbp), %r10
+    0.00 :   b6ed:        jmp     0xb263 <_dl_lookup_symbol_x+0x1a3>
+    0.00 :   b6f2:        leaq    0x238ae(%rip), %r8  # 0x2efa7
+    0.00 :   b6f9:        movq    %r8, %r9
+    0.00 :   b6fc:        testq   %r13, %r13
+    0.00 :   b6ff:        je      0xb718 <_dl_lookup_symbol_x+0x658>
+    0.00 :   b701:        movq    (%r13), %r9
+    0.00 :   b705:        leaq    0x22911(%rip), %r8  # 0x2e01d
+    0.00 :   b70c:        testq   %r9, %r9
+    0.00 :   b70f:        jne     0xb718 <_dl_lookup_symbol_x+0x658>
+    0.00 :   b711:        leaq    0x2388f(%rip), %r9  # 0x2efa7
+    0.00 :   b718:        movq    0x2c359(%rip), %rax  # 0x37a78 <_dl_argv>
+    0.00 :   b71f:        movq    (%rax), %rsi
+    0.00 :   b722:        leaq    0x2258c(%rip), %rax  # 0x2dcb5
+    0.00 :   b729:        testq   %rsi, %rsi
+    0.00 :   b72c:        cmoveq  %rax, %rsi
+    0.00 :   b730:        jmp     0xb61a <_dl_lookup_symbol_x+0x55a>
+    0.00 :   b735:        movq    %rdi, %r10
+    0.00 :   b738:        movq    %rax, %r15
+    0.00 :   b73b:        jmp     0xb67b <add_dependency>
+    0.00 :   b740:        xorl    %r14d, %r14d
+    0.00 :   b743:        jmp     0xb4ee <add_dependency>
+    0.00 :   b748:        testq   %rax, %rax
+    0.00 :   b74b:        je      0xb57a <add_dependency>
+    0.00 :   b751:        movq    -0xa8(%rbp), %rax
+    0.00 :   b758:        cmpq    0x4b0(%r10), %rax
+    0.00 :   b75f:        jne     0xb830 <add_dependency>
+    0.00 :   b765:        movq    %rbx, %rax
+    0.00 :   b768:        movq    %rdx, %r8
+    0.00 :   b76b:        movq    %r13, %rbx
+    0.00 :   b76e:        cmpb    $0x0, 0x357(%r10)
+    0.00 :   b776:        movl    %r14d, -0x98(%rbp)
+    0.00 :   b77d:        movq    %rax, %r13
+    0.00 :   b780:        movq    %rdi, -0x88(%rbp)
+    0.00 :   b787:        jne     0xb7f9 <add_dependency>
+    0.00 :   b789:        cmpl    $0x0, -0x90(%rbp)
+    0.00 :   b790:        je      0xb79c <add_dependency>
+    0.00 :   b792:        cmpb    $0x0, 0x358(%r10)
+    0.00 :   b79a:        jne     0xb7f9 <add_dependency>
+    0.00 :   b79c:        movq    -0x80(%rbp), %rax
+    0.00 :   b7a0:        movzbl  0x354(%rax), %eax
+    0.00 :   b7a7:        movb    %al, -0xa0(%rbp)
+    0.00 :   b7ad:        andl    $0x3, %eax
+    0.00 :   b7b0:        cmpb    $0x2, %al
+    0.00 :   b7b2:        jne     0xb95d <add_dependency>
+    0.00 :   b7b8:        movq    -0x80(%rbp), %rax
+    0.00 :   b7bc:        movl    0x410(%rax), %eax
+    0.00 :   b7c2:        cmpl    %eax, -0x98(%rbp)
+    0.00 :   b7c8:        jae     0xb8ae <add_dependency>
+    0.00 :   b7ce:        movq    -0x80(%rbp), %rdi
+    0.00 :   b7d2:        movl    -0x98(%rbp), %edx
+    0.00 :   b7d8:        movq    0x408(%rdi), %rax
+    0.00 :   b7df:        movq    %r10, 0x8(%rax,%rdx,8)
+    0.00 :   b7e4:        movq    0x408(%rdi), %rax
+    0.00 :   b7eb:        leal    0x1(%rdx), %edx
+    0.00 :   b7ee:        movl    %edx, (%rax)
+    0.00 :   b7f0:        testb   $0x40, 0x2c2a9(%rip)  # 0x37aa0 <_rtld_global_ro>
+    0.00 :   b7f7:        jne     0xb846 <add_dependency>
+    0.00 :   b7f9:        movl    %r9d, -0x90(%rbp)
+    0.00 :   b800:        movq    -0x88(%rbp), %rdi
+    0.00 :   b807:        callq   *0x2c21b(%rip)  # 0x37a28
+    0.00 :   b80d:        movl    -0x78(%rbp), %edi
+    0.00 :   b810:        movl    -0x90(%rbp), %r9d
+    0.00 :   b817:        testl   %edi, %edi
+    0.00 :   b819:        je      0xb243 <_dl_lookup_symbol_x+0x183>
+    0.00 :   b81f:        movl    $0x1, %fs:0x1c
+    0.00 :   b82b:        jmp     0xb243 <_dl_lookup_symbol_x+0x183>
+    0.00 :   b830:        callq   *0x2c1f2(%rip)  # 0x37a28
+    0.00 :   b836:        movl    -0x78(%rbp), %eax
+    0.00 :   b839:        testl   %eax, %eax
+    0.00 :   b83b:        jne     0xb58d <add_dependency>
+    0.00 :   b841:        jmp     0xb0f3 <_dl_new_hash>
+    0.00 :   b846:        movq    -0x80(%rbp), %rax
+    0.00 :   b84a:        movq    0x8(%rax), %rcx
+    0.00 :   b84e:        movq    0x30(%rax), %r8
+    0.00 :   b852:        cmpb    $0x0, (%rcx)
+    0.00 :   b855:        jne     0xb866 <add_dependency>
+    0.00 :   b857:        movq    0x2c21a(%rip), %rax  # 0x37a78 <_dl_argv>
+    0.00 :   b85e:        movq    (%rax), %rcx
+    0.00 :   b861:        testq   %rcx, %rcx
+    0.00 :   b864:        je      0xb89c <add_dependency>
+    0.00 :   b866:        movq    0x8(%r10), %rsi
+    0.00 :   b86a:        movq    0x30(%r10), %rdx
+    0.00 :   b86e:        cmpb    $0x0, (%rsi)
+    0.00 :   b871:        jne     0xb882 <add_dependency>
+    0.00 :   b873:        movq    0x2c1fe(%rip), %rax  # 0x37a78 <_dl_argv>
+    0.00 :   b87a:        movq    (%rax), %rsi
+    0.00 :   b87d:        testq   %rsi, %rsi
+    0.00 :   b880:        je      0xb8a5 <add_dependency>
+    0.00 :   b882:        leaq    0x24ae7(%rip), %rdi  # 0x30370
+    0.00 :   b889:        xorl    %eax, %eax
+    0.00 :   b88b:        movl    %r9d, -0x90(%rbp)
+    0.00 :   b892:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   b897:        jmp     0xb800 <add_dependency>
+    0.00 :   b89c:        leaq    0x22412(%rip), %rcx  # 0x2dcb5
+    0.00 :   b8a3:        jmp     0xb866 <add_dependency>
+    0.00 :   b8a5:        leaq    0x22409(%rip), %rsi  # 0x2dcb5
+    0.00 :   b8ac:        jmp     0xb882 <add_dependency>
+    0.00 :   b8ae:        movl    $0xa, %r14d
+    0.00 :   b8b4:        testl   %eax, %eax
+    0.00 :   b8b6:        je      0xb8bc <add_dependency>
+    0.00 :   b8b8:        leal    (%rax,%rax), %r14d
+    0.00 :   b8bc:        movl    %r14d, %eax
+    0.00 :   b8bf:        movl    %r9d, -0xa8(%rbp)
+    0.00 :   b8c6:        movq    %r10, -0xa0(%rbp)
+    0.00 :   b8cd:        leaq    0x8(,%rax,8), %rdi
+    0.00 :   b8d5:        callq   *0x2c135(%rip)  # 0x37a10
+    0.00 :   b8db:        movq    -0xa0(%rbp), %r10
+    0.00 :   b8e2:        movl    -0xa8(%rbp), %r9d
+    0.00 :   b8e9:        testq   %rax, %rax
+    0.00 :   b8ec:        movq    %rax, %rcx
+    0.00 :   b8ef:        je      0xba10 <add_dependency>
+    0.00 :   b8f5:        movl    -0x98(%rbp), %r8d
+    0.00 :   b8fc:        testl   %r8d, %r8d
+    0.00 :   b8ff:        jne     0xb9ac <add_dependency>
+    0.00 :   b905:        movl    -0x98(%rbp), %eax
+    0.00 :   b90b:        movq    %r10, 0x8(%rcx,%r8,8)
+    0.00 :   b910:        addl    $0x1, %eax
+    0.00 :   b913:        movl    %eax, (%rcx)
+    0.00 :   b915:        movq    -0x80(%rbp), %rax
+    0.00 :   b919:        movq    0x408(%rax), %rdi
+    0.00 :   b920:        movl    %r14d, 0x410(%rax)
+    0.00 :   b927:        movq    %rcx, 0x408(%rax)
+    0.00 :   b92e:        testq   %rdi, %rdi
+    0.00 :   b931:        je      0xb7f0 <add_dependency>
+    0.00 :   b937:        movl    %r9d, -0x98(%rbp)
+    0.00 :   b93e:        movq    %r10, -0x90(%rbp)
+    0.00 :   b945:        callq   0x130d0 <_dl_scope_free>
+    0.00 :   b94a:        movq    -0x90(%rbp), %r10
+    0.00 :   b951:        movl    -0x98(%rbp), %r9d
+    0.00 :   b958:        jmp     0xb7f0 <add_dependency>
+    0.00 :   b95d:        testb   $0x4, 0x2c13c(%rip)  # 0x37aa0 <_rtld_global_ro>
+    0.00 :   b964:        jne     0xba9a <is_nodelete>
+    0.00 :   b96a:        cmpl    $0x0, -0x90(%rbp)
+    0.00 :   b971:        movq    0x2c0b0(%rip), %rax  # 0x37a28
+    0.00 :   b978:        jne     0xba86 <is_nodelete>
+    0.00 :   b97e:        movl    %r9d, -0x90(%rbp)
+    0.00 :   b985:        movb    $0x1, 0x357(%r10)
+    0.00 :   b98d:        movq    -0x88(%rbp), %rdi
+    0.00 :   b994:        callq   *%rax
+    0.00 :   b996:        cmpl    $0x0, -0x78(%rbp)
+    0.00 :   b99a:        movl    -0x90(%rbp), %r9d
+    0.00 :   b9a1:        je      0xb243 <_dl_lookup_symbol_x+0x183>
+    0.00 :   b9a7:        jmp     0xb81f <add_dependency>
+    0.00 :   b9ac:        movq    -0x80(%rbp), %rax
+    0.00 :   b9b0:        leaq    0x8(%rcx), %rdi
+    0.00 :   b9b4:        leaq    (,%r8,8), %rdx
+    0.00 :   b9bc:        movl    %r9d, -0xb8(%rbp)
+    0.00 :   b9c3:        movq    %r10, -0xb0(%rbp)
+    0.00 :   b9ca:        movq    0x408(%rax), %rax
+    0.00 :   b9d1:        movq    %rcx, -0xa8(%rbp)
+    0.00 :   b9d8:        movq    %r8, -0xa0(%rbp)
+    0.00 :   b9df:        leaq    0x8(%rax), %rsi
+    0.00 :   b9e3:        movq    %rax, -0x90(%rbp)
+    0.00 :   b9ea:        callq   0x26900 <memcpy>
+    0.00 :   b9ef:        movl    -0xb8(%rbp), %r9d
+    0.00 :   b9f6:        movq    -0xb0(%rbp), %r10
+    0.00 :   b9fd:        movq    -0xa8(%rbp), %rcx
+    0.00 :   ba04:        movq    -0xa0(%rbp), %r8
+    0.00 :   ba0b:        jmp     0xb905 <add_dependency>
+    0.00 :   ba10:        testb   $0x4, 0x2c089(%rip)  # 0x37aa0 <_rtld_global_ro>
+    0.00 :   ba17:        je      0xb96a <mark_nodelete>
+    0.00 :   ba1d:        cmpb    $0x0, 0x357(%r10)
+    0.00 :   ba25:        jne     0xb96a <mark_nodelete>
+    0.00 :   ba2b:        cmpl    $0x0, -0x90(%rbp)
+    0.00 :   ba32:        je      0xba3e <add_dependency>
+    0.00 :   ba34:        cmpb    $0x0, 0x358(%r10)
+    0.00 :   ba3c:        jne     0xba7f <is_nodelete>
+    0.00 :   ba3e:        movq    0x30(%r10), %rdx
+    0.00 :   ba42:        movq    0x8(%r10), %rsi
+    0.00 :   ba46:        leaq    0x248e3(%rip), %rdi  # 0x30330
+    0.00 :   ba4d:        xorl    %eax, %eax
+    0.00 :   ba4f:        movl    %r9d, -0xa0(%rbp)
+    0.00 :   ba56:        movq    %r10, -0x98(%rbp)
+    0.00 :   ba5d:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   ba62:        movl    -0xa0(%rbp), %r9d
+    0.00 :   ba69:        movq    -0x98(%rbp), %r10
+    0.00 :   ba70:        jmp     0xb96a <mark_nodelete>
+    0.00 :   ba75:        cmpb    $0x0, 0x358(%r10)
+    0.00 :   ba7d:        je      0xbaa3 <add_dependency>
+    0.00 :   ba7f:        movq    0x2bfa2(%rip), %rax  # 0x37a28
+    0.00 :   ba86:        movl    %r9d, -0x90(%rbp)
+    0.00 :   ba8d:        movb    $0x1, 0x358(%r10)
+    0.00 :   ba95:        jmp     0xb98d <add_dependency>
+    0.00 :   ba9a:        cmpl    $0x0, -0x90(%rbp)
+    0.00 :   baa1:        jne     0xba75 <is_nodelete>
+    0.00 :   baa3:        movq    -0x80(%rbp), %rax
+    0.00 :   baa7:        movq    0x30(%r10), %rdx
+    0.00 :   baab:        movl    %r9d, -0xa0(%rbp)
+    0.00 :   bab2:        movq    %r10, -0x98(%rbp)
+    0.00 :   bab9:        movq    0x8(%r10), %rsi
+    0.00 :   babd:        movq    0x8(%rax), %rcx
+    0.00 :   bac1:        cmpb    $0x0, (%rcx)
+    0.00 :   bac4:        jne     0xbc21 <add_dependency>
+    0.00 :   baca:        leaq    0x247d7(%rip), %rdi  # 0x302a8
+    0.00 :   bad1:        xorl    %eax, %eax
+    0.00 :   bad3:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   bad8:        movq    -0x98(%rbp), %r10
+    0.00 :   badf:        movl    -0xa0(%rbp), %r9d
+    0.00 :   bae6:        jmp     0xb96a <mark_nodelete>
+    0.00 :   baeb:        xorl    %eax, %eax
+    0.00 :   baed:        xchgl   %eax, %fs:0x1c
+    0.00 :   baf5:        cmpl    $0x2, %eax
+    0.00 :   baf8:        jne     0xbb1b <add_dependency>
+    0.00 :   bafa:        xorl    %r10d, %r10d
+    0.00 :   bafd:        movl    $0x1, %edx
+    0.00 :   bb02:        movl    $0x81, %esi
+    0.00 :   bb07:        movq    %fs:0x10, %rax
+    0.00 :   bb10:        leaq    0x1c(%rax), %rdi
+    0.00 :   bb14:        movl    $0xca, %eax
+    0.00 :   bb19:        syscall
+    0.00 :   bb1b:        leaq    0x2cee6(%rip), %rdi  # 0x38a08 <_rtld_global+0xa08>
+    0.00 :   bb22:        movl    %r9d, -0xbc(%rbp)
+    0.00 :   bb29:        movq    %r8, -0xb8(%rbp)
+    0.00 :   bb30:        movq    %rdi, -0xb0(%rbp)
+    0.00 :   bb37:        callq   *0x2bef3(%rip)  # 0x37a30
+    0.00 :   bb3d:        movq    -0x80(%rbp), %rax
+    0.00 :   bb41:        movq    %r15, %rcx
+    0.00 :   bb44:        movq    -0xb8(%rbp), %r8
+    0.00 :   bb4b:        movq    0x400(%rax), %rax
+    0.00 :   bb52:        movq    -0xb0(%rbp), %rdi
+    0.00 :   bb59:        movq    %rcx, %r10
+    0.00 :   bb5c:        movl    -0xbc(%rbp), %r9d
+    0.00 :   bb63:        cmpq    %r8, %rax
+    0.00 :   bb66:        je      0xbbdf <add_dependency>
+    0.00 :   bb68:        testq   %rax, %rax
+    0.00 :   bb6b:        je      0xbbdf <add_dependency>
+    0.00 :   bb6d:        movq    (%rax), %rdx
+    0.00 :   bb70:        testq   %rdx, %rdx
+    0.00 :   bb73:        je      0xbbdf <add_dependency>
+    0.00 :   bb75:        xorl    %esi, %esi
+    0.00 :   bb77:        jmp     0xbb88 <add_dependency>
+    0.00 :   bb79:        leal    0x1(%rsi), %edx
+    0.00 :   bb7c:        movq    %rdx, %rsi
+    0.00 :   bb7f:        movq    (%rax,%rdx,8), %rdx
+    0.00 :   bb83:        testq   %rdx, %rdx
+    0.00 :   bb86:        je      0xbbdf <add_dependency>
+    0.00 :   bb88:        cmpq    %rdx, %rcx
+    0.00 :   bb8b:        jne     0xbb79 <add_dependency>
+    0.00 :   bb8d:        movl    %r9d, -0x78(%rbp)
+    0.00 :   bb91:        movq    0x4b0(%rdx), %r14
+    0.00 :   bb98:        callq   *0x2be8a(%rip)  # 0x37a28
+    0.00 :   bb9e:        movl    $0x1, %fs:0x1c
+    0.00 :   bbaa:        cmpq    %r14, -0xa8(%rbp)
+    0.00 :   bbb1:        movl    -0x78(%rbp), %r9d
+    0.00 :   bbb5:        jne     0xb599 <_dl_lookup_symbol_x+0x4d9>
+    0.00 :   bbbb:        jmp     0xb23a <_dl_lookup_symbol_x+0x17a>
+    0.00 :   bbc0:        leaq    0x23629(%rip), %rcx  # 0x2f1f0
+    0.00 :   bbc7:        movl    $0x30e, %edx
+    0.00 :   bbcc:        leaq    0x2242f(%rip), %rsi  # 0x2e002
+    0.00 :   bbd3:        leaq    0x24696(%rip), %rdi  # 0x30270
+    0.00 :   bbda:        callq   0x1d360 <__GI___assert_fail>
+    0.00 :   bbdf:        movq    -0x80(%rbp), %rax
+    0.00 :   bbe3:        movq    0x408(%rax), %rax
+    0.00 :   bbea:        testq   %rax, %rax
+    0.00 :   bbed:        je      0xb537 <add_dependency>
+    0.00 :   bbf3:        movl    (%rax), %esi
+    0.00 :   bbf5:        cmpq    %rax, -0xa0(%rbp)
+    0.00 :   bbfc:        je      0xbc52 <add_dependency>
+    0.00 :   bbfe:        testl   %esi, %esi
+    0.00 :   bc00:        je      0xbc4a <add_dependency>
+    0.00 :   bc02:        movl    %esi, %edx
+    0.00 :   bc04:        leaq    (%rax,%rdx,8), %r11
+    0.00 :   bc08:        jmp     0xbc13 <add_dependency>
+    0.00 :   bc0a:        addq    $0x8, %rax
+    0.00 :   bc0e:        cmpq    %r11, %rax
+    0.00 :   bc11:        je      0xbc42 <add_dependency>
+    0.00 :   bc13:        movq    0x8(%rax), %rdx
+    0.00 :   bc17:        cmpq    %rdx, %rcx
+    0.00 :   bc1a:        jne     0xbc0a <add_dependency>
+    0.00 :   bc1c:        jmp     0xbb8d <add_dependency>
+    0.00 :   bc21:        leaq    0x246c8(%rip), %rdi  # 0x302f0
+    0.00 :   bc28:        xorl    %eax, %eax
+    0.00 :   bc2a:        callq   0xeaf0 <_dl_debug_printf>
+    0.00 :   bc2f:        movl    -0xa0(%rbp), %r9d
+    0.00 :   bc36:        movq    -0x98(%rbp), %r10
+    0.00 :   bc3d:        jmp     0xb96a <mark_nodelete>
+    0.00 :   bc42:        movl    %esi, %r14d
+    0.00 :   bc45:        jmp     0xb537 <add_dependency>
+    0.00 :   bc4a:        xorl    %r14d, %r14d
+    0.00 :   bc4d:        jmp     0xb537 <add_dependency>
+    0.00 :   bc52:        cmpl    %esi, %r14d
+    0.00 :   bc55:        jae     0xb537 <add_dependency>
+    0.00 :   bc5b:        movq    -0xa0(%rbp), %rdx
+    0.00 :   bc62:        movl    %r14d, %eax
+    0.00 :   bc65:        leaq    (%rdx,%rax,8), %rax
+    0.00 :   bc69:        jmp     0xbc78 <add_dependency>
+    0.00 :   bc6b:        addl    $0x1, %r14d
+    0.00 :   bc6f:        cmpl    %esi, %r14d
+    0.00 :   bc72:        je      0xb537 <add_dependency>
+    0.00 :   bc78:        movq    0x8(%rax), %rdx
+    0.00 :   bc7c:        addq    $0x8, %rax
+    0.00 :   bc80:        cmpq    %rdx, %rcx
+    0.00 :   bc83:        jne     0xbc6b <add_dependency>
+    0.00 :   bc85:        jmp     0xbb8d <add_dependency>
